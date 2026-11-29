@@ -474,7 +474,16 @@
     "translation": "căn hộ",
     "exampleSentence": "They have a flat in London.",
     "exampleTranslation": "Họ có một căn hộ ở Luân Đôn.",
-    "pos": "noun"
+    "pos": "noun",
+    "meanings": [
+      {
+        "pos": "adjective",
+        "definition": "smooth and level, not curved or sloping",
+        "translation": "phẳng, bằng phẳng",
+        "exampleSentence": "The roof of the house is flat.",
+        "exampleTranslation": "Mái nhà phẳng."
+      }
+    ]
   },
   {
     "word": "villa",

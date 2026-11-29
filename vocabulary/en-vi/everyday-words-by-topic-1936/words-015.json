@@ -15,16 +15,16 @@
     "translation": "làm việc, đi làm",
     "exampleSentence": "I work in a bank near my house.",
     "exampleTranslation": "Tôi làm việc ở một ngân hàng gần nhà.",
-    "pos": "verb"
-  },
-  {
-    "word": "work",
-    "phonetic": "/wɜːrk/",
-    "definition": "the job you do, or the place where you do it",
-    "translation": "công việc, chỗ làm",
-    "exampleSentence": "What time do you start work?",
-    "exampleTranslation": "Mấy giờ bạn bắt đầu làm việc?",
-    "pos": "noun"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "the job you do, or the place where you do it",
+        "translation": "công việc, chỗ làm",
+        "exampleSentence": "What time do you start work?",
+        "exampleTranslation": "Mấy giờ bạn bắt đầu làm việc?"
+      }
+    ]
   },
   {
     "word": "career",
@@ -555,15 +555,6 @@
     "translation": "người bán thịt, chủ tiệm thịt",
     "exampleSentence": "I bought some beef from the butcher.",
     "exampleTranslation": "Tôi đã mua ít thịt bò ở chỗ người bán thịt.",
-    "pos": "noun"
-  },
-  {
-    "word": "cook",
-    "phonetic": "/kʊk/",
-    "definition": "a person whose job is to prepare and cook food",
-    "translation": "đầu bếp, người nấu ăn",
-    "exampleSentence": "My uncle is a cook in a small restaurant.",
-    "exampleTranslation": "Chú tôi là đầu bếp ở một nhà hàng nhỏ.",
     "pos": "noun"
   },
   {

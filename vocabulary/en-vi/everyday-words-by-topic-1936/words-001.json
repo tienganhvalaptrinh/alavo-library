@@ -267,7 +267,16 @@
     "translation": "que diêm, que quẹt",
     "exampleSentence": "Don't let children play with matches.",
     "exampleTranslation": "Đừng để trẻ em chơi với diêm.",
-    "pos": "noun"
+    "pos": "noun",
+    "meanings": [
+      {
+        "pos": "verb",
+        "definition": "to look good together because of a similar colour or pattern",
+        "translation": "hợp với, hợp màu với",
+        "exampleSentence": "Your socks do not match.",
+        "exampleTranslation": "Hai chiếc tất của bạn không giống nhau."
+      }
+    ]
   },
   {
     "word": "scissors",

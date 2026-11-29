@@ -27,15 +27,6 @@
     "pos": "noun"
   },
   {
-    "word": "season",
-    "phonetic": "/ˈsiːzən/",
-    "definition": "one of the four periods of the year, such as spring",
-    "translation": "mùa",
-    "exampleSentence": "My favourite season is summer.",
-    "exampleTranslation": "Mùa tôi thích nhất là mùa hè.",
-    "pos": "noun"
-  },
-  {
     "word": "spring",
     "phonetic": "/sprɪŋ/",
     "definition": "the season between winter and summer when flowers appear",
@@ -132,7 +123,16 @@
     "translation": "lạnh",
     "exampleSentence": "It was so cold this morning.",
     "exampleTranslation": "Sáng nay trời lạnh quá.",
-    "pos": "adjective"
+    "pos": "adjective",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "a common illness that gives you a runny nose and sore throat",
+        "translation": "cảm lạnh, cảm",
+        "exampleSentence": "I have a bad cold.",
+        "exampleTranslation": "Tôi bị cảm nặng."
+      }
+    ]
   },
   {
     "word": "freezing",
@@ -150,15 +150,6 @@
     "translation": "ẩm, ẩm ướt, oi bức",
     "exampleSentence": "It is very humid in summer.",
     "exampleTranslation": "Mùa hè ở đây rất oi bức.",
-    "pos": "adjective"
-  },
-  {
-    "word": "dry",
-    "phonetic": "/draɪ/",
-    "definition": "having very little rain or water",
-    "translation": "khô, khô ráo",
-    "exampleSentence": "The weather was hot and dry.",
-    "exampleTranslation": "Thời tiết nóng và khô.",
     "pos": "adjective"
   },
   {

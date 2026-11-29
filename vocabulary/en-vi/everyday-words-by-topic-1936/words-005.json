@@ -342,15 +342,6 @@
     "pos": "verb"
   },
   {
-    "word": "match",
-    "phonetic": "/mætʃ/",
-    "definition": "to look good together because of a similar colour or pattern",
-    "translation": "hợp với, hợp màu với",
-    "exampleSentence": "Your socks do not match.",
-    "exampleTranslation": "Hai chiếc tất của bạn không giống nhau.",
-    "pos": "verb"
-  },
-  {
     "word": "tight",
     "phonetic": "/taɪt/",
     "definition": "tight clothes fit your body very closely, often in an uncomfortable way",
@@ -681,7 +672,16 @@
     "translation": "làm khô, phơi khô",
     "exampleSentence": "I dry my clothes outside in summer.",
     "exampleTranslation": "Mùa hè tôi phơi quần áo ngoài trời.",
-    "pos": "verb"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "adjective",
+        "definition": "having very little rain or water",
+        "translation": "khô, khô ráo",
+        "exampleSentence": "The weather was hot and dry.",
+        "exampleTranslation": "Thời tiết nóng và khô."
+      }
+    ]
   },
   {
     "word": "stain",

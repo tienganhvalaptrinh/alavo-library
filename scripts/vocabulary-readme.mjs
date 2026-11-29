@@ -39,15 +39,20 @@ function renderTable(manifest, words) {
 }
 
 function renderRow(entry, number) {
+  const senses = [entry, ...(entry.meanings ?? [])];
   return renderLine([
     String(number),
     `**${escapeText(entry.word)}**`,
     escapeText(entry.phonetic ?? ''),
-    escapeText(entry.pos ?? ''),
-    escapeText(entry.translation ?? ''),
-    escapeText(entry.definition ?? ''),
-    renderExample(entry),
+    joinSenses(senses, (sense) => escapeText(sense.pos ?? '')),
+    joinSenses(senses, (sense) => escapeText(sense.translation ?? '')),
+    joinSenses(senses, (sense) => escapeText(sense.definition ?? '')),
+    joinSenses(senses, renderExample),
   ]);
+}
+
+function joinSenses(senses, render) {
+  return senses.map(render).filter(Boolean).join('<br>');
 }
 
 function renderExample(entry) {

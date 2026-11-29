@@ -717,16 +717,16 @@
     "translation": "câu trả lời, đáp án",
     "exampleSentence": "What is the answer to question four?",
     "exampleTranslation": "Đáp án của câu hỏi số bốn là gì?",
-    "pos": "noun"
-  },
-  {
-    "word": "answer",
-    "phonetic": "/ˈænsər/",
-    "definition": "to say or write a reply to a question",
-    "translation": "trả lời",
-    "exampleSentence": "Please answer the question.",
-    "exampleTranslation": "Hãy trả lời câu hỏi.",
-    "pos": "verb"
+    "pos": "noun",
+    "meanings": [
+      {
+        "pos": "verb",
+        "definition": "to say or write a reply to a question",
+        "translation": "trả lời",
+        "exampleSentence": "Please answer the question.",
+        "exampleTranslation": "Hãy trả lời câu hỏi."
+      }
+    ]
   },
   {
     "word": "mistake",

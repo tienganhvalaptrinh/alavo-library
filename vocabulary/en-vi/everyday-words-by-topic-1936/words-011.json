@@ -384,7 +384,16 @@
     "translation": "vị, mùi vị",
     "exampleSentence": "I like the taste of ginger.",
     "exampleTranslation": "Tôi thích vị của gừng.",
-    "pos": "noun"
+    "pos": "noun",
+    "meanings": [
+      {
+        "pos": "verb",
+        "definition": "to have a particular flavour",
+        "translation": "có vị, nếm",
+        "exampleSentence": "This soup tastes too sweet.",
+        "exampleTranslation": "Món súp này có vị quá ngọt."
+      }
+    ]
   },
   {
     "word": "salty",
@@ -432,15 +441,6 @@
     "pos": "adjective"
   },
   {
-    "word": "taste",
-    "phonetic": "/teɪst/",
-    "definition": "to have a particular flavour",
-    "translation": "có vị, nếm",
-    "exampleSentence": "This soup tastes too sweet.",
-    "exampleTranslation": "Món súp này có vị quá ngọt.",
-    "pos": "verb"
-  },
-  {
     "word": "add",
     "phonetic": "/ˌæd/",
     "definition": "to put something together with something else",
@@ -465,7 +465,16 @@
     "translation": "nêm gia vị, nêm",
     "exampleSentence": "Season the chicken with salt and pepper.",
     "exampleTranslation": "Nêm gà với muối và tiêu.",
-    "pos": "verb"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "one of the four periods of the year, such as spring",
+        "translation": "mùa",
+        "exampleSentence": "My favourite season is summer.",
+        "exampleTranslation": "Mùa tôi thích nhất là mùa hè."
+      }
+    ]
   },
   {
     "word": "marinate",

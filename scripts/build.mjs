@@ -118,8 +118,10 @@ function writeVocabularyReadme({ pack, manifest }) {
 }
 
 function flagDuplicate(entry, seen, path) {
-  const key = `${String(entry.word).trim().toLowerCase()}|${entry.pos ?? ''}`;
-  if (seen.has(key)) errors.push(`${path}: duplicate word "${entry.word}" (${entry.pos ?? 'no pos'})`);
+  const key = String(entry.word).trim().toLowerCase();
+  if (seen.has(key)) {
+    errors.push(`${path}: duplicate word "${entry.word}", put its other meanings in "meanings"`);
+  }
   seen.add(key);
 }
 

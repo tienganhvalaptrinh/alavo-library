@@ -194,18 +194,18 @@
   {
     "id": "everyday-words-by-topic-1936",
     "type": "vocabulary",
-    "title": "1936 everyday words by topic",
-    "description": "1936 everyday words with Vietnamese meanings and examples, one file per topic: household, kitchen, bathroom, rooms, clothes, shoes, vegetables, fruit, meat and dairy, meals, seasonings, drinks, body, family, jobs, school, weather, animals, transport, shops, tech, colours, time, health.",
+    "title": "1923 everyday words by topic",
+    "description": "1923 everyday words with Vietnamese meanings and examples, one file per topic: household, kitchen, bathroom, rooms, clothes, shoes, vegetables, fruit, meat and dairy, meals, seasonings, drinks, body, family, jobs, school, weather, animals, transport, shops, tech, colours, time, health.",
     "category": "topics",
     "level": "mixed",
     "order": 12,
     "sourceLang": "en",
     "targetLang": "vi",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "CC0-1.0",
     "source": "Written by the Alavo team. Topics follow the topic lists of the Cambridge A2 Key and B1 Preliminary vocabulary lists, extended by hand; every word is kept only if Longman (LDOCE) lists it. Definitions paraphrase LDOCE; translations and examples are original.",
     "manifest": "vocabulary/en-vi/everyday-words-by-topic-1936/manifest.json",
-    "wordCount": 1936
+    "wordCount": 1923
   },
   {
     "id": "everyday-activity-phrases-635",

@@ -654,7 +654,16 @@
     "translation": "con ruồi",
     "exampleSentence": "There is a fly in my soup.",
     "exampleTranslation": "Có một con ruồi trong bát canh của tôi.",
-    "pos": "noun"
+    "pos": "noun",
+    "meanings": [
+      {
+        "pos": "verb",
+        "definition": "to move through the air using wings",
+        "translation": "bay",
+        "exampleSentence": "Birds can fly.",
+        "exampleTranslation": "Chim có thể bay."
+      }
+    ]
   },
   {
     "word": "cockroach",
@@ -834,15 +843,6 @@
     "translation": "bơi",
     "exampleSentence": "Fish swim in the river.",
     "exampleTranslation": "Cá bơi trong sông.",
-    "pos": "verb"
-  },
-  {
-    "word": "fly",
-    "phonetic": "/flaɪ/",
-    "definition": "to move through the air using wings",
-    "translation": "bay",
-    "exampleSentence": "Birds can fly.",
-    "exampleTranslation": "Chim có thể bay.",
     "pos": "verb"
   },
   {

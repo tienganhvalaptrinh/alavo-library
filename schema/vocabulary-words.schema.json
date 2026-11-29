@@ -15,9 +15,29 @@
       "translation": { "type": "string", "maxLength": 300 },
       "exampleSentence": { "type": "string", "maxLength": 500 },
       "exampleTranslation": { "type": "string", "maxLength": 500 },
-      "pos": { "type": "string", "pattern": "^[a-z][a-z ]*$", "maxLength": 30 },
+      "pos": { "$ref": "#/$defs/pos" },
+      "meanings": {
+        "type": "array",
+        "maxItems": 10,
+        "items": { "$ref": "#/$defs/meaning" }
+      },
       "difficultyLevel": { "$ref": "common.schema.json#/$defs/cefrLevel" },
       "audioUrl": { "$ref": "common.schema.json#/$defs/httpsUrl" }
+    }
+  },
+  "$defs": {
+    "pos": { "type": "string", "pattern": "^[a-z][a-z ]*$", "maxLength": 30 },
+    "meaning": {
+      "type": "object",
+      "additionalProperties": false,
+      "anyOf": [{ "required": ["definition"] }, { "required": ["translation"] }],
+      "properties": {
+        "pos": { "$ref": "#/$defs/pos" },
+        "definition": { "type": "string", "maxLength": 500 },
+        "translation": { "type": "string", "maxLength": 300 },
+        "exampleSentence": { "type": "string", "maxLength": 500 },
+        "exampleTranslation": { "type": "string", "maxLength": 500 }
+      }
     }
   }
 }

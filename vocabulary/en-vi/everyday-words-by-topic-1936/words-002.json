@@ -600,7 +600,16 @@
     "translation": "nấu, nấu ăn",
     "exampleSentence": "I cook dinner every evening.",
     "exampleTranslation": "Tôi nấu bữa tối mỗi tối.",
-    "pos": "verb"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "a person whose job is to prepare and cook food",
+        "translation": "đầu bếp, người nấu ăn",
+        "exampleSentence": "My uncle is a cook in a small restaurant.",
+        "exampleTranslation": "Chú tôi là đầu bếp ở một nhà hàng nhỏ."
+      }
+    ]
   },
   {
     "word": "boil",
@@ -672,7 +681,16 @@
     "translation": "thái nhỏ, chặt",
     "exampleSentence": "Chop the onions into small pieces.",
     "exampleTranslation": "Hãy thái nhỏ hành.",
-    "pos": "verb"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "a small piece of meat on a bone, from a pig or sheep",
+        "translation": "sườn cốt lết, cốt lết",
+        "exampleSentence": "We had pork chops for dinner.",
+        "exampleTranslation": "Bữa tối chúng tôi ăn sườn cốt lết heo."
+      }
+    ]
   },
   {
     "word": "slice",
@@ -681,7 +699,16 @@
     "translation": "thái lát",
     "exampleSentence": "Slice the tomatoes thinly.",
     "exampleTranslation": "Hãy thái cà chua thành lát mỏng.",
-    "pos": "verb"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "a thin flat piece of food cut from a larger piece",
+        "translation": "lát",
+        "exampleSentence": "I ate a slice of watermelon.",
+        "exampleTranslation": "Tôi đã ăn một lát dưa hấu."
+      }
+    ]
   },
   {
     "word": "peel",
@@ -690,7 +717,16 @@
     "translation": "gọt vỏ, bóc vỏ",
     "exampleSentence": "Peel the potatoes before you boil them.",
     "exampleTranslation": "Hãy gọt vỏ khoai tây trước khi luộc.",
-    "pos": "verb"
+    "pos": "verb",
+    "meanings": [
+      {
+        "pos": "noun",
+        "definition": "the thick skin of fruits such as oranges, which you do not eat",
+        "translation": "vỏ (dày, không ăn)",
+        "exampleSentence": "Do not throw the orange peel on the floor.",
+        "exampleTranslation": "Đừng vứt vỏ cam xuống sàn."
+      }
+    ]
   },
   {
     "word": "stir",

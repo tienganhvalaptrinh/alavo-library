@@ -1,27 +1,27 @@
 {
   "id": "everyday-words-by-topic-1936",
   "type": "vocabulary",
-  "title": "1936 everyday words by topic",
-  "description": "1936 everyday words with Vietnamese meanings and examples, one file per topic: household, kitchen, bathroom, rooms, clothes, shoes, vegetables, fruit, meat and dairy, meals, seasonings, drinks, body, family, jobs, school, weather, animals, transport, shops, tech, colours, time, health.",
+  "title": "1923 everyday words by topic",
+  "description": "1923 everyday words with Vietnamese meanings and examples, one file per topic: household, kitchen, bathroom, rooms, clothes, shoes, vegetables, fruit, meat and dairy, meals, seasonings, drinks, body, family, jobs, school, weather, animals, transport, shops, tech, colours, time, health.",
   "category": "topics",
   "level": "mixed",
   "order": 12,
   "sourceLang": "en",
   "targetLang": "vi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "CC0-1.0",
   "source": "Written by the Alavo team. Topics follow the topic lists of the Cambridge A2 Key and B1 Preliminary vocabulary lists, extended by hand; every word is kept only if Longman (LDOCE) lists it. Definitions paraphrase LDOCE; translations and examples are original.",
-  "wordCount": 1936,
+  "wordCount": 1923,
   "files": [
     {
       "path": "words-001.json",
       "count": 105,
-      "sha256": "2cd15c1954f7eacca81dd3bf2405500d9b528a1d2cf5dee5efaedec0da6f4378"
+      "sha256": "03a0cd2ef0f6a66c1b9684e766fd4eda278b5bed76e772fd6131e5236205a41d"
     },
     {
       "path": "words-002.json",
       "count": 81,
-      "sha256": "64a75637f4d14aac2b0a84dcca38c67a2b536adf9c22b843f9c7a4a49ac3c999"
+      "sha256": "1acc0763d898ed1c5df5ffd18ce1e883a22a4a836881f40a90801ba8dd73e1b5"
     },
     {
       "path": "words-003.json",
@@ -31,12 +31,12 @@
     {
       "path": "words-004.json",
       "count": 78,
-      "sha256": "c32f7a854c1af55527fc0b12a14e06127a5062d9c86809675856bccd730c092c"
+      "sha256": "38324c0c2a04c1bc06b112f6d22a6d5c2300ac6c4383e3896992a24fa9203aeb"
     },
     {
       "path": "words-005.json",
-      "count": 93,
-      "sha256": "79b7f117316bd04bd968a3bf48793107c497aca8cf4897559c4d68ffe8eecfea"
+      "count": 92,
+      "sha256": "d924ab70e2ebce6a7393cc75d01f1adfe0e58708f507da1eafd58c73bf0d6f51"
     },
     {
       "path": "words-006.json",
@@ -50,13 +50,13 @@
     },
     {
       "path": "words-008.json",
-      "count": 59,
-      "sha256": "8595c9f93be324504f652815921328f49be9c1119c71b21f87291e32c4a34190"
+      "count": 57,
+      "sha256": "ebf8f04f2b5b3f6142863b467448e6503ca50818ef0a71be3af0f34c82fcc60a"
     },
     {
       "path": "words-009.json",
-      "count": 69,
-      "sha256": "45c5d01ba3b888ef1357690e08fe679dcaaafcdce751531a74bf8abfddc4c336"
+      "count": 68,
+      "sha256": "a574b34c52ac9923ca6cc4cf28dd45f6470a9416ea00db4c9bfa8645fbce733a"
     },
     {
       "path": "words-010.json",
@@ -65,8 +65,8 @@
     },
     {
       "path": "words-011.json",
-      "count": 53,
-      "sha256": "3e70317e80d1efca335700cfe0efbd77f81bd43a49cbd1ca08431d3a4480ee17"
+      "count": 52,
+      "sha256": "d1ea12843091a908a26a13a2538111074423b7ca5c74e657c73fdb6dc6d51d37"
     },
     {
       "path": "words-012.json",
@@ -85,23 +85,23 @@
     },
     {
       "path": "words-015.json",
-      "count": 109,
-      "sha256": "4994d0eb0c505e6c23bd353613e559f5e260371abaae4f6f060aec118f881adc"
+      "count": 107,
+      "sha256": "0150037c8c01a10dc141bdf4247ddf7b0185689b53d5893f516ef8a0f5b70520"
     },
     {
       "path": "words-016.json",
-      "count": 98,
-      "sha256": "e0cd712ccae93be6343abd92a8376a39770a2f1c747858229e0111a4a6c3249c"
+      "count": 97,
+      "sha256": "f438b04becc998c942df1a9cf32d44ad0994d5bd28855dc67ca1a5715622fb3a"
     },
     {
       "path": "words-017.json",
-      "count": 103,
-      "sha256": "d19006c96c74c4a719f88b6a8be760501ed76a8a7fd551217f02c3fc9ca5349a"
+      "count": 101,
+      "sha256": "87b69da0a527160f776161ef340e1040dd9e55fce1face55cb56273dafd35674"
     },
     {
       "path": "words-018.json",
-      "count": 98,
-      "sha256": "a875d797419cf661c919459653027bfca8fc21237b5ae0fc8cff50e0531c8ed4"
+      "count": 97,
+      "sha256": "68eb6239b58d6d5eba9667e189e47fa7667a7eb9143742bf7b08a36dd87a4089"
     },
     {
       "path": "words-019.json",
@@ -120,8 +120,8 @@
     },
     {
       "path": "words-022.json",
-      "count": 68,
-      "sha256": "8e0313921d03b12107dfcf0e25577bcf185bb7b74232bf632b4b294e90e99f8f"
+      "count": 67,
+      "sha256": "1e095538f0cfe18d9ea43e2a6206ae8a1347a271d9aa0930adf11c533475cee3"
     },
     {
       "path": "words-023.json",
@@ -130,8 +130,8 @@
     },
     {
       "path": "words-024.json",
-      "count": 86,
-      "sha256": "6c761cea69430e15704693e774e07712b610aedd4b99d800dcca1042c8577821"
+      "count": 85,
+      "sha256": "c1b430329d9b776c4a3c2cc6443534c469e80efeb97295cf919e7499ff84cb3a"
     }
   ]
 }

@@ -41,7 +41,30 @@ Every change follows the same loop: edit files, run `npm run build`, commit the 
 ]
 ```
 
-Only `word` is required, plus at least one of `definition` or `translation`. `exampleSentence` is in the language being learned and `exampleTranslation` is the same sentence in the learner's language. `pos` (part of speech) is lowercase, such as `noun` or `verb`. `difficultyLevel` is a CEFR level. `audioUrl`, when present, must start with `https://`. The same word with the same `pos` cannot appear twice in one pack.
+Only `word` is required, plus at least one of `definition` or `translation`. `exampleSentence` is in the language being learned and `exampleTranslation` is the same sentence in the learner's language. `pos` (part of speech) is lowercase, such as `noun` or `verb`. `difficultyLevel` is a CEFR level. `audioUrl`, when present, must start with `https://`. A word can appear only once in a pack, whatever its `pos`.
+
+A word with more than one meaning, such as `cook` (a verb and a noun), is one entry. The first meaning goes in the fields above. Each further meaning goes in `meanings` (up to 10), with the same `pos`, `definition`, `translation`, `exampleSentence` and `exampleTranslation` fields. Each extra meaning needs a `definition` or a `translation`:
+
+```json
+{
+  "word": "cook",
+  "phonetic": "/kʊk/",
+  "definition": "to prepare food by heating it",
+  "translation": "nấu, nấu ăn",
+  "exampleSentence": "I cook dinner every evening.",
+  "exampleTranslation": "Tôi nấu bữa tối mỗi tối.",
+  "pos": "verb",
+  "meanings": [
+    {
+      "pos": "noun",
+      "definition": "a person whose job is to prepare and cook food",
+      "translation": "đầu bếp, người nấu ăn",
+      "exampleSentence": "My uncle is a cook in a small restaurant.",
+      "exampleTranslation": "Chú tôi là đầu bếp ở một nhà hàng nhỏ."
+    }
+  ]
+}
+```
 
 4. Run `npm run build`. It adds `wordCount` and `files` (with hashes) to your manifest, adds the pack to `catalog/<pair>.json`, and writes a `README.md` next to the words, a table that GitHub shows when someone opens the pack folder. Never edit that `README.md` by hand, because the next build overwrites it.
 

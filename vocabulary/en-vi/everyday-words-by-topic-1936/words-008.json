@@ -450,15 +450,6 @@
     "pos": "noun"
   },
   {
-    "word": "peel",
-    "phonetic": "/piːl/",
-    "definition": "the thick skin of fruits such as oranges, which you do not eat",
-    "translation": "vỏ (dày, không ăn)",
-    "exampleSentence": "Do not throw the orange peel on the floor.",
-    "exampleTranslation": "Đừng vứt vỏ cam xuống sàn.",
-    "pos": "noun"
-  },
-  {
     "word": "core",
     "phonetic": "/kɔːr/",
     "definition": "the hard central part of a fruit such as an apple",
@@ -483,15 +474,6 @@
     "translation": "hạt (to, cứng), hột",
     "exampleSentence": "Be careful, the cherry has a stone.",
     "exampleTranslation": "Cẩn thận nhé, quả anh đào có hạt cứng.",
-    "pos": "noun"
-  },
-  {
-    "word": "slice",
-    "phonetic": "/slaɪs/",
-    "definition": "a thin flat piece of food cut from a larger piece",
-    "translation": "lát",
-    "exampleSentence": "I ate a slice of watermelon.",
-    "exampleTranslation": "Tôi đã ăn một lát dưa hấu.",
     "pos": "noun"
   },
   {
