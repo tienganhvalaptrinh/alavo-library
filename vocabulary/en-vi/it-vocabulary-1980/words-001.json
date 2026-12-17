@@ -1,0 +1,3970 @@
+[
+  {
+    "word": "fix a bug",
+    "phonetic": "/ˈfɪks ə ˈbʌɡ/",
+    "translation": "sửa một lỗi",
+    "exampleSentence": "I fixed a bug in the login flow this morning.",
+    "exampleTranslation": "Sáng nay mình đã sửa một lỗi ở luồng đăng nhập.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a test",
+    "phonetic": "/ˈraɪt ə ˈtɛst/",
+    "translation": "viết test",
+    "exampleSentence": "Can you write a test for this edge case?",
+    "exampleTranslation": "Bạn viết test cho trường hợp biên này được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "open a pull request",
+    "phonetic": "/ˈoʊpən ə ˈpʊl rɪˌkwɛst/",
+    "translation": "mở pull request (yêu cầu gộp code)",
+    "exampleSentence": "I'll open a pull request once the tests pass.",
+    "exampleTranslation": "Test chạy qua là mình mở pull request.",
+    "pos": "collocation"
+  },
+  {
+    "word": "approve a pull request",
+    "phonetic": "/əˈpruv ə ˈpʊl rɪˌkwɛst/",
+    "translation": "duyệt pull request",
+    "exampleSentence": "Two people need to approve the pull request before we merge it.",
+    "exampleTranslation": "Cần hai người duyệt pull request thì mới gộp được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "review the code",
+    "phonetic": "/rɪˈvju ðə ˈkoʊd/",
+    "translation": "xem và góp ý code của người khác",
+    "exampleSentence": "Could you review the code before lunch?",
+    "exampleTranslation": "Bạn review code giúp mình trước giờ trưa được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "leave a comment",
+    "phonetic": "/ˈliv ə ˈkɑmɛnt/",
+    "translation": "để lại bình luận",
+    "exampleSentence": "I left a comment on line 42.",
+    "exampleTranslation": "Mình để lại bình luận ở dòng 42.",
+    "pos": "collocation"
+  },
+  {
+    "word": "address the feedback",
+    "phonetic": "/əˈdrɛs ðə ˈfidˌbæk/",
+    "translation": "sửa theo góp ý",
+    "exampleSentence": "I've addressed the feedback from yesterday's review.",
+    "exampleTranslation": "Mình đã sửa theo góp ý ở buổi review hôm qua.",
+    "pos": "collocation"
+  },
+  {
+    "word": "merge a branch",
+    "phonetic": "/ˈmɝdʒ ə ˈbræntʃ/",
+    "translation": "gộp nhánh code",
+    "exampleSentence": "Don't merge the branch until QA signs off.",
+    "exampleTranslation": "Đừng gộp nhánh cho tới khi QA đồng ý.",
+    "pos": "collocation"
+  },
+  {
+    "word": "resolve a conflict",
+    "phonetic": "/rɪˈzɑlv ə ˈkɑnflɪkt/",
+    "translation": "xử lý xung đột khi gộp code",
+    "exampleSentence": "I had to resolve a conflict in the config file.",
+    "exampleTranslation": "Mình phải xử lý xung đột trong file cấu hình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run the tests",
+    "phonetic": "/ˈrʌn ðə ˈtɛsts/",
+    "translation": "chạy test",
+    "exampleSentence": "Did you run the tests locally?",
+    "exampleTranslation": "Bạn đã chạy test ở máy mình chưa?",
+    "pos": "collocation"
+  },
+  {
+    "word": "break the build",
+    "phonetic": "/ˈbreɪk ðə ˈbɪld/",
+    "translation": "làm hỏng bản build",
+    "exampleSentence": "Someone broke the build with the last commit.",
+    "exampleTranslation": "Ai đó làm hỏng bản build ở commit vừa rồi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "push a commit",
+    "phonetic": "/ˈpʊʃ ə kəˈmɪt/",
+    "translation": "đẩy commit lên",
+    "exampleSentence": "I just pushed a commit with the fix.",
+    "exampleTranslation": "Mình vừa đẩy lên một commit có bản sửa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reproduce the issue",
+    "phonetic": "/ˌriprəˈdus ði ˈɪʃu/",
+    "translation": "làm lỗi xảy ra lại để kiểm tra",
+    "exampleSentence": "I can't reproduce the issue on my machine.",
+    "exampleTranslation": "Mình không làm lỗi xảy ra lại được trên máy mình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "raise a ticket",
+    "phonetic": "/ˈreɪz ə ˈtɪkɪt/",
+    "translation": "tạo ticket",
+    "exampleSentence": "Please raise a ticket so we can track it.",
+    "exampleTranslation": "Bạn tạo ticket để mọi người theo dõi nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "meet a deadline",
+    "phonetic": "/ˈmit ə ˈdɛdˌlaɪn/",
+    "translation": "kịp hạn chót",
+    "exampleSentence": "We won't meet the deadline without more help.",
+    "exampleTranslation": "Không có thêm người thì bọn mình không kịp hạn chót.",
+    "pos": "collocation"
+  },
+  {
+    "word": "ship a feature",
+    "phonetic": "/ˈʃɪp ə ˈfitʃɚ/",
+    "translation": "phát hành một tính năng",
+    "exampleSentence": "We shipped the feature last Friday.",
+    "exampleTranslation": "Bọn mình phát hành tính năng đó thứ Sáu tuần trước.",
+    "pos": "collocation"
+  },
+  {
+    "word": "clean up the code",
+    "phonetic": "/ˌklin ˈʌp ðə ˈkoʊd/",
+    "translation": "dọn lại code cho gọn",
+    "exampleSentence": "Let's clean up the code before we add more features.",
+    "exampleTranslation": "Mình dọn lại code trước khi thêm tính năng nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add some logging",
+    "phonetic": "/ˈæd səm ˈlɔɡɪŋ/",
+    "translation": "thêm log",
+    "exampleSentence": "I'll add some logging to see what's going on.",
+    "exampleTranslation": "Mình sẽ thêm log để xem chuyện gì đang xảy ra.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hit a limit",
+    "phonetic": "/ˈhɪt ə ˈlɪmɪt/",
+    "translation": "chạm giới hạn",
+    "exampleSentence": "We've hit a limit on the free plan.",
+    "exampleTranslation": "Bọn mình đã chạm giới hạn của gói miễn phí.",
+    "pos": "collocation"
+  },
+  {
+    "word": "deploy to production",
+    "phonetic": "/dɪˈplɔɪ tə prəˈdʌkʃən/",
+    "translation": "triển khai lên môi trường thật",
+    "exampleSentence": "We deploy to production every Tuesday.",
+    "exampleTranslation": "Bọn mình triển khai lên môi trường thật vào mỗi thứ Ba.",
+    "pos": "collocation"
+  },
+  {
+    "word": "create a ticket",
+    "phonetic": "/kriˈeɪt ə ˈtɪkɪt/",
+    "translation": "tạo một ticket mới",
+    "exampleSentence": "Please create a ticket for the login timeout before you forget the details.",
+    "exampleTranslation": "Bạn tạo một ticket cho lỗi hết hạn đăng nhập trước khi quên chi tiết nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assign a ticket",
+    "phonetic": "/əˈsaɪn ə ˈtɪkɪt/",
+    "translation": "giao ticket cho một người",
+    "exampleSentence": "Our lead assigned a ticket to me since I know the billing module.",
+    "exampleTranslation": "Trưởng nhóm giao một ticket cho mình vì mình rành module thanh toán.",
+    "pos": "collocation"
+  },
+  {
+    "word": "close a ticket",
+    "phonetic": "/ˈkloʊz ə ˈtɪkɪt/",
+    "translation": "đóng một ticket",
+    "exampleSentence": "I always close a ticket only after the fix is verified in staging.",
+    "exampleTranslation": "Mình chỉ đóng một ticket sau khi bản sửa được kiểm chứng trên staging.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reopen a ticket",
+    "phonetic": "/riˈoʊpən ə ˈtɪkɪt/",
+    "translation": "mở lại một ticket",
+    "exampleSentence": "QA had to reopen a ticket because the bug still shows up on mobile.",
+    "exampleTranslation": "QA phải mở lại một ticket vì lỗi vẫn xuất hiện trên di động.",
+    "pos": "collocation"
+  },
+  {
+    "word": "groom the backlog",
+    "phonetic": "/ˈɡrum ðə ˈbækˌlɔɡ/",
+    "translation": "rà soát và sắp xếp backlog",
+    "exampleSentence": "Every Thursday we groom the backlog and drop anything older than six months.",
+    "exampleTranslation": "Thứ Năm nào chúng mình cũng rà soát backlog và bỏ mọi thứ cũ hơn sáu tháng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "plan the sprint",
+    "phonetic": "/ˈplæn ðə ˈsprɪnt/",
+    "translation": "lập kế hoạch cho sprint",
+    "exampleSentence": "The whole team plans the sprint together on the first Monday of each cycle.",
+    "exampleTranslation": "Cả nhóm cùng lập kế hoạch sprint vào thứ Hai đầu tiên của mỗi chu kỳ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a sprint goal",
+    "phonetic": "/ˈsɛt ə ˈsprɪnt ˈɡoʊl/",
+    "translation": "đặt mục tiêu cho sprint",
+    "exampleSentence": "A good product owner will set a sprint goal that everyone can remember.",
+    "exampleTranslation": "Một product owner tốt sẽ đặt mục tiêu sprint mà ai cũng nhớ được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a user story",
+    "phonetic": "/ˈraɪt ə ˈjuzɚ ˈstɔri/",
+    "translation": "viết một user story",
+    "exampleSentence": "I'd rather write a user story than a ten-page spec nobody reads.",
+    "exampleTranslation": "Mình thà viết một user story còn hơn một bản spec mười trang không ai đọc.",
+    "pos": "collocation"
+  },
+  {
+    "word": "split the story",
+    "phonetic": "/ˈsplɪt ðə ˈstɔri/",
+    "translation": "tách story thành phần nhỏ hơn",
+    "exampleSentence": "That story is too big, so let's split the story into two tickets.",
+    "exampleTranslation": "Story đó quá lớn, nên mình tách story thành hai ticket nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add acceptance criteria",
+    "phonetic": "/ˈæd əkˈsɛptəns kraɪˈtɪriə/",
+    "translation": "thêm tiêu chí nghiệm thu",
+    "exampleSentence": "Could you add acceptance criteria before we estimate this ticket?",
+    "exampleTranslation": "Bạn thêm tiêu chí nghiệm thu trước khi tụi mình ước lượng ticket này được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a ticket",
+    "phonetic": "/ˈteɪk ə ˈtɪkɪt/",
+    "translation": "nhận một ticket về làm",
+    "exampleSentence": "I'll take a ticket from the top of the board after lunch.",
+    "exampleTranslation": "Sau bữa trưa mình sẽ nhận một ticket ở đầu bảng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "link an issue",
+    "phonetic": "/ˈlɪŋk ən ˈɪʃu/",
+    "translation": "liên kết một issue với issue khác",
+    "exampleSentence": "Remember to link an issue to the epic so the roadmap stays accurate.",
+    "exampleTranslation": "Nhớ liên kết một issue với epic để roadmap luôn chính xác.",
+    "pos": "collocation"
+  },
+  {
+    "word": "move a ticket",
+    "phonetic": "/ˈmuv ə ˈtɪkɪt/",
+    "translation": "chuyển ticket sang cột khác",
+    "exampleSentence": "Don't forget to move a ticket to Done once the release is out.",
+    "exampleTranslation": "Đừng quên chuyển một ticket sang Done khi bản phát hành đã lên.",
+    "pos": "collocation"
+  },
+  {
+    "word": "defer a task",
+    "phonetic": "/dɪˈfɜr ə ˈtæsk/",
+    "translation": "hoãn một công việc",
+    "exampleSentence": "We decided to defer a task until the next sprint because of the freeze.",
+    "exampleTranslation": "Chúng mình quyết định hoãn một công việc sang sprint sau vì đang code freeze.",
+    "pos": "collocation"
+  },
+  {
+    "word": "file a bug report",
+    "phonetic": "/ˈfaɪl ə ˈbʌɡ rɪˈpɔrt/",
+    "translation": "nộp một báo cáo lỗi",
+    "exampleSentence": "She filed a bug report with logs and exact steps to reproduce.",
+    "exampleTranslation": "Cô ấy nộp một báo cáo lỗi kèm log và các bước tái hiện chính xác.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set the priority",
+    "phonetic": "/ˈsɛt ðə praɪˈɔrəti/",
+    "translation": "đặt mức ưu tiên",
+    "exampleSentence": "The PM wants to set the priority to high for anything affecting payments.",
+    "exampleTranslation": "PM muốn đặt mức ưu tiên cao cho mọi thứ ảnh hưởng đến thanh toán.",
+    "pos": "collocation"
+  },
+  {
+    "word": "attach a screenshot",
+    "phonetic": "/əˈtætʃ ə ˈskrinˌʃɑt/",
+    "translation": "đính kèm ảnh chụp màn hình",
+    "exampleSentence": "Please attach a screenshot so the designer can see the misalignment.",
+    "exampleTranslation": "Bạn đính kèm ảnh chụp màn hình để designer thấy được chỗ bị lệch nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hold a retrospective",
+    "phonetic": "/ˈhoʊld ə ˌrɛtrəˈspɛktɪv/",
+    "translation": "tổ chức buổi retrospective",
+    "exampleSentence": "We hold a retrospective at the end of every two-week sprint.",
+    "exampleTranslation": "Chúng mình tổ chức một buổi retrospective vào cuối mỗi sprint hai tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "triage the bugs",
+    "phonetic": "/triˈɑʒ ðə ˈbʌɡz/",
+    "translation": "phân loại lỗi theo mức nghiêm trọng",
+    "exampleSentence": "Each Monday, our on-call engineer will triage the bugs from the weekend.",
+    "exampleTranslation": "Mỗi thứ Hai, kỹ sư trực sẽ phân loại các lỗi phát sinh cuối tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "log some time",
+    "phonetic": "/ˈlɔɡ sʌm ˈtaɪm/",
+    "translation": "ghi lại thời gian làm việc",
+    "exampleSentence": "Please log some time on the ticket so we can compare estimates.",
+    "exampleTranslation": "Bạn ghi lại thời gian làm việc trên ticket để tụi mình so sánh với ước lượng nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "call a meeting",
+    "phonetic": "/ˈkɔl ə ˈmitɪŋ/",
+    "translation": "triệu tập một cuộc họp",
+    "exampleSentence": "The manager called a meeting to settle the release date before Friday.",
+    "exampleTranslation": "Quản lý triệu tập một cuộc họp để chốt ngày phát hành trước thứ Sáu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "schedule a call",
+    "phonetic": "/ˈskɛdʒul ə ˈkɔl/",
+    "translation": "lên lịch một cuộc gọi",
+    "exampleSentence": "Can we schedule a call with the client for Wednesday afternoon?",
+    "exampleTranslation": "Mình lên lịch một cuộc gọi với khách hàng vào chiều thứ Tư được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "reschedule the meeting",
+    "phonetic": "/riˈskɛdʒul ðə ˈmitɪŋ/",
+    "translation": "dời lịch cuộc họp",
+    "exampleSentence": "I had to reschedule the meeting because the on-call rotation changed.",
+    "exampleTranslation": "Mình phải dời lịch cuộc họp vì lịch trực đã thay đổi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cancel the meeting",
+    "phonetic": "/ˈkænsəl ðə ˈmitɪŋ/",
+    "translation": "hủy cuộc họp",
+    "exampleSentence": "They cancelled the meeting after the lead posted the update in the team channel.",
+    "exampleTranslation": "Họ hủy cuộc họp sau khi trưởng nhóm đăng cập nhật lên kênh chung.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set the agenda",
+    "phonetic": "/ˈsɛt ði əˈdʒɛndə/",
+    "translation": "lập chương trình nghị sự",
+    "exampleSentence": "Whoever organizes the sync should set the agenda a day in advance.",
+    "exampleTranslation": "Ai tổ chức buổi sync thì nên lập chương trình nghị sự trước một ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take notes",
+    "phonetic": "/ˈteɪk ˈnoʊts/",
+    "translation": "ghi chép",
+    "exampleSentence": "Could you take notes during the call while I walk through the design?",
+    "exampleTranslation": "Bạn ghi chép trong cuộc gọi trong lúc mình trình bày thiết kế được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "send a recap",
+    "phonetic": "/ˈsɛnd ə ˈrikæp/",
+    "translation": "gửi bản tóm tắt sau họp",
+    "exampleSentence": "I'll send a recap to everyone right after the architecture review.",
+    "exampleTranslation": "Mình sẽ gửi bản tóm tắt cho mọi người ngay sau buổi review kiến trúc.",
+    "pos": "collocation"
+  },
+  {
+    "word": "chair the meeting",
+    "phonetic": "/ˈtʃɛr ðə ˈmitɪŋ/",
+    "translation": "chủ trì cuộc họp",
+    "exampleSentence": "Our tech lead usually chairs the meeting and keeps each topic to five minutes.",
+    "exampleTranslation": "Tech lead của tụi mình thường chủ trì cuộc họp và giới hạn mỗi chủ đề năm phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "raise a concern",
+    "phonetic": "/ˈreɪz ə kənˈsɝn/",
+    "translation": "nêu một mối lo ngại",
+    "exampleSentence": "Someone should raise a concern about the migration plan before we commit.",
+    "exampleTranslation": "Ai đó nên nêu một mối lo ngại về kế hoạch migrate trước khi tụi mình chốt.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make a point",
+    "phonetic": "/ˈmeɪk ə ˈpɔɪnt/",
+    "translation": "đưa ra một luận điểm",
+    "exampleSentence": "She made a point about test coverage that nobody could really argue with.",
+    "exampleTranslation": "Cô ấy đưa ra một luận điểm về độ phủ test mà không ai phản bác nổi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reach a consensus",
+    "phonetic": "/ˈritʃ ə kənˈsɛnsəs/",
+    "translation": "đạt được sự đồng thuận",
+    "exampleSentence": "After an hour of debate, the group finally reached a consensus on the API design.",
+    "exampleTranslation": "Sau một giờ tranh luận, cả nhóm cuối cùng đã đạt được đồng thuận về thiết kế API.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a vote",
+    "phonetic": "/ˈteɪk ə ˈvoʊt/",
+    "translation": "biểu quyết",
+    "exampleSentence": "Nobody agreed, so we took a vote and went with the simpler option.",
+    "exampleTranslation": "Không ai đồng ý với nhau nên tụi mình biểu quyết và chọn phương án đơn giản hơn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "share your screen",
+    "phonetic": "/ˈʃɛr jɔr ˈskrin/",
+    "translation": "chia sẻ màn hình",
+    "exampleSentence": "Could you share your screen so we can see the failing dashboard?",
+    "exampleTranslation": "Bạn chia sẻ màn hình để tụi mình xem cái dashboard đang lỗi được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "mute your mic",
+    "phonetic": "/ˈmjut jɔr ˈmaɪk/",
+    "translation": "tắt micro của mình",
+    "exampleSentence": "Please mute your mic when you're not talking, the background noise is loud.",
+    "exampleTranslation": "Bạn tắt micro khi không nói nhé, tiếng ồn nền lớn quá.",
+    "pos": "collocation"
+  },
+  {
+    "word": "join the call",
+    "phonetic": "/ˈdʒɔɪn ðə ˈkɔl/",
+    "translation": "tham gia cuộc gọi",
+    "exampleSentence": "I'll join the call in five minutes, I'm finishing a deploy.",
+    "exampleTranslation": "Năm phút nữa mình vào cuộc gọi, mình đang làm nốt một lần deploy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give a demo",
+    "phonetic": "/ˈɡɪv ə ˈdɛmoʊ/",
+    "translation": "trình diễn bản demo",
+    "exampleSentence": "On Friday, the intern will give a demo of the new search feature.",
+    "exampleTranslation": "Thứ Sáu này, bạn thực tập sinh sẽ trình diễn demo tính năng tìm kiếm mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "present a proposal",
+    "phonetic": "/prɪˈzɛnt ə prəˈpoʊzəl/",
+    "translation": "trình bày một đề xuất",
+    "exampleSentence": "He presented a proposal to move our logs to a managed service.",
+    "exampleTranslation": "Anh ấy trình bày một đề xuất chuyển log sang một dịch vụ được quản lý.",
+    "pos": "collocation"
+  },
+  {
+    "word": "field a question",
+    "phonetic": "/ˈfild ə ˈkwɛstʃən/",
+    "translation": "trả lời câu hỏi từ người nghe",
+    "exampleSentence": "The architect calmly fielded a question about the cost of the new cluster.",
+    "exampleTranslation": "Kiến trúc sư bình tĩnh trả lời câu hỏi về chi phí của cụm máy chủ mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assign an action item",
+    "phonetic": "/əˈsaɪn ən ˈækʃən ˈaɪtəm/",
+    "translation": "giao một đầu việc sau họp",
+    "exampleSentence": "At the end, the PM assigned an action item to each person in the room.",
+    "exampleTranslation": "Cuối buổi, PM giao một đầu việc cho từng người có mặt trong phòng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "have a quick sync",
+    "phonetic": "/ˈhæv ə ˈkwɪk ˈsɪŋk/",
+    "translation": "họp đồng bộ nhanh",
+    "exampleSentence": "Let's have a quick sync tomorrow morning instead of writing a long thread.",
+    "exampleTranslation": "Sáng mai mình họp đồng bộ nhanh thay vì viết một chuỗi tin nhắn dài nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give an update",
+    "phonetic": "/ˈɡɪv ən ˈʌpˌdeɪt/",
+    "translation": "cập nhật tình hình",
+    "exampleSentence": "I'd like to give an update on the payment integration before we start.",
+    "exampleTranslation": "Mình muốn cập nhật tình hình phần tích hợp thanh toán trước khi bắt đầu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "report progress",
+    "phonetic": "/rɪˈpɔrt ˈproʊɡrɛs/",
+    "translation": "báo cáo tiến độ",
+    "exampleSentence": "He reports progress in the channel every afternoon so nobody has to ask.",
+    "exampleTranslation": "Anh ấy báo cáo tiến độ trên kênh chung mỗi chiều nên không ai phải hỏi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make progress",
+    "phonetic": "/ˈmeɪk ˈproʊɡrɛs/",
+    "translation": "đạt được tiến triển",
+    "exampleSentence": "We made progress on the caching layer, but the tests are still red.",
+    "exampleTranslation": "Tụi mình đã có tiến triển ở lớp cache, nhưng test vẫn đang đỏ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "track progress",
+    "phonetic": "/ˈtræk ˈproʊɡrɛs/",
+    "translation": "theo dõi tiến độ",
+    "exampleSentence": "The PM uses a simple board to track progress across all three squads.",
+    "exampleTranslation": "PM dùng một cái bảng đơn giản để theo dõi tiến độ của cả ba nhóm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hit a blocker",
+    "phonetic": "/ˈhɪt ə ˈblɑkɚ/",
+    "translation": "gặp phải một thứ cản trở",
+    "exampleSentence": "Yesterday I hit a blocker when the staging database refused my credentials.",
+    "exampleTranslation": "Hôm qua mình gặp một thứ cản trở khi database staging từ chối thông tin đăng nhập.",
+    "pos": "collocation"
+  },
+  {
+    "word": "flag a blocker",
+    "phonetic": "/ˈflæɡ ə ˈblɑkɚ/",
+    "translation": "báo một vấn đề đang cản trở",
+    "exampleSentence": "If you're stuck, flag a blocker in the standup right away.",
+    "exampleTranslation": "Nếu bạn bị kẹt, hãy báo ngay vấn đề cản trở trong buổi standup.",
+    "pos": "collocation"
+  },
+  {
+    "word": "unblock a teammate",
+    "phonetic": "/ʌnˈblɑk ə ˈtimˌmeɪt/",
+    "translation": "gỡ vướng cho đồng đội",
+    "exampleSentence": "I spent the morning trying to unblock a teammate stuck on the CI pipeline.",
+    "exampleTranslation": "Mình dành cả buổi sáng để gỡ vướng cho một đồng đội đang kẹt ở pipeline CI.",
+    "pos": "collocation"
+  },
+  {
+    "word": "ask for help",
+    "phonetic": "/ˈæsk fɚ ˈhɛlp/",
+    "translation": "nhờ giúp đỡ",
+    "exampleSentence": "Don't hesitate to ask for help if a task takes longer than expected.",
+    "exampleTranslation": "Đừng ngại nhờ giúp đỡ nếu một việc mất nhiều thời gian hơn dự kiến.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take ownership",
+    "phonetic": "/ˈteɪk ˈoʊnɚˌʃɪp/",
+    "translation": "nhận trách nhiệm chính",
+    "exampleSentence": "Our new hire wants to take ownership of the notification service.",
+    "exampleTranslation": "Bạn mới của nhóm muốn nhận trách nhiệm chính cho service thông báo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "send a status report",
+    "phonetic": "/ˈsɛnd ə ˈstætəs rɪˈpɔrt/",
+    "translation": "gửi báo cáo tình trạng",
+    "exampleSentence": "She sends a status report to the stakeholders at the end of each week.",
+    "exampleTranslation": "Cô ấy gửi báo cáo tình trạng cho các bên liên quan vào cuối mỗi tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give a heads-up",
+    "phonetic": "/ˈɡɪv ə ˈhɛdz ʌp/",
+    "translation": "báo trước cho ai đó",
+    "exampleSentence": "Let me give a heads-up that the staging server will restart at noon.",
+    "exampleTranslation": "Mình báo trước là server staging sẽ khởi động lại vào buổi trưa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a day off",
+    "phonetic": "/ˈteɪk ə ˈdeɪ ˈɔf/",
+    "translation": "nghỉ một ngày",
+    "exampleSentence": "I'm going to take a day off on Monday, so please check with the lead.",
+    "exampleTranslation": "Thứ Hai mình sẽ nghỉ một ngày, nên bạn cứ hỏi trưởng nhóm nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "complete the migration",
+    "phonetic": "/kəmˈplit ðə maɪˈɡreɪʃən/",
+    "translation": "hoàn tất việc migrate",
+    "exampleSentence": "We finally completed the migration to the new database last night.",
+    "exampleTranslation": "Tối qua tụi mình cuối cùng đã hoàn tất việc migrate sang database mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "tackle an issue",
+    "phonetic": "/ˈtækəl ən ˈɪʃu/",
+    "translation": "bắt tay xử lý một vấn đề",
+    "exampleSentence": "Today I'm planning to tackle an issue that has been open for weeks.",
+    "exampleTranslation": "Hôm nay mình định bắt tay xử lý một vấn đề đã mở suốt nhiều tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "lose a day",
+    "phonetic": "/ˈluz ə ˈdeɪ/",
+    "translation": "mất trắng một ngày làm việc",
+    "exampleSentence": "I lost a day chasing a flaky test that turned out to be a typo.",
+    "exampleTranslation": "Mình mất trắng một ngày đi đuổi một test chập chờn hóa ra chỉ là lỗi chính tả.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hit a milestone",
+    "phonetic": "/ˈhɪt ə ˈmaɪlˌstoʊn/",
+    "translation": "đạt một cột mốc",
+    "exampleSentence": "Great news, the team hit a milestone and the beta is now live.",
+    "exampleTranslation": "Tin vui là nhóm đã đạt một cột mốc và bản beta đã chạy thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "miss a milestone",
+    "phonetic": "/ˈmɪs ə ˈmaɪlˌstoʊn/",
+    "translation": "lỡ một cột mốc",
+    "exampleSentence": "We missed a milestone because the vendor changed their API without warning.",
+    "exampleTranslation": "Tụi mình lỡ một cột mốc vì bên cung cấp đổi API mà không báo trước.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set expectations",
+    "phonetic": "/ˈsɛt ˌɛkspɛkˈteɪʃənz/",
+    "translation": "thống nhất kỳ vọng rõ ràng",
+    "exampleSentence": "A clear message early on helps to set expectations with the client.",
+    "exampleTranslation": "Một thông điệp rõ ràng từ sớm giúp thống nhất kỳ vọng với khách hàng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "keep a to-do list",
+    "phonetic": "/ˈkip ə ˈtu du ˈlɪst/",
+    "translation": "giữ danh sách việc cần làm",
+    "exampleSentence": "I keep a to-do list in my notes so I never skip a task.",
+    "exampleTranslation": "Mình giữ một danh sách việc cần làm trong ghi chú để không bỏ sót việc nào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "juggle several tasks",
+    "phonetic": "/ˈdʒʌɡəl ˈsɛvrəl ˈtæsks/",
+    "translation": "xử lý nhiều việc cùng lúc",
+    "exampleSentence": "As a lead, I often juggle several tasks while handling urgent messages.",
+    "exampleTranslation": "Là trưởng nhóm, mình thường xử lý nhiều việc cùng lúc và vẫn trả lời tin nhắn gấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give an estimate",
+    "phonetic": "/ˈɡɪv ən ˈɛstəmət/",
+    "translation": "đưa ra một ước lượng",
+    "exampleSentence": "Can you give an estimate for the search feature by tomorrow morning?",
+    "exampleTranslation": "Bạn đưa ra một ước lượng cho tính năng tìm kiếm trước sáng mai được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "estimate the effort",
+    "phonetic": "/ˈɛstəˌmeɪt ði ˈɛfɚt/",
+    "translation": "ước tính công sức cần bỏ ra",
+    "exampleSentence": "It's hard to estimate the effort when the requirements keep changing every day.",
+    "exampleTranslation": "Khó mà ước tính công sức khi yêu cầu cứ thay đổi mỗi ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "pad the estimate",
+    "phonetic": "/ˈpæd ði ˈɛstəmət/",
+    "translation": "cộng thêm dự phòng vào ước lượng",
+    "exampleSentence": "Experienced developers tend to pad the estimate because surprises always happen.",
+    "exampleTranslation": "Dev nhiều kinh nghiệm hay cộng thêm dự phòng vào ước lượng vì bất ngờ luôn xảy ra.",
+    "pos": "collocation"
+  },
+  {
+    "word": "underestimate the complexity",
+    "phonetic": "/ˌʌndɚˈɛstəˌmeɪt ðə kəmˈplɛksəti/",
+    "translation": "đánh giá thấp độ phức tạp",
+    "exampleSentence": "I underestimated the complexity of the payment flow and missed the first date.",
+    "exampleTranslation": "Mình đánh giá thấp độ phức tạp của luồng thanh toán và trễ mốc đầu tiên.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a deadline",
+    "phonetic": "/ˈsɛt ə ˈdɛdˌlaɪn/",
+    "translation": "đặt hạn chót",
+    "exampleSentence": "The client wants to set a deadline before the big marketing campaign.",
+    "exampleTranslation": "Khách hàng muốn đặt hạn chót trước chiến dịch marketing lớn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "miss a deadline",
+    "phonetic": "/ˈmɪs ə ˈdɛdˌlaɪn/",
+    "translation": "trễ hạn chót",
+    "exampleSentence": "We missed a deadline twice last quarter because of unclear requirements.",
+    "exampleTranslation": "Quý trước tụi mình trễ hạn chót hai lần vì yêu cầu không rõ ràng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "extend the deadline",
+    "phonetic": "/ɪkˈstɛnd ðə ˈdɛdˌlaɪn/",
+    "translation": "kéo dài thêm thời hạn",
+    "exampleSentence": "The product team agreed to extend the deadline by one week.",
+    "exampleTranslation": "Nhóm sản phẩm đồng ý kéo dài thời hạn thêm một tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "negotiate a deadline",
+    "phonetic": "/nɪˈɡoʊʃiˌeɪt ə ˈdɛdˌlaɪn/",
+    "translation": "thương lượng một thời hạn hợp lý",
+    "exampleSentence": "I'm trying to negotiate a deadline that is realistic for the whole team.",
+    "exampleTranslation": "Mình đang cố thương lượng một thời hạn thực tế cho cả nhóm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hit the target date",
+    "phonetic": "/ˈhɪt ðə ˈtɑrɡɪt ˈdeɪt/",
+    "translation": "đúng ngày mục tiêu",
+    "exampleSentence": "If nothing goes wrong, we should hit the target date with a day to spare.",
+    "exampleTranslation": "Nếu không có gì hỏng, tụi mình sẽ kịp ngày mục tiêu và còn dư một ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add a buffer",
+    "phonetic": "/ˈæd ə ˈbʌfɚ/",
+    "translation": "thêm thời gian đệm vào kế hoạch",
+    "exampleSentence": "I always add a buffer for testing and code review when I plan.",
+    "exampleTranslation": "Khi lên kế hoạch, mình luôn thêm thời gian đệm cho test và code review.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a spike",
+    "phonetic": "/ˈrʌn ə ˈspaɪk/",
+    "translation": "làm spike khảo sát kỹ thuật",
+    "exampleSentence": "We ran a spike to find out how hard the integration really is.",
+    "exampleTranslation": "Tụi mình làm một spike để biết việc tích hợp thật sự khó đến đâu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assign story points",
+    "phonetic": "/əˈsaɪn ˈstɔri ˈpɔɪnts/",
+    "translation": "gán story point cho công việc",
+    "exampleSentence": "During planning, we assign story points using a simple one to five scale.",
+    "exampleTranslation": "Khi lập kế hoạch, tụi mình gán story point theo thang đơn giản từ một đến năm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "promise a delivery date",
+    "phonetic": "/ˈprɑmɪs ə dɪˈlɪvəri ˈdeɪt/",
+    "translation": "hứa một ngày giao hàng",
+    "exampleSentence": "Don't promise a delivery date before you have talked to the backend team.",
+    "exampleTranslation": "Đừng hứa một ngày giao hàng khi chưa nói chuyện với nhóm backend.",
+    "pos": "collocation"
+  },
+  {
+    "word": "shorten the timeline",
+    "phonetic": "/ˈʃɔrtn̩ ðə ˈtaɪmˌlaɪn/",
+    "translation": "rút ngắn tiến trình thực hiện",
+    "exampleSentence": "Using feature flags helped us shorten the timeline by almost two weeks.",
+    "exampleTranslation": "Dùng feature flag giúp tụi mình rút ngắn tiến trình gần hai tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cut corners",
+    "phonetic": "/ˈkʌt ˈkɔrnɚz/",
+    "translation": "làm ẩu để chạy cho kịp",
+    "exampleSentence": "Under pressure, some teams cut corners and pay for it with outages later.",
+    "exampleTranslation": "Dưới áp lực, vài nhóm làm ẩu rồi phải trả giá bằng sự cố về sau.",
+    "pos": "collocation"
+  },
+  {
+    "word": "work overtime",
+    "phonetic": "/ˈwɝk ˈoʊvɚˌtaɪm/",
+    "translation": "làm thêm giờ",
+    "exampleSentence": "I had to work overtime last weekend to fix the broken release.",
+    "exampleTranslation": "Cuối tuần trước mình phải làm thêm giờ để sửa bản phát hành bị hỏng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "pull an all-nighter",
+    "phonetic": "/ˈpʊl ən ˈɔl ˈnaɪɾɚ/",
+    "translation": "thức trắng đêm làm việc",
+    "exampleSentence": "Before the launch, half the team pulled an all-nighter to finish the migration.",
+    "exampleTranslation": "Trước ngày ra mắt, nửa nhóm thức trắng đêm để hoàn tất migration.",
+    "pos": "collocation"
+  },
+  {
+    "word": "revise the estimate",
+    "phonetic": "/rɪˈvaɪz ði ˈɛstəmət/",
+    "translation": "điều chỉnh lại ước lượng",
+    "exampleSentence": "After the spike, we had to revise the estimate and tell the client.",
+    "exampleTranslation": "Sau spike, tụi mình phải điều chỉnh lại ước lượng và báo cho khách hàng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "identify the risks",
+    "phonetic": "/aɪˈdɛntəˌfaɪ ðə ˈrɪsks/",
+    "translation": "xác định các rủi ro",
+    "exampleSentence": "Let's identify the risks early so they don't surprise us near the release.",
+    "exampleTranslation": "Mình xác định các rủi ro từ sớm để chúng không làm bất ngờ lúc gần phát hành.",
+    "pos": "collocation"
+  },
+  {
+    "word": "exceed the budget",
+    "phonetic": "/ɪkˈsid ðə ˈbʌdʒɪt/",
+    "translation": "vượt ngân sách",
+    "exampleSentence": "The extra load tests will exceed the budget we set for the quarter.",
+    "exampleTranslation": "Các bài load test thêm sẽ vượt ngân sách mà tụi mình đặt cho quý này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "gather requirements",
+    "phonetic": "/ˈɡæðɚ rɪˈkwaɪɚmənts/",
+    "translation": "thu thập yêu cầu",
+    "exampleSentence": "Our business analyst will gather requirements from sales and support this week.",
+    "exampleTranslation": "Business analyst của tụi mình sẽ thu thập yêu cầu từ bên bán hàng và hỗ trợ tuần này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "clarify the requirements",
+    "phonetic": "/ˈklɛrəˌfaɪ ðə rɪˈkwaɪɚmənts/",
+    "translation": "làm rõ yêu cầu",
+    "exampleSentence": "Before coding, I always clarify the requirements with the product owner.",
+    "exampleTranslation": "Trước khi code, mình luôn làm rõ yêu cầu với product owner.",
+    "pos": "collocation"
+  },
+  {
+    "word": "define the scope",
+    "phonetic": "/dɪˈfaɪn ðə ˈskoʊp/",
+    "translation": "xác định phạm vi",
+    "exampleSentence": "The first step is to define the scope so everyone agrees on what's in.",
+    "exampleTranslation": "Bước đầu là xác định phạm vi để ai cũng đồng ý cái gì nằm trong đó.",
+    "pos": "collocation"
+  },
+  {
+    "word": "expand the scope",
+    "phonetic": "/ɪkˈspænd ðə ˈskoʊp/",
+    "translation": "mở rộng phạm vi",
+    "exampleSentence": "Stakeholders keep trying to expand the scope after the design is approved.",
+    "exampleTranslation": "Các bên liên quan cứ cố mở rộng phạm vi sau khi thiết kế đã được duyệt.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reduce the scope",
+    "phonetic": "/rɪˈdus ðə ˈskoʊp/",
+    "translation": "thu hẹp phạm vi",
+    "exampleSentence": "To hit the date, we agreed to reduce the scope and drop the export feature.",
+    "exampleTranslation": "Để kịp ngày, tụi mình đồng ý thu hẹp phạm vi và bỏ tính năng xuất file.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add a requirement",
+    "phonetic": "/ˈæd ə rɪˈkwaɪɚmənt/",
+    "translation": "thêm một yêu cầu mới",
+    "exampleSentence": "The client wants to add a requirement for single sign-on in this release.",
+    "exampleTranslation": "Khách hàng muốn thêm một yêu cầu đăng nhập một lần trong bản phát hành này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "get approval",
+    "phonetic": "/ˈɡɛt əˈpruvəl/",
+    "translation": "xin được phê duyệt",
+    "exampleSentence": "You must get approval from legal before storing any personal data.",
+    "exampleTranslation": "Bạn phải xin được phê duyệt từ bên pháp lý trước khi lưu bất kỳ dữ liệu cá nhân nào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a spec",
+    "phonetic": "/ˈraɪt ə ˈspɛk/",
+    "translation": "viết tài liệu đặc tả",
+    "exampleSentence": "She wrote a spec for the new API in less than two days.",
+    "exampleTranslation": "Cô ấy viết tài liệu đặc tả cho API mới trong chưa đầy hai ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "draft a proposal",
+    "phonetic": "/ˈdræft ə prəˈpoʊzəl/",
+    "translation": "soạn nháp một đề xuất",
+    "exampleSentence": "He drafted a proposal for the pricing page and sent it to design.",
+    "exampleTranslation": "Anh ấy soạn nháp một đề xuất cho trang bảng giá rồi gửi sang bên thiết kế.",
+    "pos": "collocation"
+  },
+  {
+    "word": "prioritize features",
+    "phonetic": "/praɪˈɔrəˌtaɪz ˈfitʃɚz/",
+    "translation": "ưu tiên các tính năng",
+    "exampleSentence": "Let's prioritize features by impact, not by who asked loudest.",
+    "exampleTranslation": "Mình ưu tiên các tính năng theo tác động, không theo người đòi to nhất.",
+    "pos": "collocation"
+  },
+  {
+    "word": "gather feedback",
+    "phonetic": "/ˈɡæðɚ ˈfidˌbæk/",
+    "translation": "thu thập phản hồi",
+    "exampleSentence": "The team will gather feedback from beta users before the public launch.",
+    "exampleTranslation": "Nhóm sẽ thu thập phản hồi từ người dùng beta trước khi ra mắt rộng rãi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "interview users",
+    "phonetic": "/ˈɪntɚˌvju ˈjuzɚz/",
+    "translation": "phỏng vấn người dùng",
+    "exampleSentence": "Our designer likes to interview users before drawing a single screen.",
+    "exampleTranslation": "Designer của tụi mình thích phỏng vấn người dùng trước khi vẽ bất kỳ màn hình nào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "challenge an assumption",
+    "phonetic": "/ˈtʃælɪndʒ ən əˈsʌmpʃən/",
+    "translation": "đặt nghi vấn cho một giả định",
+    "exampleSentence": "A good engineer isn't afraid to challenge an assumption in a spec review.",
+    "exampleTranslation": "Một kỹ sư giỏi không ngại đặt nghi vấn cho một giả định trong buổi review spec.",
+    "pos": "collocation"
+  },
+  {
+    "word": "validate an assumption",
+    "phonetic": "/ˈvælɪˌdeɪt ən əˈsʌmpʃən/",
+    "translation": "kiểm chứng một giả định bằng dữ liệu",
+    "exampleSentence": "We ran a quick survey to validate an assumption about mobile usage.",
+    "exampleTranslation": "Tụi mình chạy một khảo sát nhanh để kiểm chứng giả định về việc dùng di động.",
+    "pos": "collocation"
+  },
+  {
+    "word": "handle an edge case",
+    "phonetic": "/ˈhændəl ən ˈɛdʒ ˈkeɪs/",
+    "translation": "xử lý một trường hợp biên",
+    "exampleSentence": "Nobody remembered to handle an edge case for empty files, and production crashed.",
+    "exampleTranslation": "Không ai nhớ xử lý một trường hợp biên cho file rỗng, và production đã sập.",
+    "pos": "collocation"
+  },
+  {
+    "word": "meet the requirements",
+    "phonetic": "/ˈmit ðə rɪˈkwaɪɚmənts/",
+    "translation": "đáp ứng các yêu cầu",
+    "exampleSentence": "The new checkout flow doesn't meet the requirements from the finance team.",
+    "exampleTranslation": "Luồng thanh toán mới không đáp ứng các yêu cầu của bên tài chính.",
+    "pos": "collocation"
+  },
+  {
+    "word": "draw the line",
+    "phonetic": "/ˈdrɔ ðə ˈlaɪn/",
+    "translation": "vạch ranh giới không vượt qua",
+    "exampleSentence": "At some point a lead has to draw the line and say no.",
+    "exampleTranslation": "Đến một lúc nào đó, người dẫn dắt phải vạch ranh giới và nói không.",
+    "pos": "collocation"
+  },
+  {
+    "word": "deliver value",
+    "phonetic": "/dɪˈlɪvɚ ˈvælju/",
+    "translation": "mang lại giá trị",
+    "exampleSentence": "Fancy features don't matter unless they deliver value to real users.",
+    "exampleTranslation": "Tính năng hoa mỹ không quan trọng nếu không mang lại giá trị cho người dùng thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "request a change",
+    "phonetic": "/rɪˈkwɛst ə ˈtʃeɪndʒ/",
+    "translation": "yêu cầu một thay đổi",
+    "exampleSentence": "Sales requested a change to the invoice layout two days before the demo.",
+    "exampleTranslation": "Bên sales yêu cầu một thay đổi ở bố cục hóa đơn hai ngày trước buổi demo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "build a prototype",
+    "phonetic": "/ˈbɪld ə ˈproʊtəˌtaɪp/",
+    "translation": "dựng một bản mẫu",
+    "exampleSentence": "In a day, I managed to build a prototype that stakeholders could click through.",
+    "exampleTranslation": "Trong một ngày, mình dựng được một bản mẫu để các bên liên quan bấm thử.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make a decision",
+    "phonetic": "/ˈmeɪk ə dɪˈsɪʒən/",
+    "translation": "đưa ra quyết định",
+    "exampleSentence": "The team had to make a decision before the vendor contract expired.",
+    "exampleTranslation": "Nhóm phải đưa ra quyết định trước khi hợp đồng với nhà cung cấp hết hạn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "weigh the options",
+    "phonetic": "/ˈweɪ ði ˈɑpʃənz/",
+    "translation": "cân nhắc các lựa chọn",
+    "exampleSentence": "Take a day to weigh the options before picking a database.",
+    "exampleTranslation": "Hãy dành một ngày để cân nhắc các lựa chọn trước khi chọn database.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make a trade-off",
+    "phonetic": "/ˈmeɪk ə ˈtreɪd ˌɔf/",
+    "translation": "đánh đổi giữa hai thứ",
+    "exampleSentence": "With a small team, you often make a trade-off between speed and polish.",
+    "exampleTranslation": "Với một nhóm nhỏ, bạn thường phải đánh đổi giữa tốc độ và độ hoàn thiện.",
+    "pos": "collocation"
+  },
+  {
+    "word": "evaluate the alternatives",
+    "phonetic": "/ɪˈvæljuˌeɪt ði ɔlˈtɝnətɪvz/",
+    "translation": "đánh giá các phương án thay thế",
+    "exampleSentence": "Before choosing a queue, she evaluated the alternatives and measured each one.",
+    "exampleTranslation": "Trước khi chọn hàng đợi, cô ấy đánh giá các phương án thay thế và đo từng cái.",
+    "pos": "collocation"
+  },
+  {
+    "word": "propose a solution",
+    "phonetic": "/prəˈpoʊz ə səˈluʃən/",
+    "translation": "đề xuất một giải pháp",
+    "exampleSentence": "Could you propose a solution along with the problem next time?",
+    "exampleTranslation": "Lần sau bạn đề xuất một giải pháp cùng với vấn đề được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "draw a diagram",
+    "phonetic": "/ˈdrɔ ə ˈdaɪəˌɡræm/",
+    "translation": "vẽ một sơ đồ",
+    "exampleSentence": "It helps to draw a diagram before explaining how the services talk.",
+    "exampleTranslation": "Vẽ một sơ đồ trước khi giải thích các service nói chuyện với nhau sẽ dễ hiểu hơn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "sketch an architecture",
+    "phonetic": "/ˈskɛtʃ ən ˈɑrkɪˌtɛktʃɚ/",
+    "translation": "phác thảo một kiến trúc",
+    "exampleSentence": "On the whiteboard, he sketched an architecture with three services and a queue.",
+    "exampleTranslation": "Trên bảng trắng, anh ấy phác thảo một kiến trúc gồm ba service và một hàng đợi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a design doc",
+    "phonetic": "/ˈraɪt ə dɪˈzaɪn ˈdɑk/",
+    "translation": "viết tài liệu thiết kế",
+    "exampleSentence": "I wrote a design doc so reviewers could comment before any coding started.",
+    "exampleTranslation": "Mình viết một tài liệu thiết kế để người review góp ý trước khi bắt đầu code.",
+    "pos": "collocation"
+  },
+  {
+    "word": "review the design",
+    "phonetic": "/rɪˈvju ðə dɪˈzaɪn/",
+    "translation": "xem xét bản thiết kế",
+    "exampleSentence": "The senior engineers will review the design on Thursday before anyone starts coding.",
+    "exampleTranslation": "Các kỹ sư senior sẽ xem xét bản thiết kế vào thứ Năm trước khi ai bắt đầu code.",
+    "pos": "collocation"
+  },
+  {
+    "word": "document the decision",
+    "phonetic": "/ˈdɑkjəˌmɛnt ðə dɪˈsɪʒən/",
+    "translation": "ghi lại quyết định đã chốt",
+    "exampleSentence": "Always document the decision so future teammates understand why we chose it.",
+    "exampleTranslation": "Luôn ghi lại quyết định đã chốt để đồng đội sau này hiểu vì sao tụi mình chọn vậy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "justify the choice",
+    "phonetic": "/ˈdʒʌstəˌfaɪ ðə ˈtʃɔɪs/",
+    "translation": "giải thích lý do cho lựa chọn",
+    "exampleSentence": "Be ready to justify the choice when the architect asks about performance.",
+    "exampleTranslation": "Hãy sẵn sàng giải thích lý do cho lựa chọn khi kiến trúc sư hỏi về hiệu năng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take an approach",
+    "phonetic": "/ˈteɪk ən əˈproʊtʃ/",
+    "translation": "chọn một cách tiếp cận",
+    "exampleSentence": "Let's take an approach that keeps the old API working for a while.",
+    "exampleTranslation": "Mình chọn một cách tiếp cận vẫn giữ API cũ hoạt động thêm một thời gian.",
+    "pos": "collocation"
+  },
+  {
+    "word": "follow a pattern",
+    "phonetic": "/ˈfɑloʊ ə ˈpætɚn/",
+    "translation": "làm theo một mẫu thiết kế",
+    "exampleSentence": "Please follow a pattern that already exists in the codebase.",
+    "exampleTranslation": "Bạn làm theo một mẫu thiết kế đã có sẵn trong codebase nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "introduce a dependency",
+    "phonetic": "/ˌɪntrəˈdus ə dɪˈpɛndənsi/",
+    "translation": "thêm một thư viện phụ thuộc",
+    "exampleSentence": "Adding that library will introduce a dependency we'll have to maintain forever.",
+    "exampleTranslation": "Thêm thư viện đó sẽ kéo theo một phụ thuộc mà tụi mình phải bảo trì mãi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reduce complexity",
+    "phonetic": "/rɪˈdus kəmˈplɛksəti/",
+    "translation": "giảm độ phức tạp",
+    "exampleSentence": "Splitting the function should reduce complexity and make testing a lot easier.",
+    "exampleTranslation": "Tách hàm ra sẽ giảm độ phức tạp và làm việc test dễ hơn nhiều.",
+    "pos": "collocation"
+  },
+  {
+    "word": "avoid over-engineering",
+    "phonetic": "/əˈvɔɪd ˌoʊvɚˌɛndʒəˈnɪrɪŋ/",
+    "translation": "tránh thiết kế quá mức cần thiết",
+    "exampleSentence": "Let's avoid over-engineering and ship the simplest thing that works.",
+    "exampleTranslation": "Mình tránh thiết kế quá mức và phát hành thứ đơn giản nhất mà chạy được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "incur technical debt",
+    "phonetic": "/ɪnˈkɝ ˈtɛknɪkəl ˈdɛt/",
+    "translation": "gây ra nợ kỹ thuật",
+    "exampleSentence": "Skipping the tests now will incur technical debt that we pay for later.",
+    "exampleTranslation": "Bỏ qua test bây giờ sẽ gây ra nợ kỹ thuật mà sau này tụi mình phải trả.",
+    "pos": "collocation"
+  },
+  {
+    "word": "refactor the module",
+    "phonetic": "/riˈfæktɚ ðə ˈmɑdʒul/",
+    "translation": "tái cấu trúc module",
+    "exampleSentence": "I'd like to refactor the module before adding any new features to it.",
+    "exampleTranslation": "Mình muốn tái cấu trúc module này trước khi thêm tính năng mới vào đó.",
+    "pos": "collocation"
+  },
+  {
+    "word": "choose a framework",
+    "phonetic": "/ˈtʃuz ə ˈfreɪmˌwɝk/",
+    "translation": "chọn một framework",
+    "exampleSentence": "The frontend team will choose a framework by the end of the month.",
+    "exampleTranslation": "Nhóm frontend sẽ chọn một framework trước cuối tháng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a benchmark",
+    "phonetic": "/ˈrʌn ə ˈbɛntʃˌmɑrk/",
+    "translation": "chạy benchmark đo hiệu năng",
+    "exampleSentence": "Before deciding, let's run a benchmark on realistic data, not toy examples.",
+    "exampleTranslation": "Trước khi quyết định, mình chạy benchmark trên dữ liệu thực tế, đừng dùng ví dụ đồ chơi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "find the root cause",
+    "phonetic": "/ˈfaɪnd ðə ˈrut ˈkɔz/",
+    "translation": "tìm nguyên nhân gốc",
+    "exampleSentence": "It took us two days to find the root cause of the memory spikes.",
+    "exampleTranslation": "Tụi mình mất hai ngày để tìm nguyên nhân gốc của những đợt tăng vọt bộ nhớ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "isolate the problem",
+    "phonetic": "/ˈaɪsəˌleɪt ðə ˈprɑbləm/",
+    "translation": "khoanh vùng vấn đề",
+    "exampleSentence": "First I try to isolate the problem by turning off every other module.",
+    "exampleTranslation": "Trước hết mình thử khoanh vùng vấn đề bằng cách tắt hết các module khác.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a breakpoint",
+    "phonetic": "/ˈsɛt ə ˈbreɪkˌpɔɪnt/",
+    "translation": "đặt breakpoint",
+    "exampleSentence": "I'll set a breakpoint on the first line of the handler and step in.",
+    "exampleTranslation": "Mình sẽ đặt breakpoint ở dòng đầu của handler rồi chạy từng bước vào trong.",
+    "pos": "collocation"
+  },
+  {
+    "word": "watch a variable",
+    "phonetic": "/ˈwɑtʃ ə ˈvɛriəbəl/",
+    "translation": "theo dõi giá trị một biến",
+    "exampleSentence": "In the debugger, watch a variable to see exactly when it turns null.",
+    "exampleTranslation": "Trong debugger, hãy theo dõi một biến để thấy chính xác lúc nó thành null.",
+    "pos": "collocation"
+  },
+  {
+    "word": "read the stack trace",
+    "phonetic": "/ˈrid ðə ˈstæk ˈtreɪs/",
+    "translation": "đọc stack trace",
+    "exampleSentence": "Always read the stack trace from the top before you ask for help.",
+    "exampleTranslation": "Luôn đọc stack trace từ trên xuống trước khi bạn nhờ người khác giúp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "check the logs",
+    "phonetic": "/ˈtʃɛk ðə ˈlɔɡz/",
+    "translation": "kiểm tra log",
+    "exampleSentence": "When production acts weird, the first thing I do is check the logs.",
+    "exampleTranslation": "Khi production chạy lạ, việc đầu tiên mình làm là kiểm tra log.",
+    "pos": "collocation"
+  },
+  {
+    "word": "log an error",
+    "phonetic": "/ˈlɔɡ ən ˈɛrɚ/",
+    "translation": "ghi log một lỗi",
+    "exampleSentence": "The service should log an error with a request ID, not just crash.",
+    "exampleTranslation": "Service nên ghi log một lỗi kèm request ID, đừng chỉ im lặng sập.",
+    "pos": "collocation"
+  },
+  {
+    "word": "throw an exception",
+    "phonetic": "/ˈθroʊ ən ɪkˈsɛpʃən/",
+    "translation": "ném ra một exception",
+    "exampleSentence": "The function will throw an exception if the input file is empty.",
+    "exampleTranslation": "Hàm này sẽ ném ra một exception nếu file đầu vào rỗng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "catch an error",
+    "phonetic": "/ˈkætʃ ən ˈɛrɚ/",
+    "translation": "bắt một lỗi",
+    "exampleSentence": "You can catch an error at the top level and show a friendly message.",
+    "exampleTranslation": "Bạn có thể bắt một lỗi ở tầng trên cùng và hiện thông báo thân thiện.",
+    "pos": "collocation"
+  },
+  {
+    "word": "swallow an error",
+    "phonetic": "/ˈswɑloʊ ən ˈɛrɚ/",
+    "translation": "nuốt lỗi một cách im lặng",
+    "exampleSentence": "Please don't swallow an error with an empty catch block, it hides real problems.",
+    "exampleTranslation": "Đừng nuốt lỗi bằng một khối catch rỗng, vì nó che mất vấn đề thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "test a hypothesis",
+    "phonetic": "/ˈtɛst ə haɪˈpɑθəsɪs/",
+    "translation": "kiểm chứng một giả thuyết",
+    "exampleSentence": "Before changing code, I test a hypothesis with a small script.",
+    "exampleTranslation": "Trước khi sửa code, mình kiểm chứng một giả thuyết bằng một script nhỏ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "revert a change",
+    "phonetic": "/rɪˈvɝt ə ˈtʃeɪndʒ/",
+    "translation": "hoàn tác một thay đổi",
+    "exampleSentence": "We had to revert a change because it broke the mobile login.",
+    "exampleTranslation": "Tụi mình phải hoàn tác một thay đổi vì nó làm hỏng đăng nhập trên di động.",
+    "pos": "collocation"
+  },
+  {
+    "word": "bisect the commits",
+    "phonetic": "/baɪˈsɛkt ðə ˈkɑmɪts/",
+    "translation": "dò ra commit gây lỗi bằng bisect",
+    "exampleSentence": "She used git to bisect the commits and found the commit in ten minutes.",
+    "exampleTranslation": "Cô ấy dùng git để dò các commit bằng bisect và tìm ra commit gây lỗi trong mười phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "inspect the payload",
+    "phonetic": "/ɪnˈspɛkt ðə ˈpeɪˌloʊd/",
+    "translation": "xem nội dung payload",
+    "exampleSentence": "Let me inspect the payload to see what the client actually sent.",
+    "exampleTranslation": "Để mình xem nội dung payload để biết client thật sự đã gửi gì.",
+    "pos": "collocation"
+  },
+  {
+    "word": "spot a pattern",
+    "phonetic": "/ˈspɑt ə ˈpætɚn/",
+    "translation": "nhận ra một quy luật lặp lại",
+    "exampleSentence": "After reading a week of logs, I managed to spot a pattern in the failures.",
+    "exampleTranslation": "Sau khi đọc log cả tuần, mình nhận ra được một quy luật trong các lần lỗi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "clear the cache",
+    "phonetic": "/ˈklɪr ðə ˈkæʃ/",
+    "translation": "xóa cache",
+    "exampleSentence": "Try to clear the cache first, the stale data might be the culprit.",
+    "exampleTranslation": "Hãy thử xóa cache trước, dữ liệu cũ có thể là thủ phạm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "restart the service",
+    "phonetic": "/rɪˈstɑrt ðə ˈsɝvɪs/",
+    "translation": "khởi động lại service",
+    "exampleSentence": "I had to restart the service twice before the error finally disappeared.",
+    "exampleTranslation": "Mình phải khởi động lại service hai lần thì lỗi mới biến mất.",
+    "pos": "collocation"
+  },
+  {
+    "word": "trigger a bug",
+    "phonetic": "/ˈtrɪɡɚ ə ˈbʌɡ/",
+    "translation": "gây ra một lỗi",
+    "exampleSentence": "Only a very specific input will trigger a bug like this one.",
+    "exampleTranslation": "Chỉ một đầu vào rất đặc biệt mới gây ra một lỗi như thế này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "introduce a regression",
+    "phonetic": "/ˌɪntrəˈdus ə rɪˈɡrɛʃən/",
+    "translation": "vô tình gây lỗi hồi quy",
+    "exampleSentence": "Your last commit may introduce a regression in the export feature.",
+    "exampleTranslation": "Commit cuối của bạn có thể vô tình gây lỗi hồi quy ở tính năng xuất file.",
+    "pos": "collocation"
+  },
+  {
+    "word": "apply a workaround",
+    "phonetic": "/əˈplaɪ ə ˈwɝkˌɑraʊnd/",
+    "translation": "áp dụng cách xử lý tạm thời",
+    "exampleSentence": "For now, we can apply a workaround and schedule the real fix for next week.",
+    "exampleTranslation": "Tạm thời, tụi mình áp dụng cách xử lý tạm và lên lịch sửa thật vào tuần sau.",
+    "pos": "collocation"
+  },
+  {
+    "word": "declare an incident",
+    "phonetic": "/dɪˈklɛr ən ˈɪnsɪdənt/",
+    "translation": "tuyên bố một sự cố",
+    "exampleSentence": "The on-call lead declared an incident as soon as checkout stopped working.",
+    "exampleTranslation": "Trưởng ca trực tuyên bố một sự cố ngay khi chức năng thanh toán ngừng chạy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "page the on-call engineer",
+    "phonetic": "/ˈpeɪdʒ ði ˌɑn ˈkɔl ˌɛndʒəˈnɪr/",
+    "translation": "gọi báo động kỹ sư trực",
+    "exampleSentence": "If the alert stays red for ten minutes, page the on-call engineer.",
+    "exampleTranslation": "Nếu cảnh báo còn đỏ sau mười phút, hãy gọi báo động kỹ sư trực.",
+    "pos": "collocation"
+  },
+  {
+    "word": "acknowledge an alert",
+    "phonetic": "/əkˈnɑlɪdʒ ən əˈlɝt/",
+    "translation": "xác nhận đã nhận cảnh báo",
+    "exampleSentence": "I acknowledged an alert at 2 a.m. and started looking at the dashboards.",
+    "exampleTranslation": "Mình xác nhận đã nhận một cảnh báo lúc 2 giờ sáng rồi bắt đầu xem các dashboard.",
+    "pos": "collocation"
+  },
+  {
+    "word": "trigger an alert",
+    "phonetic": "/ˈtrɪɡɚ ən əˈlɝt/",
+    "translation": "kích hoạt một cảnh báo",
+    "exampleSentence": "A slow query can trigger an alert long before users notice anything.",
+    "exampleTranslation": "Một câu query chậm có thể kích hoạt cảnh báo rất lâu trước khi người dùng nhận ra.",
+    "pos": "collocation"
+  },
+  {
+    "word": "investigate an outage",
+    "phonetic": "/ɪnˈvɛstəˌɡeɪt ən ˈaʊtɪdʒ/",
+    "translation": "điều tra một đợt ngừng dịch vụ",
+    "exampleSentence": "Two engineers will investigate an outage that hit our EU region this morning.",
+    "exampleTranslation": "Hai kỹ sư sẽ điều tra một đợt ngừng dịch vụ ở khu vực EU sáng nay.",
+    "pos": "collocation"
+  },
+  {
+    "word": "restore the service",
+    "phonetic": "/rɪˈstɔr ðə ˈsɝvɪs/",
+    "translation": "khôi phục dịch vụ hoạt động lại",
+    "exampleSentence": "It took about forty minutes to restore the service after the database failover.",
+    "exampleTranslation": "Mất khoảng bốn mươi phút để khôi phục dịch vụ sau lần failover database.",
+    "pos": "collocation"
+  },
+  {
+    "word": "perform a rollback",
+    "phonetic": "/pɚˈfɔrm ə ˈroʊlˌbæk/",
+    "translation": "thực hiện rollback phiên bản",
+    "exampleSentence": "When the error rate doubled, we decided to perform a rollback immediately.",
+    "exampleTranslation": "Khi tỷ lệ lỗi tăng gấp đôi, tụi mình quyết định thực hiện rollback ngay.",
+    "pos": "collocation"
+  },
+  {
+    "word": "deploy a hotfix",
+    "phonetic": "/dɪˈplɔɪ ə ˈhɑtˌfɪks/",
+    "translation": "triển khai một bản vá nóng",
+    "exampleSentence": "The team managed to deploy a hotfix within an hour of the first report.",
+    "exampleTranslation": "Nhóm triển khai được một bản vá nóng trong vòng một giờ sau báo cáo đầu tiên.",
+    "pos": "collocation"
+  },
+  {
+    "word": "mitigate the impact",
+    "phonetic": "/ˈmɪtəˌɡeɪt ði ˈɪmpækt/",
+    "translation": "giảm thiểu tác động",
+    "exampleSentence": "A feature flag lets us mitigate the impact while we look for the real cause.",
+    "exampleTranslation": "Một feature flag giúp tụi mình giảm thiểu tác động trong lúc tìm nguyên nhân thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assess the impact",
+    "phonetic": "/əˈsɛs ði ˈɪmpækt/",
+    "translation": "đánh giá mức độ ảnh hưởng",
+    "exampleSentence": "First, let's assess the impact and find out how many users are affected.",
+    "exampleTranslation": "Trước hết, mình đánh giá mức độ ảnh hưởng và xem có bao nhiêu người dùng bị tác động.",
+    "pos": "collocation"
+  },
+  {
+    "word": "notify the customers",
+    "phonetic": "/ˈnoʊtəˌfaɪ ðə ˈkʌstəmɚz/",
+    "translation": "thông báo cho khách hàng",
+    "exampleSentence": "Support will notify the customers once we confirm the data is safe.",
+    "exampleTranslation": "Bên hỗ trợ sẽ thông báo cho khách hàng sau khi tụi mình xác nhận dữ liệu an toàn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "update the status page",
+    "phonetic": "/ˈʌpˌdeɪt ðə ˈstætəs ˈpeɪdʒ/",
+    "translation": "cập nhật trang trạng thái",
+    "exampleSentence": "Someone has to update the status page every thirty minutes during the outage.",
+    "exampleTranslation": "Phải có người cập nhật trang trạng thái mỗi ba mươi phút trong lúc ngừng dịch vụ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a postmortem",
+    "phonetic": "/ˈraɪt ə poʊstˈmɔrtəm/",
+    "translation": "viết báo cáo hậu kiểm sự cố",
+    "exampleSentence": "After every major incident, the owner must write a postmortem within three days.",
+    "exampleTranslation": "Sau mỗi sự cố lớn, người phụ trách phải viết báo cáo hậu kiểm trong ba ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "document the timeline",
+    "phonetic": "/ˈdɑkjəˌmɛnt ðə ˈtaɪmˌlaɪn/",
+    "translation": "ghi lại dòng thời gian sự cố",
+    "exampleSentence": "In the postmortem, he will document the timeline minute by minute.",
+    "exampleTranslation": "Trong báo cáo hậu kiểm, anh ấy sẽ ghi lại dòng thời gian từng phút một.",
+    "pos": "collocation"
+  },
+  {
+    "word": "prevent a recurrence",
+    "phonetic": "/prɪˈvɛnt ə rɪˈkɝəns/",
+    "translation": "ngăn sự cố tái diễn",
+    "exampleSentence": "Better alerts should prevent a recurrence of this kind of failure.",
+    "exampleTranslation": "Cảnh báo tốt hơn sẽ ngăn kiểu lỗi này tái diễn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "escalate the issue",
+    "phonetic": "/ˈɛskəˌleɪt ði ˈɪʃu/",
+    "translation": "báo lên cấp cao hơn",
+    "exampleSentence": "If you're stuck after an hour, escalate the issue to the senior engineer.",
+    "exampleTranslation": "Nếu bạn vẫn kẹt sau một giờ, hãy báo vấn đề lên kỹ sư senior.",
+    "pos": "collocation"
+  },
+  {
+    "word": "disable a feature",
+    "phonetic": "/dɪsˈeɪbəl ə ˈfitʃɚ/",
+    "translation": "tắt một tính năng",
+    "exampleSentence": "During the spike, we had to disable a feature to protect the database.",
+    "exampleTranslation": "Trong đợt tăng vọt, tụi mình phải tắt một tính năng để bảo vệ database.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add capacity",
+    "phonetic": "/ˈæd kəˈpæsəti/",
+    "translation": "tăng thêm năng lực xử lý",
+    "exampleSentence": "The quickest option was to add capacity by launching two more servers.",
+    "exampleTranslation": "Cách nhanh nhất là tăng thêm năng lực xử lý bằng cách chạy thêm hai server.",
+    "pos": "collocation"
+  },
+  {
+    "word": "lead the response",
+    "phonetic": "/ˈlid ðə rɪˈspɑns/",
+    "translation": "dẫn dắt việc ứng phó sự cố",
+    "exampleSentence": "Our senior engineer will lead the response while the rest of us investigate.",
+    "exampleTranslation": "Kỹ sư senior sẽ dẫn dắt việc ứng phó trong lúc những người còn lại điều tra.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cause an outage",
+    "phonetic": "/ˈkɔz ən ˈaʊtɪdʒ/",
+    "translation": "gây ra một đợt ngừng dịch vụ",
+    "exampleSentence": "A bad config change caused an outage that lasted almost two hours.",
+    "exampleTranslation": "Một thay đổi cấu hình sai đã gây ra đợt ngừng dịch vụ kéo dài gần hai giờ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cut a release",
+    "phonetic": "/ˈkʌt ə rɪˈlis/",
+    "translation": "tạo một bản phát hành",
+    "exampleSentence": "Our lead cut a release on Thursday after QA signed off on the build.",
+    "exampleTranslation": "Trưởng nhóm của mình đã tạo bản phát hành vào thứ Năm sau khi QA duyệt bản build.",
+    "pos": "collocation"
+  },
+  {
+    "word": "tag a version",
+    "phonetic": "/ˈtæɡ ə ˈvɝʒən/",
+    "translation": "gắn tag cho phiên bản",
+    "exampleSentence": "Remember to tag a version before you merge the release branch.",
+    "exampleTranslation": "Nhớ gắn tag cho phiên bản trước khi merge nhánh release nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "trigger a rollback",
+    "phonetic": "/ˈtrɪɡɚ ə ˈroʊlˌbæk/",
+    "translation": "kích hoạt việc quay về bản cũ",
+    "exampleSentence": "The on-call engineer triggered a rollback as soon as error rates jumped.",
+    "exampleTranslation": "Kỹ sư trực đã kích hoạt rollback ngay khi tỷ lệ lỗi tăng vọt.",
+    "pos": "collocation"
+  },
+  {
+    "word": "schedule a deployment",
+    "phonetic": "/ˈskɛdʒul ə dɪˈplɔɪmənt/",
+    "translation": "lên lịch một lần triển khai",
+    "exampleSentence": "I'd like to schedule a deployment for Tuesday night, when traffic is low.",
+    "exampleTranslation": "Mình muốn lên lịch triển khai vào tối thứ Ba, lúc lưu lượng thấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "freeze the code",
+    "phonetic": "/ˈfriz ðə ˈkoʊd/",
+    "translation": "đóng băng code, không nhận thêm thay đổi",
+    "exampleSentence": "Once we freeze the code on Monday, only critical fixes can go in.",
+    "exampleTranslation": "Khi đóng băng code vào thứ Hai, chỉ những bản sửa quan trọng mới được đưa vào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "push a hotfix",
+    "phonetic": "/ˈpʊʃ ə ˈhɑtˌfɪks/",
+    "translation": "đẩy lên bản sửa lỗi khẩn cấp",
+    "exampleSentence": "Can someone push a hotfix for the login crash before the demo?",
+    "exampleTranslation": "Ai đó đẩy bản hotfix cho lỗi crash đăng nhập trước buổi demo được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "bump the version",
+    "phonetic": "/ˈbʌmp ðə ˈvɝʒən/",
+    "translation": "tăng số phiên bản",
+    "exampleSentence": "The script will bump the version automatically after every successful merge.",
+    "exampleTranslation": "Script sẽ tự động tăng số phiên bản sau mỗi lần merge thành công.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write the release notes",
+    "phonetic": "/ˈraɪt ðə rɪˈlis ˈnoʊts/",
+    "translation": "viết ghi chú phát hành",
+    "exampleSentence": "She always writes the release notes while the pipeline is still running.",
+    "exampleTranslation": "Cô ấy luôn viết ghi chú phát hành trong lúc pipeline vẫn đang chạy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "promote a build",
+    "phonetic": "/prəˈmoʊt ə ˈbɪld/",
+    "translation": "chuyển build sang môi trường kế tiếp",
+    "exampleSentence": "QA asked us to promote a build from staging to the UAT environment.",
+    "exampleTranslation": "QA nhờ bọn mình chuyển một bản build từ staging sang môi trường UAT.",
+    "pos": "collocation"
+  },
+  {
+    "word": "enable a feature flag",
+    "phonetic": "/ɪˈneɪbəl ə ˈfitʃɚ ˈflæɡ/",
+    "translation": "bật một feature flag",
+    "exampleSentence": "Don't enable a feature flag for all users until the metrics look healthy.",
+    "exampleTranslation": "Đừng bật feature flag cho toàn bộ người dùng khi các chỉ số chưa ổn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a smoke test",
+    "phonetic": "/ˈrʌn ə ˈsmoʊk ˈtɛst/",
+    "translation": "chạy bài kiểm tra nhanh sau deploy",
+    "exampleSentence": "After each deploy, our bot will run a smoke test against the homepage.",
+    "exampleTranslation": "Sau mỗi lần deploy, bot của mình sẽ chạy smoke test trên trang chủ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "stage a release",
+    "phonetic": "/ˈsteɪdʒ ə rɪˈlis/",
+    "translation": "đưa bản phát hành lên staging chạy thử",
+    "exampleSentence": "The platform team likes to stage a release for a full day first.",
+    "exampleTranslation": "Nhóm nền tảng thích cho bản phát hành chạy thử trên staging cả ngày trước.",
+    "pos": "collocation"
+  },
+  {
+    "word": "do a dry run",
+    "phonetic": "/ˈdu ə ˈdraɪ ˈrʌn/",
+    "translation": "chạy thử mà không tác động thật",
+    "exampleSentence": "Let's do a dry run on the test cluster before the real cutover.",
+    "exampleTranslation": "Mình chạy thử trên cluster test trước khi chuyển đổi thật nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cancel a deployment",
+    "phonetic": "/ˈkænsəl ə dɪˈplɔɪmənt/",
+    "translation": "hủy một lần triển khai đang chạy",
+    "exampleSentence": "He had to cancel a deployment halfway through because the health check kept failing.",
+    "exampleTranslation": "Anh ấy phải hủy lần triển khai giữa chừng vì health check liên tục thất bại.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a release date",
+    "phonetic": "/ˈsɛt ə rɪˈlis ˈdeɪt/",
+    "translation": "chốt ngày phát hành",
+    "exampleSentence": "Product wants to set a release date once the beta feedback is in.",
+    "exampleTranslation": "Bên product muốn chốt ngày phát hành khi đã có phản hồi từ bản beta.",
+    "pos": "collocation"
+  },
+  {
+    "word": "publish a package",
+    "phonetic": "/ˈpʌblɪʃ ə ˈpækɪdʒ/",
+    "translation": "xuất bản một package lên kho chung",
+    "exampleSentence": "You need an npm token to publish a package from the CI job.",
+    "exampleTranslation": "Bạn cần một npm token để xuất bản package từ job CI.",
+    "pos": "collocation"
+  },
+  {
+    "word": "configure the pipeline",
+    "phonetic": "/kənˈfɪɡjɚ ðə ˈpaɪpˌlaɪn/",
+    "translation": "cấu hình pipeline",
+    "exampleSentence": "Last sprint I configured the pipeline to run lint and tests in parallel.",
+    "exampleTranslation": "Sprint trước mình đã cấu hình pipeline để chạy lint và test song song.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cause downtime",
+    "phonetic": "/ˈkɔz ˈdaʊnˌtaɪm/",
+    "translation": "gây ra thời gian ngừng hoạt động",
+    "exampleSentence": "This migration might cause downtime, so let's announce a maintenance window.",
+    "exampleTranslation": "Lần migration này có thể gây ngừng hoạt động, nên mình thông báo khung bảo trì nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "apply a patch",
+    "phonetic": "/əˈplaɪ ə ˈpætʃ/",
+    "translation": "áp dụng một bản vá",
+    "exampleSentence": "The vendor released an update and we applied a patch the same day.",
+    "exampleTranslation": "Nhà cung cấp phát hành bản cập nhật và bọn mình đã áp bản vá ngay trong ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "build a Docker image",
+    "phonetic": "/ˈbɪld ə ˈdɑkɚ ˈɪmɪdʒ/",
+    "translation": "dựng một Docker image",
+    "exampleSentence": "The Dockerfile is small enough to build a Docker image in under a minute.",
+    "exampleTranslation": "Dockerfile đủ nhỏ để dựng một Docker image trong chưa đầy một phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "mock a dependency",
+    "phonetic": "/ˈmɑk ə dɪˈpɛndənsi/",
+    "translation": "giả lập một thành phần phụ thuộc",
+    "exampleSentence": "It's easier to mock a dependency than to spin up a real database.",
+    "exampleTranslation": "Giả lập một dependency dễ hơn là dựng cả một database thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cover an edge case",
+    "phonetic": "/ˈkʌvɚ ən ˈɛdʒ ˈkeɪs/",
+    "translation": "bao quát một trường hợp biên",
+    "exampleSentence": "This test doesn't cover an edge case where the cart is empty.",
+    "exampleTranslation": "Test này không bao quát trường hợp biên khi giỏ hàng trống.",
+    "pos": "collocation"
+  },
+  {
+    "word": "improve the test coverage",
+    "phonetic": "/ɪmˈpruv ðə ˈtɛst ˈkʌvərɪdʒ/",
+    "translation": "nâng độ phủ của test",
+    "exampleSentence": "Our goal this quarter is to improve the test coverage of the payment module.",
+    "exampleTranslation": "Mục tiêu quý này của bọn mình là nâng độ phủ test của module thanh toán.",
+    "pos": "collocation"
+  },
+  {
+    "word": "catch a regression",
+    "phonetic": "/ˈkætʃ ə rɪˈɡrɛʃən/",
+    "translation": "phát hiện lỗi hồi quy",
+    "exampleSentence": "A good end-to-end suite can catch a regression before customers ever see it.",
+    "exampleTranslation": "Một bộ test end-to-end tốt có thể phát hiện lỗi hồi quy trước khi khách hàng thấy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "fix a flaky test",
+    "phonetic": "/ˈfɪks ə ˈfleɪki ˈtɛst/",
+    "translation": "sửa test lúc đạt lúc không",
+    "exampleSentence": "I spent the morning trying to fix a flaky test in the checkout flow.",
+    "exampleTranslation": "Mình mất cả buổi sáng cố sửa một test chập chờn trong luồng thanh toán.",
+    "pos": "collocation"
+  },
+  {
+    "word": "pass the quality gate",
+    "phonetic": "/ˈpæs ðə ˈkwɑləti ˈɡeɪt/",
+    "translation": "vượt qua cổng kiểm soát chất lượng",
+    "exampleSentence": "The build must pass the quality gate before anyone can merge to main.",
+    "exampleTranslation": "Bản build phải vượt qua cổng chất lượng trước khi ai đó được merge vào main.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add a test case",
+    "phonetic": "/ˈæd ə ˈtɛst ˈkeɪs/",
+    "translation": "thêm một kịch bản kiểm thử",
+    "exampleSentence": "Could you add a test case for the negative amount scenario?",
+    "exampleTranslation": "Bạn thêm một test case cho tình huống số tiền âm được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "assert the output",
+    "phonetic": "/əˈsɝt ði ˈaʊtˌpʊt/",
+    "translation": "khẳng định kết quả đầu ra",
+    "exampleSentence": "In this test we assert the output matches the expected JSON exactly.",
+    "exampleTranslation": "Trong test này, mình kiểm tra kết quả đầu ra khớp chính xác với JSON mong đợi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "create a test fixture",
+    "phonetic": "/kriˈeɪt ə ˈtɛst ˈfɪkstʃɚ/",
+    "translation": "tạo dữ liệu mẫu cố định cho test",
+    "exampleSentence": "He created a test fixture with ten users and a few sample orders.",
+    "exampleTranslation": "Anh ấy tạo một test fixture gồm mười người dùng và vài đơn hàng mẫu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "verify the behavior",
+    "phonetic": "/ˈvɛrɪˌfaɪ ðə bɪˈheɪvjɚ/",
+    "translation": "kiểm chứng hành vi của hệ thống",
+    "exampleSentence": "The QA engineer wrote a script to verify the behavior after each release.",
+    "exampleTranslation": "Kỹ sư QA viết một script để kiểm chứng hành vi sau mỗi bản phát hành.",
+    "pos": "collocation"
+  },
+  {
+    "word": "skip a test",
+    "phonetic": "/ˈskɪp ə ˈtɛst/",
+    "translation": "bỏ qua không chạy một test",
+    "exampleSentence": "Please don't skip a test just because the deadline is tight.",
+    "exampleTranslation": "Xin đừng bỏ qua test chỉ vì deadline gấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "meet the acceptance criteria",
+    "phonetic": "/ˈmit ði əkˈsɛptəns kraɪˈtɪriə/",
+    "translation": "đáp ứng tiêu chí nghiệm thu",
+    "exampleSentence": "The feature can't be closed until it meets the acceptance criteria in the ticket.",
+    "exampleTranslation": "Tính năng chưa thể đóng cho đến khi đáp ứng tiêu chí nghiệm thu trong ticket.",
+    "pos": "collocation"
+  },
+  {
+    "word": "log a defect",
+    "phonetic": "/ˈlɔɡ ə ˈdiˌfɛkt/",
+    "translation": "ghi nhận một lỗi vào hệ thống",
+    "exampleSentence": "When testers find a problem, they log a defect and link a screenshot.",
+    "exampleTranslation": "Khi tester thấy vấn đề, họ ghi nhận lỗi và đính kèm ảnh chụp màn hình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "perform exploratory testing",
+    "phonetic": "/pɚˈfɔrm ɪkˈsplɔrəˌtɔri ˈtɛstɪŋ/",
+    "translation": "kiểm thử khám phá không theo kịch bản",
+    "exampleSentence": "Before launch, two of us will perform exploratory testing on the mobile app.",
+    "exampleTranslation": "Trước khi ra mắt, hai đứa mình sẽ kiểm thử khám phá trên app di động.",
+    "pos": "collocation"
+  },
+  {
+    "word": "triage a bug",
+    "phonetic": "/ˈtriɑʒ ə ˈbʌɡ/",
+    "translation": "phân loại mức ưu tiên của lỗi",
+    "exampleSentence": "Someone from the team should triage a bug within a day of it being reported.",
+    "exampleTranslation": "Ai đó trong nhóm nên phân loại mức ưu tiên của lỗi trong vòng một ngày sau khi báo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "validate the input",
+    "phonetic": "/ˈvælɪˌdeɪt ði ˈɪnˌpʊt/",
+    "translation": "kiểm tra đầu vào có hợp lệ",
+    "exampleSentence": "The form should validate the input on both the client and the server.",
+    "exampleTranslation": "Form nên kiểm tra tính hợp lệ của đầu vào ở cả client lẫn server.",
+    "pos": "collocation"
+  },
+  {
+    "word": "maintain code quality",
+    "phonetic": "/meɪnˈteɪn ˈkoʊd ˈkwɑləti/",
+    "translation": "duy trì chất lượng code",
+    "exampleSentence": "Strict linting rules help us maintain code quality as the team grows.",
+    "exampleTranslation": "Các quy tắc lint chặt giúp bọn mình duy trì chất lượng code khi nhóm lớn lên.",
+    "pos": "collocation"
+  },
+  {
+    "word": "enforce a code style",
+    "phonetic": "/ɪnˈfɔrs ə ˈkoʊd ˈstaɪl/",
+    "translation": "bắt buộc tuân theo quy ước viết code",
+    "exampleSentence": "We use a pre-commit hook to enforce a code style across all repos.",
+    "exampleTranslation": "Bọn mình dùng pre-commit hook để bắt buộc cùng một quy ước code ở mọi repo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reduce technical debt",
+    "phonetic": "/rɪˈdus ˈtɛknɪkəl ˈdɛt/",
+    "translation": "giảm nợ kỹ thuật",
+    "exampleSentence": "Refactoring the old auth module will reduce technical debt in the long run.",
+    "exampleTranslation": "Refactor module auth cũ sẽ giảm nợ kỹ thuật về lâu dài.",
+    "pos": "collocation"
+  },
+  {
+    "word": "seed the test data",
+    "phonetic": "/ˈsid ðə ˈtɛst ˈdeɪtə/",
+    "translation": "nạp sẵn dữ liệu mẫu cho test",
+    "exampleSentence": "The setup script will seed the test data before each run.",
+    "exampleTranslation": "Script cài đặt sẽ nạp sẵn dữ liệu mẫu cho test trước mỗi lần chạy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "optimize a query",
+    "phonetic": "/ˈɑptəˌmaɪz ə ˈkwɪri/",
+    "translation": "tối ưu một câu truy vấn",
+    "exampleSentence": "The DBA helped me optimize a query that was scanning millions of rows.",
+    "exampleTranslation": "Chuyên viên DBA giúp mình tối ưu một câu truy vấn đang quét hàng triệu dòng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reduce latency",
+    "phonetic": "/rɪˈdus ˈleɪtənsi/",
+    "translation": "giảm độ trễ",
+    "exampleSentence": "Moving the service closer to users should reduce latency for the Asian region.",
+    "exampleTranslation": "Đặt dịch vụ gần người dùng hơn sẽ giảm độ trễ cho khu vực châu Á.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cut the load time",
+    "phonetic": "/ˈkʌt ðə ˈloʊd ˈtaɪm/",
+    "translation": "rút ngắn thời gian tải trang",
+    "exampleSentence": "Compressing images could cut the load time by almost half.",
+    "exampleTranslation": "Nén ảnh có thể rút ngắn thời gian tải gần một nửa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "profile the app",
+    "phonetic": "/ˈproʊfaɪl ði ˈæp/",
+    "translation": "đo xem ứng dụng tốn thời gian ở đâu",
+    "exampleSentence": "Before guessing, let's profile the app and see where the time goes.",
+    "exampleTranslation": "Đừng đoán, mình profile ứng dụng xem thời gian tốn ở đâu đã.",
+    "pos": "collocation"
+  },
+  {
+    "word": "find a bottleneck",
+    "phonetic": "/ˈfaɪnd ə ˈbɑtəlˌnɛk/",
+    "translation": "tìm ra điểm nghẽn",
+    "exampleSentence": "We ran a trace to find a bottleneck in the order service.",
+    "exampleTranslation": "Bọn mình chạy trace để tìm điểm nghẽn trong dịch vụ đơn hàng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cache the response",
+    "phonetic": "/ˈkæʃ ðə rɪˈspɑns/",
+    "translation": "lưu tạm phản hồi để dùng lại",
+    "exampleSentence": "If the data rarely changes, you can cache the response for ten minutes.",
+    "exampleTranslation": "Nếu dữ liệu ít thay đổi, bạn có thể cache phản hồi trong mười phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "handle heavy traffic",
+    "phonetic": "/ˈhændəl ˈhɛvi ˈtræfɪk/",
+    "translation": "chịu được lưu lượng truy cập lớn",
+    "exampleSentence": "Our API struggled to handle heavy traffic during the flash sale.",
+    "exampleTranslation": "API của mình vất vả chịu lưu lượng lớn trong đợt flash sale.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a load test",
+    "phonetic": "/ˈrʌn ə ˈloʊd ˈtɛst/",
+    "translation": "chạy kiểm thử chịu tải",
+    "exampleSentence": "Someone should run a load test before we announce the campaign.",
+    "exampleTranslation": "Ai đó nên chạy kiểm thử tải trước khi mình công bố chiến dịch.",
+    "pos": "collocation"
+  },
+  {
+    "word": "fix a memory leak",
+    "phonetic": "/ˈfɪks ə ˈmɛmri ˈlik/",
+    "translation": "sửa lỗi rò rỉ bộ nhớ",
+    "exampleSentence": "She finally managed to fix a memory leak that crashed the worker daily.",
+    "exampleTranslation": "Cuối cùng cô ấy cũng sửa được lỗi rò rỉ bộ nhớ làm worker sập mỗi ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "improve the throughput",
+    "phonetic": "/ɪmˈpruv ðə ˈθruˌpʊt/",
+    "translation": "tăng thông lượng xử lý",
+    "exampleSentence": "Batching writes helped us improve the throughput without adding more servers.",
+    "exampleTranslation": "Gom lệnh ghi theo lô giúp tăng thông lượng mà không cần thêm server.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a baseline",
+    "phonetic": "/ˈsɛt ə ˈbeɪsˌlaɪn/",
+    "translation": "đặt mốc đo ban đầu để so sánh",
+    "exampleSentence": "First, set a baseline so we can prove the change actually helped.",
+    "exampleTranslation": "Trước hết hãy đặt mốc đo ban đầu để chứng minh thay đổi thật sự có tác dụng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reduce the bundle size",
+    "phonetic": "/rɪˈdus ðə ˈbʌndəl ˈsaɪz/",
+    "translation": "giảm kích thước gói JavaScript",
+    "exampleSentence": "Tree shaking let us reduce the bundle size by about 30 percent.",
+    "exampleTranslation": "Tree shaking giúp bọn mình giảm kích thước bundle khoảng 30 phần trăm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "avoid unnecessary re-renders",
+    "phonetic": "/əˈvɔɪd ʌnˈnɛsəˌsɛri ˌriˈrɛndɚz/",
+    "translation": "tránh render lại không cần thiết",
+    "exampleSentence": "Use memoization to avoid unnecessary re-renders in the product list.",
+    "exampleTranslation": "Hãy dùng memoization để tránh render lại không cần thiết ở danh sách sản phẩm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "exceed the threshold",
+    "phonetic": "/ɪkˈsid ðə ˈθrɛʃhoʊld/",
+    "translation": "vượt quá ngưỡng cho phép",
+    "exampleSentence": "An alert fires whenever response time exceeds the threshold for five minutes.",
+    "exampleTranslation": "Cảnh báo kích hoạt mỗi khi thời gian phản hồi vượt ngưỡng trong năm phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "consume a lot of memory",
+    "phonetic": "/kənˈsum ə ˈlɑt əv ˈmɛmri/",
+    "translation": "tiêu tốn nhiều bộ nhớ",
+    "exampleSentence": "This script consumes a lot of memory because it loads the whole file.",
+    "exampleTranslation": "Script này tiêu tốn nhiều bộ nhớ vì nó nạp toàn bộ file.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cause a spike",
+    "phonetic": "/ˈkɔz ə ˈspaɪk/",
+    "translation": "gây ra một đợt tăng đột biến",
+    "exampleSentence": "A badly written cron job can cause a spike in CPU usage at midnight.",
+    "exampleTranslation": "Một cron job viết tệ có thể gây đột biến CPU lúc nửa đêm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "improve response time",
+    "phonetic": "/ɪmˈpruv rɪˈspɑns ˈtaɪm/",
+    "translation": "cải thiện thời gian phản hồi",
+    "exampleSentence": "Switching to a faster serializer helped improve response time across all endpoints.",
+    "exampleTranslation": "Chuyển sang bộ serialize nhanh hơn giúp cải thiện thời gian phản hồi ở mọi endpoint.",
+    "pos": "collocation"
+  },
+  {
+    "word": "batch the requests",
+    "phonetic": "/ˈbætʃ ðə rɪˈkwɛsts/",
+    "translation": "gom các request thành từng lô",
+    "exampleSentence": "The mobile client should batch the requests instead of sending them one by one.",
+    "exampleTranslation": "Client di động nên gom request thành lô thay vì gửi từng cái một.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hit the cache",
+    "phonetic": "/ˈhɪt ðə ˈkæʃ/",
+    "translation": "lấy được dữ liệu từ cache",
+    "exampleSentence": "Most users hit the cache, so the database barely notices the traffic.",
+    "exampleTranslation": "Hầu hết người dùng lấy được dữ liệu từ cache nên database gần như không thấy tải.",
+    "pos": "collocation"
+  },
+  {
+    "word": "profile the code",
+    "phonetic": "/ˈproʊfaɪl ðə ˈkoʊd/",
+    "translation": "đo xem đoạn code nào chạy chậm",
+    "exampleSentence": "Let's profile the code before we guess where the slowdown is.",
+    "exampleTranslation": "Mình đo xem code chỗ nào chậm trước khi đoán chỗ nghẽn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a migration",
+    "phonetic": "/ˈrʌn ə maɪˈɡreɪʃən/",
+    "translation": "chạy một migration thay đổi schema",
+    "exampleSentence": "Don't forget to run a migration before you start the new version.",
+    "exampleTranslation": "Đừng quên chạy migration trước khi khởi động phiên bản mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add an index",
+    "phonetic": "/ˈæd ən ˈɪndɛks/",
+    "translation": "thêm một index",
+    "exampleSentence": "Let's add an index on the email column to speed up lookups.",
+    "exampleTranslation": "Mình thêm index cho cột email để tra cứu nhanh hơn nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a query",
+    "phonetic": "/ˈraɪt ə ˈkwɪri/",
+    "translation": "viết một câu truy vấn",
+    "exampleSentence": "It took me an hour to write a query that joins five tables.",
+    "exampleTranslation": "Mình mất một tiếng để viết câu truy vấn nối năm bảng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a backup",
+    "phonetic": "/ˈteɪk ə ˈbækˌʌp/",
+    "translation": "tạo một bản sao lưu",
+    "exampleSentence": "Always take a backup before touching production data.",
+    "exampleTranslation": "Luôn tạo bản sao lưu trước khi đụng vào dữ liệu production.",
+    "pos": "collocation"
+  },
+  {
+    "word": "restore a backup",
+    "phonetic": "/rɪˈstɔr ə ˈbækˌʌp/",
+    "translation": "khôi phục dữ liệu từ bản sao lưu",
+    "exampleSentence": "We managed to restore a backup from last night in about twenty minutes.",
+    "exampleTranslation": "Bọn mình khôi phục được bản sao lưu từ tối qua trong khoảng hai mươi phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "seed the database",
+    "phonetic": "/ˈsid ðə ˈdeɪtəˌbeɪs/",
+    "translation": "nạp dữ liệu mẫu vào database",
+    "exampleSentence": "The script will seed the database with fake customers for local testing.",
+    "exampleTranslation": "Script sẽ nạp khách hàng giả vào database để test ở máy cá nhân.",
+    "pos": "collocation"
+  },
+  {
+    "word": "drop a table",
+    "phonetic": "/ˈdrɑp ə ˈteɪbəl/",
+    "translation": "xóa hẳn một bảng",
+    "exampleSentence": "Someone accidentally dropped a table in staging and nobody noticed for hours.",
+    "exampleTranslation": "Có người vô tình xóa mất một bảng trên staging và mấy tiếng không ai biết.",
+    "pos": "collocation"
+  },
+  {
+    "word": "lock a row",
+    "phonetic": "/ˈlɑk ə ˈroʊ/",
+    "translation": "khóa một dòng dữ liệu",
+    "exampleSentence": "The update will lock a row until the transaction finishes.",
+    "exampleTranslation": "Lệnh cập nhật sẽ khóa dòng dữ liệu cho đến khi transaction kết thúc.",
+    "pos": "collocation"
+  },
+  {
+    "word": "commit a transaction",
+    "phonetic": "/kəˈmɪt ə trænˈzækʃən/",
+    "translation": "xác nhận một transaction",
+    "exampleSentence": "The code must commit a transaction only after all the steps succeed.",
+    "exampleTranslation": "Code chỉ được xác nhận transaction sau khi mọi bước đều thành công.",
+    "pos": "collocation"
+  },
+  {
+    "word": "clean the data",
+    "phonetic": "/ˈklin ðə ˈdeɪtə/",
+    "translation": "làm sạch dữ liệu",
+    "exampleSentence": "Analysts spend half their time trying to clean the data before analysis.",
+    "exampleTranslation": "Các nhà phân tích dành nửa thời gian để làm sạch dữ liệu trước khi phân tích.",
+    "pos": "collocation"
+  },
+  {
+    "word": "validate the schema",
+    "phonetic": "/ˈvælɪˌdeɪt ðə ˈskimə/",
+    "translation": "kiểm tra cấu trúc dữ liệu có đúng",
+    "exampleSentence": "The pipeline will validate the schema of each file before loading it.",
+    "exampleTranslation": "Pipeline sẽ kiểm tra schema của từng file trước khi nạp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "design a schema",
+    "phonetic": "/dɪˈzaɪn ə ˈskimə/",
+    "translation": "thiết kế cấu trúc bảng",
+    "exampleSentence": "It's hard to design a schema when the requirements keep changing.",
+    "exampleTranslation": "Rất khó thiết kế schema khi yêu cầu cứ thay đổi liên tục.",
+    "pos": "collocation"
+  },
+  {
+    "word": "join two tables",
+    "phonetic": "/ˈdʒɔɪn ˈtu ˈteɪbəlz/",
+    "translation": "nối hai bảng với nhau",
+    "exampleSentence": "You'll need to join two tables to get the customer name and the order total.",
+    "exampleTranslation": "Bạn cần nối hai bảng để lấy tên khách hàng và tổng giá trị đơn hàng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "lose data",
+    "phonetic": "/ˈluz ˈdeɪtə/",
+    "translation": "bị mất dữ liệu",
+    "exampleSentence": "If the primary node crashes, we could lose data from the last few seconds.",
+    "exampleTranslation": "Nếu node chính sập, bọn mình có thể mất dữ liệu của vài giây cuối.",
+    "pos": "collocation"
+  },
+  {
+    "word": "store user data",
+    "phonetic": "/ˈstɔr ˈjuzɚ ˈdeɪtə/",
+    "translation": "lưu trữ dữ liệu người dùng",
+    "exampleSentence": "GDPR limits how long we can store user data on our servers.",
+    "exampleTranslation": "GDPR giới hạn thời gian bọn mình được lưu dữ liệu người dùng trên server.",
+    "pos": "collocation"
+  },
+  {
+    "word": "fetch the records",
+    "phonetic": "/ˈfɛtʃ ðə ˈrɛkɚdz/",
+    "translation": "lấy về các bản ghi",
+    "exampleSentence": "The job will fetch the records updated in the last twenty-four hours.",
+    "exampleTranslation": "Job sẽ lấy về các bản ghi được cập nhật trong hai mươi bốn giờ qua.",
+    "pos": "collocation"
+  },
+  {
+    "word": "delete duplicate records",
+    "phonetic": "/dɪˈlit ˈduplɪkət ˈrɛkɚdz/",
+    "translation": "xóa các bản ghi trùng lặp",
+    "exampleSentence": "Run this query to delete duplicate records from the contacts table.",
+    "exampleTranslation": "Chạy câu truy vấn này để xóa các bản ghi trùng khỏi bảng liên hệ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "export a dataset",
+    "phonetic": "/ɪkˈspɔrt ə ˈdeɪtəˌsɛt/",
+    "translation": "xuất một tập dữ liệu ra file",
+    "exampleSentence": "Finance asked me to export a dataset as CSV every Friday.",
+    "exampleTranslation": "Bên tài chính nhờ mình xuất một tập dữ liệu dạng CSV vào mỗi thứ Sáu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "avoid a full table scan",
+    "phonetic": "/əˈvɔɪd ə ˈfʊl ˈteɪbəl ˈskæn/",
+    "translation": "tránh quét toàn bộ bảng",
+    "exampleSentence": "A composite index helps avoid a full table scan on large tables.",
+    "exampleTranslation": "Index kết hợp giúp tránh phải quét toàn bộ bảng khi bảng lớn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "handle a null value",
+    "phonetic": "/ˈhændəl ə ˈnʌl ˈvælju/",
+    "translation": "xử lý giá trị rỗng",
+    "exampleSentence": "The function should handle a null value without throwing an exception.",
+    "exampleTranslation": "Hàm này nên xử lý được giá trị null mà không ném ra exception.",
+    "pos": "collocation"
+  },
+  {
+    "word": "call an endpoint",
+    "phonetic": "/ˈkɔl ən ˈɛndˌpɔɪnt/",
+    "translation": "gọi một endpoint",
+    "exampleSentence": "The frontend will call an endpoint every time the user changes the filter.",
+    "exampleTranslation": "Frontend sẽ gọi một endpoint mỗi khi người dùng đổi bộ lọc.",
+    "pos": "collocation"
+  },
+  {
+    "word": "send a request",
+    "phonetic": "/ˈsɛnd ə rɪˈkwɛst/",
+    "translation": "gửi một request",
+    "exampleSentence": "Use curl to send a request with the token in the header.",
+    "exampleTranslation": "Dùng curl để gửi một request kèm token trong header.",
+    "pos": "collocation"
+  },
+  {
+    "word": "parse the payload",
+    "phonetic": "/ˈpɑrs ðə ˈpeɪˌloʊd/",
+    "translation": "phân tích phần dữ liệu trong request",
+    "exampleSentence": "The handler fails to parse the payload when the body is empty.",
+    "exampleTranslation": "Handler bị lỗi khi phân tích payload lúc phần body rỗng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "retry a request",
+    "phonetic": "/riˈtraɪ ə rɪˈkwɛst/",
+    "translation": "thử gửi lại một request",
+    "exampleSentence": "It's safe to retry a request if the operation is idempotent.",
+    "exampleTranslation": "Gửi lại request là an toàn nếu thao tác đó có tính idempotent.",
+    "pos": "collocation"
+  },
+  {
+    "word": "expose an endpoint",
+    "phonetic": "/ɪkˈspoʊz ən ˈɛndˌpɔɪnt/",
+    "translation": "mở một endpoint cho bên ngoài dùng",
+    "exampleSentence": "Our team decided to expose an endpoint for partners to download invoices.",
+    "exampleTranslation": "Nhóm mình quyết định mở một endpoint để đối tác tải hóa đơn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "version the API",
+    "phonetic": "/ˈvɝʒən ði ˌeɪ ˌpi ˈaɪ/",
+    "translation": "đánh số phiên bản cho API",
+    "exampleSentence": "It's smart to version the API so older clients keep working.",
+    "exampleTranslation": "Nên đánh số phiên bản cho API để các client cũ vẫn chạy được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "document the API",
+    "phonetic": "/ˈdɑkjəˌmɛnt ði ˌeɪ ˌpi ˈaɪ/",
+    "translation": "viết tài liệu cho API",
+    "exampleSentence": "Somebody has to document the API before the partners start integrating.",
+    "exampleTranslation": "Phải có người viết tài liệu cho API trước khi đối tác bắt đầu tích hợp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "deprecate an endpoint",
+    "phonetic": "/ˈdɛprəˌkeɪt ən ˈɛndˌpɔɪnt/",
+    "translation": "báo ngừng hỗ trợ một endpoint",
+    "exampleSentence": "We plan to deprecate an endpoint after six months of notice.",
+    "exampleTranslation": "Bọn mình dự định báo ngừng hỗ trợ một endpoint sau sáu tháng thông báo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "break backward compatibility",
+    "phonetic": "/ˈbreɪk ˈbækwɚd kəmˌpætəˈbɪləti/",
+    "translation": "phá vỡ tính tương thích ngược",
+    "exampleSentence": "Renaming that field would break backward compatibility for every mobile client.",
+    "exampleTranslation": "Đổi tên trường đó sẽ phá vỡ tính tương thích ngược với mọi client di động.",
+    "pos": "collocation"
+  },
+  {
+    "word": "include a header",
+    "phonetic": "/ɪnˈklud ə ˈhɛdɚ/",
+    "translation": "đính kèm một header",
+    "exampleSentence": "Remember to include a header with your API key in each call.",
+    "exampleTranslation": "Nhớ đính kèm một header chứa API key trong mỗi lần gọi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "pass a parameter",
+    "phonetic": "/ˈpæs ə pəˈræmɪtɚ/",
+    "translation": "truyền vào một tham số",
+    "exampleSentence": "You can pass a parameter in the query string to filter results.",
+    "exampleTranslation": "Bạn có thể truyền một tham số trong query string để lọc kết quả.",
+    "pos": "collocation"
+  },
+  {
+    "word": "receive a webhook",
+    "phonetic": "/rɪˈsiv ə ˈwɛbˌhʊk/",
+    "translation": "nhận một webhook từ hệ thống khác",
+    "exampleSentence": "Our server will receive a webhook whenever a payment succeeds.",
+    "exampleTranslation": "Server của mình sẽ nhận một webhook mỗi khi thanh toán thành công.",
+    "pos": "collocation"
+  },
+  {
+    "word": "publish an event",
+    "phonetic": "/ˈpʌblɪʃ ən ɪˈvɛnt/",
+    "translation": "phát một sự kiện cho các dịch vụ khác",
+    "exampleSentence": "The order service will publish an event after saving the order.",
+    "exampleTranslation": "Dịch vụ đơn hàng sẽ phát một event sau khi lưu đơn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "integrate a third-party service",
+    "phonetic": "/ˈɪntəˌɡreɪt ə ˈθɝd ˈpɑrti ˈsɝvɪs/",
+    "translation": "tích hợp dịch vụ của bên thứ ba",
+    "exampleSentence": "It took two sprints to integrate a third-party service for SMS.",
+    "exampleTranslation": "Bọn mình mất hai sprint để tích hợp một dịch vụ bên thứ ba cho SMS.",
+    "pos": "collocation"
+  },
+  {
+    "word": "exceed the rate limit",
+    "phonetic": "/ɪkˈsid ðə ˈreɪt ˈlɪmɪt/",
+    "translation": "vượt giới hạn số lần gọi",
+    "exampleSentence": "The script keeps getting blocked because it exceeds the rate limit.",
+    "exampleTranslation": "Script cứ bị chặn vì nó vượt giới hạn số lần gọi cho phép.",
+    "pos": "collocation"
+  },
+  {
+    "word": "mock the response",
+    "phonetic": "/ˈmɑk ðə rɪˈspɑns/",
+    "translation": "giả lập phản hồi của API",
+    "exampleSentence": "In tests, we mock the response so we don't depend on the sandbox.",
+    "exampleTranslation": "Khi test, bọn mình giả lập phản hồi để không phụ thuộc vào môi trường sandbox.",
+    "pos": "collocation"
+  },
+  {
+    "word": "define a contract",
+    "phonetic": "/dɪˈfaɪn ə ˈkɑntrækt/",
+    "translation": "định nghĩa thỏa thuận giao tiếp giữa hai bên",
+    "exampleSentence": "Both teams should define a contract before writing any integration code.",
+    "exampleTranslation": "Hai nhóm nên định nghĩa một contract trước khi viết bất kỳ code tích hợp nào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a timeout",
+    "phonetic": "/ˈsɛt ə ˈtaɪmˌaʊt/",
+    "translation": "đặt thời gian chờ tối đa",
+    "exampleSentence": "Always set a timeout on outgoing calls, or one slow service blocks everything.",
+    "exampleTranslation": "Luôn đặt timeout cho các lệnh gọi ra ngoài, nếu không một dịch vụ chậm sẽ chặn hết.",
+    "pos": "collocation"
+  },
+  {
+    "word": "return the status code",
+    "phonetic": "/rɪˈtɝn ðə ˈsteɪtəs ˈkoʊd/",
+    "translation": "trả về mã trạng thái HTTP",
+    "exampleSentence": "A good API will return the status code that matches the real problem.",
+    "exampleTranslation": "Một API tốt sẽ trả về mã trạng thái đúng với vấn đề thực sự.",
+    "pos": "collocation"
+  },
+  {
+    "word": "paginate the results",
+    "phonetic": "/ˈpædʒəˌneɪt ðə rɪˈzʌlts/",
+    "translation": "chia kết quả thành từng trang",
+    "exampleSentence": "The endpoint should paginate the results instead of returning everything.",
+    "exampleTranslation": "Endpoint nên chia kết quả thành từng trang thay vì trả về tất cả.",
+    "pos": "collocation"
+  },
+  {
+    "word": "grant access",
+    "phonetic": "/ˈɡrænt ˈæksɛs/",
+    "translation": "cấp quyền truy cập",
+    "exampleSentence": "Only the admin can grant access to the production database.",
+    "exampleTranslation": "Chỉ quản trị viên mới được cấp quyền truy cập vào database production.",
+    "pos": "collocation"
+  },
+  {
+    "word": "revoke a token",
+    "phonetic": "/rɪˈvoʊk ə ˈtoʊkən/",
+    "translation": "thu hồi một token",
+    "exampleSentence": "Please revoke a token as soon as an employee leaves the company.",
+    "exampleTranslation": "Hãy thu hồi token ngay khi một nhân viên rời công ty.",
+    "pos": "collocation"
+  },
+  {
+    "word": "rotate the credentials",
+    "phonetic": "/ˈroʊˌteɪt ðə krɪˈdɛnʃəlz/",
+    "translation": "đổi định kỳ thông tin đăng nhập hệ thống",
+    "exampleSentence": "Security policy says we must rotate the credentials every ninety days.",
+    "exampleTranslation": "Chính sách bảo mật yêu cầu bọn mình đổi thông tin xác thực mỗi chín mươi ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "encrypt sensitive data",
+    "phonetic": "/ɪnˈkrɪpt ˈsɛnsətɪv ˈdeɪtə/",
+    "translation": "mã hóa dữ liệu nhạy cảm",
+    "exampleSentence": "The app must encrypt sensitive data before saving it to disk.",
+    "exampleTranslation": "Ứng dụng phải mã hóa dữ liệu nhạy cảm trước khi lưu xuống đĩa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "patch a vulnerability",
+    "phonetic": "/ˈpætʃ ə ˌvʌlnərəˈbɪləti/",
+    "translation": "vá một lỗ hổng bảo mật",
+    "exampleSentence": "The team worked overnight to patch a vulnerability in the login library.",
+    "exampleTranslation": "Cả nhóm làm xuyên đêm để vá một lỗ hổng trong thư viện đăng nhập.",
+    "pos": "collocation"
+  },
+  {
+    "word": "enable two-factor authentication",
+    "phonetic": "/ɪˈneɪbəl ˈtu ˈfæktɚ ɔˌθɛntɪˈkeɪʃən/",
+    "translation": "bật xác thực hai lớp",
+    "exampleSentence": "Everyone should enable two-factor authentication on their work accounts.",
+    "exampleTranslation": "Mọi người nên bật xác thực hai lớp cho tài khoản công việc của mình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "leak an API key",
+    "phonetic": "/ˈlik ən ˌeɪ ˌpi ˈaɪ ˈki/",
+    "translation": "làm lộ một API key",
+    "exampleSentence": "Someone leaked an API key by committing the .env file to the repo.",
+    "exampleTranslation": "Có người làm lộ API key khi commit file .env lên repo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reset a password",
+    "phonetic": "/riˈsɛt ə ˈpæsˌwɝd/",
+    "translation": "đặt lại mật khẩu",
+    "exampleSentence": "Users can reset a password from the link in the welcome email.",
+    "exampleTranslation": "Người dùng có thể đặt lại mật khẩu từ đường link trong email chào mừng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "enforce a policy",
+    "phonetic": "/ɪnˈfɔrs ə ˈpɑləsi/",
+    "translation": "bắt buộc áp dụng một chính sách",
+    "exampleSentence": "The platform will enforce a policy that blocks public storage buckets.",
+    "exampleTranslation": "Nền tảng sẽ áp dụng bắt buộc một chính sách chặn các storage bucket công khai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "restrict access",
+    "phonetic": "/rɪˈstrɪkt ˈæksɛs/",
+    "translation": "hạn chế quyền truy cập",
+    "exampleSentence": "The company will restrict access to customer data for all contractors.",
+    "exampleTranslation": "Công ty sẽ hạn chế quyền truy cập dữ liệu khách hàng với mọi nhà thầu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "audit the permissions",
+    "phonetic": "/ˈɔdɪt ðə pɚˈmɪʃənz/",
+    "translation": "rà soát lại các quyền hạn",
+    "exampleSentence": "We should audit the permissions on the shared drive every quarter.",
+    "exampleTranslation": "Mình nên rà soát quyền hạn trên ổ đĩa dùng chung mỗi quý.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assign a role",
+    "phonetic": "/əˈsaɪn ə ˈroʊl/",
+    "translation": "gán một vai trò cho người dùng",
+    "exampleSentence": "You can assign a role to each member from the team settings page.",
+    "exampleTranslation": "Bạn có thể gán vai trò cho từng thành viên ở trang cài đặt nhóm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "block an IP address",
+    "phonetic": "/ˈblɑk ən ˌaɪ ˈpi ˈædrɛs/",
+    "translation": "chặn một địa chỉ IP",
+    "exampleSentence": "The firewall will block an IP address after five failed login attempts.",
+    "exampleTranslation": "Tường lửa sẽ chặn một địa chỉ IP sau năm lần đăng nhập sai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "prevent unauthorized access",
+    "phonetic": "/prɪˈvɛnt ʌnˈɔθəˌraɪzd ˈæksɛs/",
+    "translation": "ngăn truy cập trái phép",
+    "exampleSentence": "Strong passwords alone won't prevent unauthorized access to the admin panel.",
+    "exampleTranslation": "Chỉ mật khẩu mạnh thì không ngăn được truy cập trái phép vào trang quản trị.",
+    "pos": "collocation"
+  },
+  {
+    "word": "suffer a data breach",
+    "phonetic": "/ˈsʌfɚ ə ˈdeɪtə ˈbritʃ/",
+    "translation": "bị rò rỉ dữ liệu",
+    "exampleSentence": "Last year the startup suffered a data breach that exposed thousands of emails.",
+    "exampleTranslation": "Năm ngoái startup đó bị rò rỉ dữ liệu làm lộ hàng nghìn email.",
+    "pos": "collocation"
+  },
+  {
+    "word": "conduct a security audit",
+    "phonetic": "/kənˈdʌkt ə sɪˈkjʊrəti ˈɔdɪt/",
+    "translation": "tiến hành kiểm toán bảo mật",
+    "exampleSentence": "An outside firm will conduct a security audit before our enterprise launch.",
+    "exampleTranslation": "Một công ty bên ngoài sẽ kiểm toán bảo mật trước khi bọn mình ra mắt bản doanh nghiệp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "hardcode a password",
+    "phonetic": "/ˈhɑrdˌkoʊd ə ˈpæsˌwɝd/",
+    "translation": "viết cứng mật khẩu vào code",
+    "exampleSentence": "Never hardcode a password in the source code, even for a quick test.",
+    "exampleTranslation": "Đừng bao giờ viết cứng mật khẩu trong mã nguồn, kể cả để test nhanh.",
+    "pos": "collocation"
+  },
+  {
+    "word": "sanitize the input",
+    "phonetic": "/ˈsænəˌtaɪz ði ˈɪnˌpʊt/",
+    "translation": "lọc bỏ nội dung nguy hiểm khỏi đầu vào",
+    "exampleSentence": "You have to sanitize the input to stop SQL injection.",
+    "exampleTranslation": "Bạn phải lọc sạch đầu vào để chặn SQL injection.",
+    "pos": "collocation"
+  },
+  {
+    "word": "issue a certificate",
+    "phonetic": "/ˈɪʃu ə sɚˈtɪfɪkət/",
+    "translation": "cấp một chứng chỉ số",
+    "exampleSentence": "The internal CA can issue a certificate for each new service.",
+    "exampleTranslation": "CA nội bộ có thể cấp chứng chỉ cho từng dịch vụ mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "follow the principle of least privilege",
+    "phonetic": "/ˈfɑloʊ ðə ˈprɪnsəpəl əv ˈlist ˈprɪvɪlɪdʒ/",
+    "translation": "tuân thủ nguyên tắc đặc quyền tối thiểu",
+    "exampleSentence": "Good IAM design means you follow the principle of least privilege everywhere.",
+    "exampleTranslation": "Thiết kế IAM tốt nghĩa là bạn tuân thủ nguyên tắc đặc quyền tối thiểu ở mọi nơi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "provision a server",
+    "phonetic": "/prəˈvɪʒən ə ˈsɝvɚ/",
+    "translation": "cấp phát một máy chủ",
+    "exampleSentence": "It takes about five minutes to provision a server with our template.",
+    "exampleTranslation": "Mất khoảng năm phút để cấp phát một server bằng template của bọn mình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "launch an instance",
+    "phonetic": "/ˈlɔntʃ ən ˈɪnstəns/",
+    "translation": "khởi chạy một instance",
+    "exampleSentence": "Choose the smallest size when you launch an instance for testing.",
+    "exampleTranslation": "Hãy chọn cỡ nhỏ nhất khi bạn khởi chạy một instance để test.",
+    "pos": "collocation"
+  },
+  {
+    "word": "scale the service",
+    "phonetic": "/ˈskeɪl ðə ˈsɝvɪs/",
+    "translation": "mở rộng quy mô dịch vụ",
+    "exampleSentence": "The team plans to scale the service before the holiday traffic arrives.",
+    "exampleTranslation": "Nhóm dự định mở rộng quy mô dịch vụ trước khi lượng truy cập dịp lễ ập đến.",
+    "pos": "collocation"
+  },
+  {
+    "word": "configure a load balancer",
+    "phonetic": "/kənˈfɪɡjɚ ə ˈloʊd ˈbælənsɚ/",
+    "translation": "cấu hình bộ cân bằng tải",
+    "exampleSentence": "She had to configure a load balancer in front of the three API nodes.",
+    "exampleTranslation": "Cô ấy phải cấu hình một load balancer phía trước ba node API.",
+    "pos": "collocation"
+  },
+  {
+    "word": "allocate resources",
+    "phonetic": "/ˈæləˌkeɪt ˈriˌsɔrsɪz/",
+    "translation": "phân bổ tài nguyên",
+    "exampleSentence": "Each team must allocate resources carefully to stay within the cloud budget.",
+    "exampleTranslation": "Mỗi nhóm phải phân bổ tài nguyên cẩn thận để không vượt ngân sách cloud.",
+    "pos": "collocation"
+  },
+  {
+    "word": "control cloud costs",
+    "phonetic": "/kənˈtroʊl ˈklaʊd ˈkɔsts/",
+    "translation": "kiểm soát chi phí cloud",
+    "exampleSentence": "It's difficult to control cloud costs when everyone can create servers.",
+    "exampleTranslation": "Rất khó kiểm soát chi phí cloud khi ai cũng có thể tạo server.",
+    "pos": "collocation"
+  },
+  {
+    "word": "manage the infrastructure",
+    "phonetic": "/ˈmænɪdʒ ði ˈɪnfrəˌstrʌktʃɚ/",
+    "translation": "quản lý hạ tầng",
+    "exampleSentence": "We manage the infrastructure through code, so every change goes through review.",
+    "exampleTranslation": "Bọn mình quản lý hạ tầng bằng code nên mọi thay đổi đều qua review.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a container",
+    "phonetic": "/ˈrʌn ə kənˈteɪnɚ/",
+    "translation": "chạy một container",
+    "exampleSentence": "You can run a container locally with one command.",
+    "exampleTranslation": "Bạn có thể chạy một container ở máy mình chỉ với một lệnh.",
+    "pos": "collocation"
+  },
+  {
+    "word": "mount a volume",
+    "phonetic": "/ˈmaʊnt ə ˈvɑlˌjum/",
+    "translation": "gắn một ổ lưu trữ vào container",
+    "exampleSentence": "Remember to mount a volume so the database files survive a restart.",
+    "exampleTranslation": "Nhớ gắn một volume để các file database không mất khi khởi động lại.",
+    "pos": "collocation"
+  },
+  {
+    "word": "expose a port",
+    "phonetic": "/ɪkˈspoʊz ə ˈpɔrt/",
+    "translation": "mở một cổng mạng",
+    "exampleSentence": "The container will expose a port only to the internal network.",
+    "exampleTranslation": "Container sẽ chỉ mở một cổng cho mạng nội bộ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add a firewall rule",
+    "phonetic": "/ˈæd ə ˈfaɪɚˌwɔl ˈrul/",
+    "translation": "thêm một quy tắc tường lửa",
+    "exampleSentence": "Can you add a firewall rule to allow traffic from the office?",
+    "exampleTranslation": "Bạn thêm một quy tắc tường lửa cho phép lưu lượng từ văn phòng được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "register a domain",
+    "phonetic": "/ˈrɛdʒɪstɚ ə doʊˈmeɪn/",
+    "translation": "đăng ký một tên miền",
+    "exampleSentence": "Marketing asked IT to register a domain for the new campaign.",
+    "exampleTranslation": "Bên marketing nhờ IT đăng ký một tên miền cho chiến dịch mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "create a cluster",
+    "phonetic": "/kriˈeɪt ə ˈklʌstɚ/",
+    "translation": "tạo một cụm máy chủ",
+    "exampleSentence": "The ops team will create a cluster for staging early next week.",
+    "exampleTranslation": "Nhóm vận hành sẽ tạo một cluster cho staging vào đầu tuần sau.",
+    "pos": "collocation"
+  },
+  {
+    "word": "upgrade the operating system",
+    "phonetic": "/ˈʌpˌɡreɪd ði ˈɑpɚˌeɪtɪŋ ˈsɪstəm/",
+    "translation": "nâng cấp hệ điều hành",
+    "exampleSentence": "We scheduled a window to upgrade the operating system on all the nodes.",
+    "exampleTranslation": "Bọn mình đã đặt một khung giờ để nâng cấp hệ điều hành trên mọi node.",
+    "pos": "collocation"
+  },
+  {
+    "word": "terminate an instance",
+    "phonetic": "/ˈtɝməˌneɪt ən ˈɪnstəns/",
+    "translation": "hủy bỏ hẳn một instance",
+    "exampleSentence": "Be careful when you terminate an instance, because its local disk disappears too.",
+    "exampleTranslation": "Hãy cẩn thận khi hủy một instance, vì ổ đĩa cục bộ cũng mất theo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "plan the capacity",
+    "phonetic": "/ˈplæn ðə kəˈpæsəti/",
+    "translation": "hoạch định dung lượng hệ thống",
+    "exampleSentence": "Finance wants us to plan the capacity for the next twelve months.",
+    "exampleTranslation": "Bên tài chính muốn bọn mình hoạch định dung lượng cho mười hai tháng tới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "enable autoscaling",
+    "phonetic": "/ɪˈneɪbəl ˈɔtoʊˌskeɪlɪŋ/",
+    "translation": "bật tính năng tự động co giãn",
+    "exampleSentence": "Once we enable autoscaling, the cluster will grow during peak hours.",
+    "exampleTranslation": "Khi bật autoscaling, cluster sẽ tự lớn lên vào giờ cao điểm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "host a static site",
+    "phonetic": "/ˈhoʊst ə ˈstætɪk ˈsaɪt/",
+    "translation": "lưu trữ một trang web tĩnh",
+    "exampleSentence": "You can host a static site on object storage for pennies a month.",
+    "exampleTranslation": "Bạn có thể lưu trữ một trang web tĩnh trên object storage với vài xu mỗi tháng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "migrate a workload",
+    "phonetic": "/ˈmaɪˌɡreɪt ə ˈwɝkˌloʊd/",
+    "translation": "chuyển một khối công việc sang nơi khác",
+    "exampleSentence": "It took weeks to migrate a workload that depends on three legacy systems.",
+    "exampleTranslation": "Mất nhiều tuần để chuyển một workload phụ thuộc vào ba hệ thống cũ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "choose a region",
+    "phonetic": "/ˈtʃuz ə ˈridʒən/",
+    "translation": "chọn một vùng đặt hạ tầng",
+    "exampleSentence": "Please choose a region close to your users to keep latency low.",
+    "exampleTranslation": "Hãy chọn một region gần người dùng để giữ độ trễ thấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a log level",
+    "phonetic": "/ˈsɛt ə ˈlɔɡ ˈlɛvəl/",
+    "translation": "đặt mức độ chi tiết của log",
+    "exampleSentence": "In production, set a log level of warning to keep the noise down.",
+    "exampleTranslation": "Trên production, hãy đặt mức log là warning để bớt nhiễu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "track a metric",
+    "phonetic": "/ˈtræk ə ˈmɛtrɪk/",
+    "translation": "theo dõi một chỉ số",
+    "exampleSentence": "We decided to track a metric for every failed login attempt.",
+    "exampleTranslation": "Bọn mình quyết định theo dõi một chỉ số cho mỗi lần đăng nhập thất bại.",
+    "pos": "collocation"
+  },
+  {
+    "word": "build a dashboard",
+    "phonetic": "/ˈbɪld ə ˈdæʃˌbɔrd/",
+    "translation": "dựng một bảng theo dõi trực quan",
+    "exampleSentence": "Could you build a dashboard showing latency and error rate per service?",
+    "exampleTranslation": "Bạn dựng một dashboard hiển thị độ trễ và tỷ lệ lỗi theo từng dịch vụ được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "investigate an incident",
+    "phonetic": "/ɪnˈvɛstəˌɡeɪt ən ˈɪnsɪdənt/",
+    "translation": "điều tra một sự cố",
+    "exampleSentence": "Two engineers will investigate an incident and share what they found tomorrow.",
+    "exampleTranslation": "Hai kỹ sư sẽ điều tra sự cố và chia sẻ kết quả vào ngày mai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "silence a noisy alert",
+    "phonetic": "/ˈsaɪləns ə ˈnɔɪzi əˈlɝt/",
+    "translation": "tắt cảnh báo gây nhiễu",
+    "exampleSentence": "I had to silence a noisy alert that fired every ten minutes.",
+    "exampleTranslation": "Mình phải tắt một cảnh báo gây nhiễu cứ mười phút lại kêu một lần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "monitor uptime",
+    "phonetic": "/ˈmɑnɪtɚ ˈʌpˌtaɪm/",
+    "translation": "theo dõi thời gian hệ thống hoạt động",
+    "exampleSentence": "A simple external tool can monitor uptime for all our public pages.",
+    "exampleTranslation": "Một công cụ bên ngoài đơn giản có thể theo dõi uptime cho mọi trang công khai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "rotate the logs",
+    "phonetic": "/ˈroʊˌteɪt ðə ˈlɔɡz/",
+    "translation": "xoay vòng file log cũ",
+    "exampleSentence": "A cron job will rotate the logs weekly so the disk doesn't fill up.",
+    "exampleTranslation": "Một cron job sẽ xoay vòng file log hằng tuần để ổ đĩa không bị đầy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "trace a request",
+    "phonetic": "/ˈtreɪs ə rɪˈkwɛst/",
+    "translation": "lần theo đường đi của một request",
+    "exampleSentence": "Distributed tracing lets you trace a request across ten microservices.",
+    "exampleTranslation": "Distributed tracing cho phép bạn lần theo một request qua mười microservice.",
+    "pos": "collocation"
+  },
+  {
+    "word": "breach the SLA",
+    "phonetic": "/ˈbritʃ ðə ˌɛs ˌɛl ˈeɪ/",
+    "translation": "vi phạm cam kết mức dịch vụ",
+    "exampleSentence": "If downtime continues, we will breach the SLA we signed with the client.",
+    "exampleTranslation": "Nếu hệ thống còn ngừng nữa, bọn mình sẽ vi phạm SLA đã ký với khách.",
+    "pos": "collocation"
+  },
+  {
+    "word": "aggregate the logs",
+    "phonetic": "/ˈæɡrɪˌɡeɪt ðə ˈlɔɡz/",
+    "translation": "tổng hợp log về một chỗ",
+    "exampleSentence": "We aggregate the logs from all containers into one searchable place.",
+    "exampleTranslation": "Bọn mình tổng hợp log từ mọi container về một nơi có thể tìm kiếm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "filter the noise",
+    "phonetic": "/ˈfɪltɚ ðə ˈnɔɪz/",
+    "translation": "lọc bớt thông tin nhiễu",
+    "exampleSentence": "Good alert rules filter the noise so engineers only see real problems.",
+    "exampleTranslation": "Quy tắc cảnh báo tốt sẽ lọc nhiễu để kỹ sư chỉ thấy vấn đề thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "detect an anomaly",
+    "phonetic": "/dɪˈtɛkt ən əˈnɑməli/",
+    "translation": "phát hiện một bất thường",
+    "exampleSentence": "The model can detect an anomaly in traffic before humans notice anything.",
+    "exampleTranslation": "Mô hình có thể phát hiện bất thường trong lưu lượng trước khi con người nhận ra.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a threshold",
+    "phonetic": "/ˈsɛt ə ˈθrɛʃhoʊld/",
+    "translation": "đặt một ngưỡng cảnh báo",
+    "exampleSentence": "We set a threshold of two percent for the error rate.",
+    "exampleTranslation": "Bọn mình đặt ngưỡng cảnh báo hai phần trăm cho tỉ lệ lỗi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "rotate the log files",
+    "phonetic": "/ˈroʊteɪt ðə ˈlɔɡ ˌfaɪlz/",
+    "translation": "xoay vòng các file log",
+    "exampleSentence": "The server rotates the log files every night at midnight.",
+    "exampleTranslation": "Máy chủ xoay vòng các file log mỗi đêm vào lúc nửa đêm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "tail the logs",
+    "phonetic": "/ˈteɪl ðə ˈlɔɡz/",
+    "translation": "xem log mới nhất theo thời gian thực",
+    "exampleSentence": "I'm tailing the logs while you retry the request.",
+    "exampleTranslation": "Mình đang xem log theo thời gian thực trong lúc bạn gửi lại yêu cầu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "query the metrics",
+    "phonetic": "/ˈkwɪri ðə ˈmɛtrɪks/",
+    "translation": "truy vấn các số đo",
+    "exampleSentence": "You can query the metrics to see the latency per endpoint.",
+    "exampleTranslation": "Bạn có thể truy vấn các số đo để xem độ trễ theo từng endpoint.",
+    "pos": "collocation"
+  },
+  {
+    "word": "sample the traces",
+    "phonetic": "/ˈsæmpəl ðə ˈtreɪsɪz/",
+    "translation": "lấy mẫu các vệt truy vết",
+    "exampleSentence": "We only sample the traces to keep the storage cost down.",
+    "exampleTranslation": "Bọn mình chỉ lấy mẫu các vệt truy vết để giữ chi phí lưu trữ thấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reduce the noise",
+    "phonetic": "/rɪˈdus ðə ˈnɔɪz/",
+    "translation": "giảm bớt cảnh báo rác",
+    "exampleSentence": "We need to reduce the noise so the on-call can focus.",
+    "exampleTranslation": "Bọn mình cần giảm bớt cảnh báo rác để người trực tập trung được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "archive old logs",
+    "phonetic": "/ˈɑrkaɪv ˈoʊld ˈlɔɡz/",
+    "translation": "lưu trữ các log cũ",
+    "exampleSentence": "A weekly job will archive old logs to cold storage.",
+    "exampleTranslation": "Một job hằng tuần sẽ lưu trữ các log cũ sang kho lưu trữ lạnh.",
+    "pos": "collocation"
+  },
+  {
+    "word": "export the metrics",
+    "phonetic": "/ɪkˈspɔrt ðə ˈmɛtrɪks/",
+    "translation": "xuất các số đo ra ngoài",
+    "exampleSentence": "We export the metrics to a dashboard every minute.",
+    "exampleTranslation": "Bọn mình xuất các số đo ra bảng theo dõi mỗi phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "update the docs",
+    "phonetic": "/ˈʌpˌdeɪt ðə ˈdɑks/",
+    "translation": "cập nhật tài liệu",
+    "exampleSentence": "Nobody updated the docs after we changed the login flow last sprint.",
+    "exampleTranslation": "Không ai cập nhật tài liệu sau khi tụi mình đổi luồng đăng nhập ở sprint trước.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a README",
+    "phonetic": "/ˈraɪt ə ˈridˌmi/",
+    "translation": "viết file README",
+    "exampleSentence": "I'll write a README with the setup steps before the new hire starts.",
+    "exampleTranslation": "Mình sẽ viết file README có các bước cài đặt trước khi người mới vào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add a docstring",
+    "phonetic": "/ˈæd ə ˈdɑkˌstrɪŋ/",
+    "translation": "thêm docstring cho hàm",
+    "exampleSentence": "Always add a docstring to public functions so the IDE shows hints.",
+    "exampleTranslation": "Hãy luôn thêm docstring cho các hàm public để IDE hiện gợi ý.",
+    "pos": "collocation"
+  },
+  {
+    "word": "maintain the wiki",
+    "phonetic": "/meɪnˈteɪn ðə ˈwɪki/",
+    "translation": "duy trì trang wiki",
+    "exampleSentence": "Someone has to maintain the wiki, or it turns into a graveyard of old pages.",
+    "exampleTranslation": "Phải có người duy trì wiki, không thì nó thành nghĩa địa các trang cũ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "generate the docs",
+    "phonetic": "/ˈdʒɛnəˌreɪt ðə ˈdɑks/",
+    "translation": "tạo tài liệu tự động",
+    "exampleSentence": "The pipeline can generate the docs straight from the OpenAPI spec on every merge.",
+    "exampleTranslation": "Pipeline có thể tạo tài liệu thẳng từ file OpenAPI mỗi lần merge.",
+    "pos": "collocation"
+  },
+  {
+    "word": "create a runbook",
+    "phonetic": "/kriˈeɪt ə ˈrʌnˌbʊk/",
+    "translation": "soạn runbook vận hành",
+    "exampleSentence": "After the outage, we created a runbook so on-call engineers know exactly what to do.",
+    "exampleTranslation": "Sau sự cố, tụi mình soạn một runbook để kỹ sư trực biết chính xác phải làm gì.",
+    "pos": "collocation"
+  },
+  {
+    "word": "follow the instructions",
+    "phonetic": "/ˈfɑloʊ ði ɪnˈstrʌkʃənz/",
+    "translation": "làm theo hướng dẫn",
+    "exampleSentence": "I followed the instructions in the README, but the build still fails on my laptop.",
+    "exampleTranslation": "Mình đã làm theo hướng dẫn trong README mà build vẫn lỗi trên laptop.",
+    "pos": "collocation"
+  },
+  {
+    "word": "skim the docs",
+    "phonetic": "/ˈskɪm ðə ˈdɑks/",
+    "translation": "đọc lướt tài liệu",
+    "exampleSentence": "I only skimmed the docs, so I might have missed the rate limit note.",
+    "exampleTranslation": "Mình chỉ đọc lướt tài liệu nên có thể đã bỏ sót ghi chú về rate limit.",
+    "pos": "collocation"
+  },
+  {
+    "word": "check the documentation",
+    "phonetic": "/ˈtʃɛk ðə ˌdɑkjəmɛnˈteɪʃən/",
+    "translation": "tra cứu tài liệu",
+    "exampleSentence": "Have you checked the documentation yet? The answer is usually in the FAQ section.",
+    "exampleTranslation": "Bạn đã tra tài liệu chưa? Câu trả lời thường nằm ở mục FAQ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a screenshot",
+    "phonetic": "/ˈteɪk ə ˈskrinˌʃɑt/",
+    "translation": "chụp ảnh màn hình",
+    "exampleSentence": "Please take a screenshot of the error and attach it to the wiki page.",
+    "exampleTranslation": "Bạn chụp ảnh màn hình lỗi rồi đính kèm vào trang wiki nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "keep a changelog",
+    "phonetic": "/ˈkip ə ˈtʃeɪndʒˌlɔɡ/",
+    "translation": "duy trì file changelog",
+    "exampleSentence": "The library keeps a changelog so users can see breaking changes before upgrading.",
+    "exampleTranslation": "Thư viện này duy trì changelog để người dùng thấy breaking change trước khi nâng cấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "include a code sample",
+    "phonetic": "/ɪnˈklud ə ˈkoʊd ˈsæmpəl/",
+    "translation": "kèm đoạn code mẫu",
+    "exampleSentence": "Good docs include a code sample for every endpoint, not just a description.",
+    "exampleTranslation": "Tài liệu tốt kèm đoạn code mẫu cho mọi endpoint, chứ không chỉ mô tả.",
+    "pos": "collocation"
+  },
+  {
+    "word": "explain the architecture",
+    "phonetic": "/ɪkˈspleɪn ði ˈɑrkɪˌtɛktʃər/",
+    "translation": "giải thích kiến trúc hệ thống",
+    "exampleSentence": "The first page should explain the architecture in plain language for newcomers.",
+    "exampleTranslation": "Trang đầu nên giải thích kiến trúc bằng ngôn ngữ đơn giản cho người mới.",
+    "pos": "collocation"
+  },
+  {
+    "word": "fix a typo",
+    "phonetic": "/ˈfɪks ə ˈtaɪpoʊ/",
+    "translation": "sửa lỗi chính tả",
+    "exampleSentence": "It's a tiny change, I just fixed a typo in the setup guide.",
+    "exampleTranslation": "Thay đổi nhỏ thôi, mình chỉ sửa một lỗi chính tả trong hướng dẫn cài đặt.",
+    "pos": "collocation"
+  },
+  {
+    "word": "publish a tutorial",
+    "phonetic": "/ˈpʌblɪʃ ə tuˈtɔriəl/",
+    "translation": "đăng bài hướng dẫn",
+    "exampleSentence": "The team published a tutorial that walks you through deploying your first service.",
+    "exampleTranslation": "Nhóm đã đăng một bài hướng dẫn từng bước để deploy service đầu tiên của bạn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "update the README",
+    "phonetic": "/ˈʌpdeɪt ðə ˈridˌmi/",
+    "translation": "cập nhật file README",
+    "exampleSentence": "Please update the README with the new setup steps.",
+    "exampleTranslation": "Bạn cập nhật file README với các bước cài đặt mới nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a runbook",
+    "phonetic": "/ˈraɪt ə ˈrʌnˌbʊk/",
+    "translation": "viết sổ tay xử lý sự cố",
+    "exampleSentence": "After the outage, we wrote a runbook for the database failover.",
+    "exampleTranslation": "Sau sự cố, bọn mình viết sổ tay xử lý việc chuyển sang database dự phòng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "add a changelog entry",
+    "phonetic": "/ˈæd ə ˈtʃeɪndʒˌlɔɡ ˈɛntri/",
+    "translation": "thêm một dòng vào changelog",
+    "exampleSentence": "Don't forget to add a changelog entry for this fix.",
+    "exampleTranslation": "Đừng quên thêm một dòng vào changelog cho bản sửa này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "proofread the draft",
+    "phonetic": "/ˈpruf ˌrɛd ðə ˈdræft/",
+    "translation": "đọc soát bản nháp",
+    "exampleSentence": "Could you proofread the draft before I share it with the client?",
+    "exampleTranslation": "Bạn đọc soát bản nháp giúp trước khi mình gửi cho khách được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "send a follow-up",
+    "phonetic": "/ˈsɛnd ə ˈfɑloʊˌʌp/",
+    "translation": "gửi email nhắc lại",
+    "exampleSentence": "I'll send a follow-up tomorrow if the client still hasn't replied.",
+    "exampleTranslation": "Mai mình sẽ gửi email nhắc lại nếu khách vẫn chưa trả lời.",
+    "pos": "collocation"
+  },
+  {
+    "word": "reply to the thread",
+    "phonetic": "/rɪˈplaɪ tə ðə ˈθrɛd/",
+    "translation": "trả lời trong chuỗi thư",
+    "exampleSentence": "Please reply to the thread instead of messaging me directly, so everyone stays informed.",
+    "exampleTranslation": "Bạn trả lời trong chuỗi thư thay vì nhắn riêng cho mình, để ai cũng nắm được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cc the team lead",
+    "phonetic": "/ˈsi ˈsi ðə ˈtim ˈlid/",
+    "translation": "cc cho trưởng nhóm",
+    "exampleSentence": "Whenever you email a client directly, cc the team lead so nothing gets lost.",
+    "exampleTranslation": "Mỗi khi email thẳng cho khách, hãy cc trưởng nhóm để không sót thông tin.",
+    "pos": "collocation"
+  },
+  {
+    "word": "attach a file",
+    "phonetic": "/əˈtætʃ ə ˈfaɪl/",
+    "translation": "đính kèm tệp",
+    "exampleSentence": "You forgot to attach a file, so I only received the message text.",
+    "exampleTranslation": "Bạn quên đính kèm tệp nên mình chỉ nhận được phần nội dung thư.",
+    "pos": "collocation"
+  },
+  {
+    "word": "post an update",
+    "phonetic": "/ˈpoʊst ən ˈʌpˌdeɪt/",
+    "translation": "đăng bản cập nhật",
+    "exampleSentence": "She posted an update in the channel every morning during the migration.",
+    "exampleTranslation": "Cô ấy đăng bản cập nhật lên kênh mỗi sáng trong suốt đợt migration.",
+    "pos": "collocation"
+  },
+  {
+    "word": "send a reminder",
+    "phonetic": "/ˈsɛnd ə rɪˈmaɪndər/",
+    "translation": "gửi lời nhắc",
+    "exampleSentence": "The bot sends a reminder on Fridays to anyone with unfinished timesheets.",
+    "exampleTranslation": "Con bot gửi lời nhắc vào thứ Sáu cho ai chưa xong bảng chấm công.",
+    "pos": "collocation"
+  },
+  {
+    "word": "start a thread",
+    "phonetic": "/ˈstɑrt ə ˈθrɛd/",
+    "translation": "mở luồng thảo luận mới",
+    "exampleSentence": "Let's start a thread for this so the main channel doesn't get noisy.",
+    "exampleTranslation": "Mình mở một luồng thảo luận riêng cho việc này để kênh chính đỡ ồn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "mute the channel",
+    "phonetic": "/ˈmjut ðə ˈtʃænəl/",
+    "translation": "tắt thông báo của kênh",
+    "exampleSentence": "I had to mute the channel because the alerts were firing every minute.",
+    "exampleTranslation": "Mình phải tắt thông báo của kênh vì cảnh báo nổ liên tục mỗi phút.",
+    "pos": "collocation"
+  },
+  {
+    "word": "tag a teammate",
+    "phonetic": "/ˈtæɡ ə ˈtimˌmeɪt/",
+    "translation": "gắn thẻ một đồng đội",
+    "exampleSentence": "Don't forget to tag a teammate who knows the billing code.",
+    "exampleTranslation": "Đừng quên gắn thẻ một đồng đội hiểu phần code thanh toán.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a subject line",
+    "phonetic": "/ˈraɪt ə ˈsʌbdʒɪkt ˈlaɪn/",
+    "translation": "viết tiêu đề email",
+    "exampleSentence": "A good engineer will write a subject line that says what action is needed.",
+    "exampleTranslation": "Một kỹ sư giỏi sẽ viết tiêu đề email nói rõ cần hành động gì.",
+    "pos": "collocation"
+  },
+  {
+    "word": "keep the team in the loop",
+    "phonetic": "/ˈkip ðə ˈtim ɪn ðə ˈlup/",
+    "translation": "luôn cập nhật tình hình cho nhóm",
+    "exampleSentence": "The lead promised to keep the team in the loop as soon as the vendor answers.",
+    "exampleTranslation": "Trưởng nhóm hứa sẽ cập nhật cho cả nhóm ngay khi bên cung cấp trả lời.",
+    "pos": "collocation"
+  },
+  {
+    "word": "share a link",
+    "phonetic": "/ˈʃɛr ə ˈlɪŋk/",
+    "translation": "chia sẻ đường link",
+    "exampleSentence": "Could you share a link to the dashboard? I can't find it in the pinned messages.",
+    "exampleTranslation": "Bạn chia sẻ link dashboard được không? Mình không thấy trong các tin đã ghim.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a status",
+    "phonetic": "/ˈsɛt ə ˈsteɪtəs/",
+    "translation": "đặt trạng thái hiển thị",
+    "exampleSentence": "Remember to set a status when you're heads-down, or people will keep pinging you.",
+    "exampleTranslation": "Nhớ đặt trạng thái khi bạn đang tập trung, không thì người ta cứ nhắn hoài.",
+    "pos": "collocation"
+  },
+  {
+    "word": "send an invite",
+    "phonetic": "/ˈsɛnd ən ˈɪnˌvaɪt/",
+    "translation": "gửi lời mời họp",
+    "exampleSentence": "Before the client had confirmed the time, our PM sent an invite for Thursday.",
+    "exampleTranslation": "Khi khách chưa xác nhận giờ, PM bên mình đã gửi lời mời họp cho thứ Năm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "proofread an email",
+    "phonetic": "/ˈprufˌrid ən ˈiˌmeɪl/",
+    "translation": "đọc soát lại email",
+    "exampleSentence": "I always proofread an email twice before sending it to the whole department.",
+    "exampleTranslation": "Mình luôn đọc soát email hai lần trước khi gửi cho cả phòng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "draft a reply",
+    "phonetic": "/ˈdræft ə rɪˈplaɪ/",
+    "translation": "soạn nháp phản hồi",
+    "exampleSentence": "Give me ten minutes to draft a reply and then you can review it.",
+    "exampleTranslation": "Cho mình mười phút soạn nháp phản hồi rồi bạn xem lại nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make an announcement",
+    "phonetic": "/ˈmeɪk ən əˈnaʊnsmənt/",
+    "translation": "thông báo chung",
+    "exampleSentence": "Last week our CTO made an announcement about the new office policy in the all-hands channel.",
+    "exampleTranslation": "Tuần trước CTO thông báo chính sách văn phòng mới trên kênh toàn công ty.",
+    "pos": "collocation"
+  },
+  {
+    "word": "ping a colleague",
+    "phonetic": "/ˈpɪŋ ə ˈkɑˌliɡ/",
+    "translation": "nhắn nhanh cho đồng nghiệp",
+    "exampleSentence": "Just ping a colleague if you're stuck; nobody minds a quick question in chat.",
+    "exampleTranslation": "Cứ nhắn nhanh đồng nghiệp nếu bạn bị kẹt, hỏi nhanh trong chat không ai phiền đâu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "paste a snippet",
+    "phonetic": "/ˈpeɪst ə ˈsnɪpɪt/",
+    "translation": "dán một đoạn code",
+    "exampleSentence": "Could you paste a snippet of the failing query instead of describing it?",
+    "exampleTranslation": "Bạn dán một đoạn của câu query bị lỗi thay vì mô tả được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "pin a message",
+    "phonetic": "/ˈpɪn ə ˈmɛsɪdʒ/",
+    "translation": "ghim tin nhắn",
+    "exampleSentence": "Can someone pin a message with the incident link so latecomers can find it?",
+    "exampleTranslation": "Ai đó ghim tin nhắn có link sự cố giúp, để người vào sau dễ tìm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give constructive feedback",
+    "phonetic": "/ˈɡɪv kənˈstrʌktɪv ˈfidˌbæk/",
+    "translation": "góp ý mang tính xây dựng",
+    "exampleSentence": "Managers should give constructive feedback soon after the work, not months later.",
+    "exampleTranslation": "Quản lý nên góp ý xây dựng ngay sau khi làm xong, đừng để vài tháng sau.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take the feedback on board",
+    "phonetic": "/ˈteɪk ðə ˈfidˌbæk ɑn ˈbɔrd/",
+    "translation": "tiếp thu và áp dụng góp ý",
+    "exampleSentence": "He took the feedback on board and rewrote the whole module that week.",
+    "exampleTranslation": "Anh ấy tiếp thu góp ý và viết lại cả module ngay trong tuần đó.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a goal",
+    "phonetic": "/ˈsɛt ə ˈɡoʊl/",
+    "translation": "đặt một mục tiêu",
+    "exampleSentence": "Last quarter, I set a goal to cut our build time in half.",
+    "exampleTranslation": "Quý trước mình đặt mục tiêu giảm một nửa thời gian build.",
+    "pos": "collocation"
+  },
+  {
+    "word": "get a promotion",
+    "phonetic": "/ˈɡɛt ə prəˈmoʊʃən/",
+    "translation": "được thăng chức",
+    "exampleSentence": "After two years as a mid-level developer, she finally got a promotion.",
+    "exampleTranslation": "Sau hai năm làm lập trình viên mức trung, cô ấy cuối cùng cũng được thăng chức.",
+    "pos": "collocation"
+  },
+  {
+    "word": "get a raise",
+    "phonetic": "/ˈɡɛt ə ˈreɪz/",
+    "translation": "được tăng lương",
+    "exampleSentence": "Nobody on the team got a raise this year because of the budget freeze.",
+    "exampleTranslation": "Năm nay không ai trong nhóm được tăng lương vì ngân sách bị đóng băng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "conduct a performance review",
+    "phonetic": "/kənˈdʌkt ə pərˈfɔrməns rɪˈvju/",
+    "translation": "tiến hành đánh giá hiệu suất",
+    "exampleSentence": "My manager conducts a performance review every six months and keeps detailed notes.",
+    "exampleTranslation": "Quản lý của mình đánh giá hiệu suất sáu tháng một lần và ghi chép rất kỹ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a self-review",
+    "phonetic": "/ˈraɪt ə ˈsɛlf rɪˈvju/",
+    "translation": "viết bản tự đánh giá",
+    "exampleSentence": "I spent the whole weekend trying to write a self-review that doesn't sound boastful.",
+    "exampleTranslation": "Mình mất cả cuối tuần để viết bản tự đánh giá mà nghe không khoe khoang.",
+    "pos": "collocation"
+  },
+  {
+    "word": "develop a skill",
+    "phonetic": "/dɪˈvɛləp ə ˈskɪl/",
+    "translation": "phát triển một kỹ năng",
+    "exampleSentence": "She asked for a stretch project to develop a skill she lacked, like public speaking.",
+    "exampleTranslation": "Cô ấy xin một dự án thử thách để phát triển kỹ năng còn thiếu, như nói trước đám đông.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take criticism",
+    "phonetic": "/ˈteɪk ˈkrɪtɪˌsɪzəm/",
+    "translation": "chịu được lời phê bình",
+    "exampleSentence": "Seniors should model how to take criticism calmly in public code reviews.",
+    "exampleTranslation": "Người senior nên làm gương về cách bình tĩnh nghe phê bình trong code review công khai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give credit",
+    "phonetic": "/ˈɡɪv ˈkrɛdɪt/",
+    "translation": "ghi nhận công lao",
+    "exampleSentence": "When presenting results, give credit to everyone who contributed to the fix.",
+    "exampleTranslation": "Khi trình bày kết quả, hãy ghi nhận công của mọi người đã góp phần vào bản sửa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "have a one-on-one",
+    "phonetic": "/ˈhæv ə ˈwʌn ɑn ˈwʌn/",
+    "translation": "họp riêng 1-1",
+    "exampleSentence": "I have a one-on-one with my manager every other Wednesday.",
+    "exampleTranslation": "Mình họp riêng 1-1 với quản lý vào mỗi thứ Tư cách tuần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "ask for feedback",
+    "phonetic": "/ˈæsk fɔr ˈfidˌbæk/",
+    "translation": "xin góp ý",
+    "exampleSentence": "Don't wait for the annual review; ask for feedback after every big release.",
+    "exampleTranslation": "Đừng chờ đánh giá cuối năm, hãy xin góp ý sau mỗi đợt phát hành lớn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "highlight an achievement",
+    "phonetic": "/ˈhaɪˌlaɪt ən əˈtʃivmənt/",
+    "translation": "nêu bật một thành tích",
+    "exampleSentence": "At review time, highlight an achievement with real numbers, like a 40% faster page load.",
+    "exampleTranslation": "Lúc đánh giá, hãy nêu bật thành tích bằng số liệu thật, như trang tải nhanh hơn 40%.",
+    "pos": "collocation"
+  },
+  {
+    "word": "overcome a challenge",
+    "phonetic": "/ˌoʊvərˈkʌm ə ˈtʃælɪndʒ/",
+    "translation": "vượt qua một thử thách",
+    "exampleSentence": "The team overcame a challenge when the legacy database refused to scale.",
+    "exampleTranslation": "Nhóm đã vượt qua thử thách khi cơ sở dữ liệu cũ không chịu mở rộng được.",
+    "pos": "collocation"
+  },
+  {
+    "word": "create an improvement plan",
+    "phonetic": "/kriˈeɪt ən ɪmˈpruvmənt ˈplæn/",
+    "translation": "lập kế hoạch cải thiện",
+    "exampleSentence": "After the review, my lead and I created an improvement plan with monthly checkpoints.",
+    "exampleTranslation": "Sau buổi đánh giá, mình và trưởng nhóm lập kế hoạch cải thiện có mốc kiểm tra hằng tháng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "show initiative",
+    "phonetic": "/ˈʃoʊ ɪˈnɪʃətɪv/",
+    "translation": "thể hiện sự chủ động",
+    "exampleSentence": "Our intern showed initiative by fixing the flaky tests nobody wanted to touch.",
+    "exampleTranslation": "Bạn thực tập của bọn mình rất chủ động khi sửa mấy test chập chờn mà không ai muốn đụng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give a shout-out",
+    "phonetic": "/ˈɡɪv ə ˈʃaʊtˌaʊt/",
+    "translation": "khen công khai ai đó",
+    "exampleSentence": "I want to give a shout-out to Hoa for the quick hotfix.",
+    "exampleTranslation": "Mình muốn khen công khai bạn Hoa vì bản vá nóng rất nhanh.",
+    "pos": "collocation"
+  },
+  {
+    "word": "welcome feedback",
+    "phonetic": "/ˈwɛlkəm ˈfidˌbæk/",
+    "translation": "sẵn lòng đón nhận góp ý",
+    "exampleSentence": "Our team lead is happy to welcome feedback at any time.",
+    "exampleTranslation": "Trưởng nhóm của bọn mình sẵn lòng đón nhận góp ý bất cứ lúc nào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take criticism well",
+    "phonetic": "/ˈteɪk ˈkrɪtɪˌsɪzəm ˈwɛl/",
+    "translation": "đón nhận phê bình tốt",
+    "exampleSentence": "She takes criticism well and always improves her code.",
+    "exampleTranslation": "Cô ấy đón nhận phê bình rất tốt và luôn cải thiện code của mình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set a personal goal",
+    "phonetic": "/ˈsɛt ə ˈpɝsənəl ˈɡoʊl/",
+    "translation": "đặt mục tiêu cá nhân",
+    "exampleSentence": "I want to set a personal goal for learning Kubernetes this quarter.",
+    "exampleTranslation": "Quý này mình muốn đặt mục tiêu cá nhân là học Kubernetes.",
+    "pos": "collocation"
+  },
+  {
+    "word": "lend a hand",
+    "phonetic": "/ˈlɛnd ə ˈhænd/",
+    "translation": "giúp một tay",
+    "exampleSentence": "Could someone lend a hand with the flaky integration tests this afternoon?",
+    "exampleTranslation": "Ai đó giúp một tay với mấy integration test chập chờn chiều nay được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "do some pair programming",
+    "phonetic": "/ˈdu səm ˈpɛr ˈproʊˌɡræmɪŋ/",
+    "translation": "lập trình cặp",
+    "exampleSentence": "Two of us did some pair programming on the tricky parser bug yesterday.",
+    "exampleTranslation": "Hôm qua hai đứa mình lập trình cặp để xử lý con bug khó trong parser.",
+    "pos": "collocation"
+  },
+  {
+    "word": "share knowledge",
+    "phonetic": "/ˈʃɛr ˈnɑlɪdʒ/",
+    "translation": "chia sẻ kiến thức",
+    "exampleSentence": "Weekly lunch talks help engineers share knowledge across different squads.",
+    "exampleTranslation": "Các buổi nói chuyện giờ ăn trưa hằng tuần giúp kỹ sư chia sẻ kiến thức giữa các squad.",
+    "pos": "collocation"
+  },
+  {
+    "word": "brainstorm ideas",
+    "phonetic": "/ˈbreɪnˌstɔrm aɪˈdiəz/",
+    "translation": "động não để tìm ý tưởng",
+    "exampleSentence": "We spent an hour brainstorming ideas for reducing the cloud bill.",
+    "exampleTranslation": "Tụi mình mất một tiếng động não ý tưởng để giảm hóa đơn cloud.",
+    "pos": "collocation"
+  },
+  {
+    "word": "get a second opinion",
+    "phonetic": "/ˈɡɛt ə ˈsɛkənd əˈpɪnjən/",
+    "translation": "hỏi ý kiến người thứ hai",
+    "exampleSentence": "I'd like to get a second opinion before we change the database schema.",
+    "exampleTranslation": "Mình muốn hỏi ý kiến thêm một người trước khi đổi schema cơ sở dữ liệu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "split the work",
+    "phonetic": "/ˈsplɪt ðə ˈwɜrk/",
+    "translation": "chia nhỏ công việc",
+    "exampleSentence": "The two of us split the work so I took the API and he took the UI.",
+    "exampleTranslation": "Hai đứa mình chia việc, mình làm API còn anh ấy làm giao diện.",
+    "pos": "collocation"
+  },
+  {
+    "word": "delegate a task",
+    "phonetic": "/ˈdɛləˌɡeɪt ə ˈtæsk/",
+    "translation": "giao việc cho người khác",
+    "exampleSentence": "A good lead knows when to delegate a task instead of doing everything.",
+    "exampleTranslation": "Một trưởng nhóm giỏi biết khi nào nên giao việc thay vì tự làm hết.",
+    "pos": "collocation"
+  },
+  {
+    "word": "do me a favor",
+    "phonetic": "/ˈdu mi ə ˈfeɪvər/",
+    "translation": "làm ơn giúp mình một việc",
+    "exampleSentence": "Can you do me a favor and read my proposal before the meeting?",
+    "exampleTranslation": "Bạn giúp mình một việc là đọc đề xuất của mình trước buổi họp được không?",
+    "pos": "collocation"
+  },
+  {
+    "word": "give some context",
+    "phonetic": "/ˈɡɪv səm ˈkɑnˌtɛkst/",
+    "translation": "cho thêm bối cảnh",
+    "exampleSentence": "Please give some context for people who missed yesterday's discussion.",
+    "exampleTranslation": "Bạn cho thêm bối cảnh giúp những người bỏ lỡ buổi thảo luận hôm qua nhé.",
+    "pos": "collocation"
+  },
+  {
+    "word": "clarify a requirement",
+    "phonetic": "/ˈklɛrəˌfaɪ ə rɪˈkwaɪrmənt/",
+    "translation": "làm rõ một yêu cầu",
+    "exampleSentence": "Let me clarify a requirement with the product owner before writing any code.",
+    "exampleTranslation": "Để mình làm rõ một yêu cầu với product owner trước khi viết code.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make a suggestion",
+    "phonetic": "/ˈmeɪk ə səɡˈdʒɛstʃən/",
+    "translation": "đưa ra một đề xuất",
+    "exampleSentence": "Can I make a suggestion? What if we cached the result instead?",
+    "exampleTranslation": "Mình đề xuất một chút được không? Hay mình cache kết quả thay vì tính lại?",
+    "pos": "collocation"
+  },
+  {
+    "word": "pull your weight",
+    "phonetic": "/ˈpʊl jʊr ˈweɪt/",
+    "translation": "làm tròn phần việc của mình",
+    "exampleSentence": "On a small team, you really have to pull your weight every sprint.",
+    "exampleTranslation": "Trong nhóm nhỏ, bạn phải làm tròn phần việc của mình ở mỗi sprint.",
+    "pos": "collocation"
+  },
+  {
+    "word": "ask a quick question",
+    "phonetic": "/ˈæsk ə ˈkwɪk ˈkwɛstʃən/",
+    "translation": "hỏi nhanh một câu",
+    "exampleSentence": "I only need to ask a quick question about the retry logic, if you're free.",
+    "exampleTranslation": "Mình chỉ cần hỏi nhanh một câu về logic retry, nếu bạn rảnh.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a workshop",
+    "phonetic": "/ˈrʌn ə ˈwɜrkˌʃɑp/",
+    "translation": "tổ chức buổi workshop",
+    "exampleSentence": "Our staff engineer ran a workshop on writing maintainable tests for the whole department.",
+    "exampleTranslation": "Staff engineer của bọn mình tổ chức workshop về viết test dễ bảo trì cho cả phòng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "pair with a teammate",
+    "phonetic": "/ˈpɛr wɪð ə ˈtimˌmeɪt/",
+    "translation": "làm cặp với một đồng đội",
+    "exampleSentence": "I'd like to pair with a teammate on this tricky bug.",
+    "exampleTranslation": "Mình muốn làm cặp với một đồng đội để sửa lỗi hóc búa này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "share the context",
+    "phonetic": "/ˈʃɛr ðə ˈkɑntɛkst/",
+    "translation": "chia sẻ bối cảnh",
+    "exampleSentence": "Please share the context so we understand why it matters.",
+    "exampleTranslation": "Bạn chia sẻ bối cảnh giúp để bọn mình hiểu vì sao việc này quan trọng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "offer some pointers",
+    "phonetic": "/ˈɔfɚ səm ˈpɔɪntɚz/",
+    "translation": "gợi ý vài hướng đi",
+    "exampleSentence": "He offered some pointers on how to structure the module.",
+    "exampleTranslation": "Anh ấy gợi ý vài hướng đi về cách tổ chức module.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cover for a colleague",
+    "phonetic": "/ˈkʌvɚ fɔr ə ˈkɑliɡ/",
+    "translation": "làm thay đồng nghiệp vắng mặt",
+    "exampleSentence": "I'll cover for a colleague on the on-call shift tonight.",
+    "exampleTranslation": "Tối nay mình trực thay một đồng nghiệp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "distribute the tasks",
+    "phonetic": "/dɪˈstrɪbjut ðə ˈtæsks/",
+    "translation": "phân phối công việc cho mọi người",
+    "exampleSentence": "The lead will distribute the tasks after the planning meeting.",
+    "exampleTranslation": "Trưởng nhóm sẽ phân phối công việc sau buổi lập kế hoạch.",
+    "pos": "collocation"
+  },
+  {
+    "word": "join the team",
+    "phonetic": "/ˈdʒɔɪn ðə ˈtim/",
+    "translation": "gia nhập nhóm",
+    "exampleSentence": "Two new hires joined the team last month and already ship small fixes.",
+    "exampleTranslation": "Hai bạn mới gia nhập nhóm tháng trước và đã ship được các bản sửa nhỏ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "install the dependencies",
+    "phonetic": "/ɪnˈstɔl ðə dɪˈpɛndənsiz/",
+    "translation": "cài các thư viện phụ thuộc",
+    "exampleSentence": "On my first day, I installed the dependencies and ran the app locally.",
+    "exampleTranslation": "Ngày đầu đi làm, mình cài các thư viện phụ thuộc và chạy app trên máy.",
+    "pos": "collocation"
+  },
+  {
+    "word": "request access",
+    "phonetic": "/rɪˈkwɛst ˈæksɛs/",
+    "translation": "xin quyền truy cập",
+    "exampleSentence": "New hires should request access to the repo and the dashboards on day one.",
+    "exampleTranslation": "Người mới nên xin quyền truy cập repo và các dashboard ngay ngày đầu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "introduce yourself",
+    "phonetic": "/ˌɪntrəˈdus jɔrˈsɛlf/",
+    "translation": "tự giới thiệu bản thân",
+    "exampleSentence": "Take a minute to introduce yourself in the welcome channel when you start.",
+    "exampleTranslation": "Hãy dành một phút tự giới thiệu ở kênh chào mừng khi bạn mới vào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "shadow a colleague",
+    "phonetic": "/ˈʃædoʊ ə ˈkɑˌliɡ/",
+    "translation": "đi theo quan sát đồng nghiệp",
+    "exampleSentence": "For the first week, you'll shadow a colleague on the on-call rotation.",
+    "exampleTranslation": "Tuần đầu, bạn sẽ đi theo quan sát một đồng nghiệp trong ca trực.",
+    "pos": "collocation"
+  },
+  {
+    "word": "learn the ropes",
+    "phonetic": "/ˈlɜrn ðə ˈroʊps/",
+    "translation": "làm quen cách vận hành",
+    "exampleSentence": "It takes a few weeks to learn the ropes in a codebase this size.",
+    "exampleTranslation": "Phải mất vài tuần mới làm quen được với một codebase cỡ này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "explore the codebase",
+    "phonetic": "/ɪkˈsplɔr ðə ˈkoʊdˌbeɪs/",
+    "translation": "khám phá codebase",
+    "exampleSentence": "I spent my first week exploring the codebase and writing down every question.",
+    "exampleTranslation": "Tuần đầu mình khám phá codebase và ghi lại mọi câu hỏi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "find a mentor",
+    "phonetic": "/ˈfaɪnd ə ˈmɛnˌtɔr/",
+    "translation": "tìm người cố vấn",
+    "exampleSentence": "Early in your career, it pays to find a mentor outside your own team.",
+    "exampleTranslation": "Đầu sự nghiệp, tìm một người cố vấn ngoài nhóm của bạn rất có lợi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assign a buddy",
+    "phonetic": "/əˈsaɪn ə ˈbʌdi/",
+    "translation": "phân công người đồng hành",
+    "exampleSentence": "Our manager assigned a buddy to every new hire, and ramp-up time dropped by half.",
+    "exampleTranslation": "Quản lý phân công một người đồng hành cho mỗi bạn mới, thời gian làm quen giảm một nửa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a course",
+    "phonetic": "/ˈteɪk ə ˈkɔrs/",
+    "translation": "học một khóa học",
+    "exampleSentence": "Last winter I took a course on distributed systems and finally understood replication.",
+    "exampleTranslation": "Mùa đông năm ngoái mình học một khóa về hệ thống phân tán và cuối cùng hiểu replication.",
+    "pos": "collocation"
+  },
+  {
+    "word": "attend a training",
+    "phonetic": "/əˈtɛnd ə ˈtreɪnɪŋ/",
+    "translation": "dự buổi đào tạo",
+    "exampleSentence": "Everyone must attend a training on security basics within the first month.",
+    "exampleTranslation": "Ai cũng phải dự một buổi đào tạo về bảo mật cơ bản trong tháng đầu.",
+    "pos": "collocation"
+  },
+  {
+    "word": "complete the checklist",
+    "phonetic": "/kəmˈplit ðə ˈtʃɛkˌlɪst/",
+    "translation": "hoàn thành danh sách việc cần làm",
+    "exampleSentence": "By Friday, you should complete the checklist and have your laptop fully configured.",
+    "exampleTranslation": "Đến thứ Sáu, bạn nên làm xong checklist và cấu hình đầy đủ laptop.",
+    "pos": "collocation"
+  },
+  {
+    "word": "learn from a mistake",
+    "phonetic": "/ˈlɜrn frəm ə mɪˈsteɪk/",
+    "translation": "rút kinh nghiệm từ sai lầm",
+    "exampleSentence": "Juniors who learn from a mistake usually don't repeat it in production.",
+    "exampleTranslation": "Dân junior biết rút kinh nghiệm từ sai lầm thường không lặp lại nó trên production.",
+    "pos": "collocation"
+  },
+  {
+    "word": "gain experience",
+    "phonetic": "/ˈɡeɪn ɪkˈspɪriəns/",
+    "translation": "tích lũy kinh nghiệm",
+    "exampleSentence": "Contract work is a good way to gain experience with several different stacks.",
+    "exampleTranslation": "Làm hợp đồng ngắn hạn là cách hay để tích lũy kinh nghiệm với nhiều stack khác nhau.",
+    "pos": "collocation"
+  },
+  {
+    "word": "grasp a concept",
+    "phonetic": "/ˈɡræsp ə ˈkɑnˌsɛpt/",
+    "translation": "nắm được một khái niệm",
+    "exampleSentence": "Some juniors struggle to grasp a concept until they see it in real code.",
+    "exampleTranslation": "Một số bạn junior khó nắm khái niệm cho đến khi thấy nó trong code thật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "fill a knowledge gap",
+    "phonetic": "/ˈfɪl ə ˈnɑlɪdʒ ˈɡæp/",
+    "translation": "lấp lỗ hổng kiến thức",
+    "exampleSentence": "Reading the architecture notes helped me fill a knowledge gap about the payment flow.",
+    "exampleTranslation": "Đọc ghi chú kiến trúc giúp mình lấp lỗ hổng kiến thức về luồng thanh toán.",
+    "pos": "collocation"
+  },
+  {
+    "word": "build a side project",
+    "phonetic": "/ˈbɪld ə ˈsaɪd ˈprɑdʒɛkt/",
+    "translation": "làm một dự án phụ",
+    "exampleSentence": "He built a side project to practice the new language before using it at work.",
+    "exampleTranslation": "Anh ấy làm một dự án phụ để tập ngôn ngữ mới trước khi dùng ở chỗ làm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "earn a certification",
+    "phonetic": "/ˈɜrn ə ˌsɜrtɪfɪˈkeɪʃən/",
+    "translation": "lấy được chứng chỉ",
+    "exampleSentence": "She earned a certification in cloud architecture to support her move to platform work.",
+    "exampleTranslation": "Cô ấy lấy chứng chỉ kiến trúc cloud để hỗ trợ việc chuyển sang mảng platform.",
+    "pos": "collocation"
+  },
+  {
+    "word": "make a contribution",
+    "phonetic": "/ˈmeɪk ə ˌkɑntrɪˈbjuʃən/",
+    "translation": "đóng góp phần của mình",
+    "exampleSentence": "Even small docs fixes are a way to make a contribution in your first week.",
+    "exampleTranslation": "Ngay cả sửa nhỏ trong tài liệu cũng là cách đóng góp trong tuần đầu của bạn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "shadow a teammate",
+    "phonetic": "/ˈʃædoʊ ə ˈtimˌmeɪt/",
+    "translation": "đi theo quan sát đồng đội làm việc",
+    "exampleSentence": "In week one, new hires shadow a teammate during deployments.",
+    "exampleTranslation": "Tuần đầu, người mới đi theo quan sát một đồng đội lúc triển khai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "identify the root cause",
+    "phonetic": "/aɪˈdɛnəˌfaɪ ðə ˈrut ˈkɔz/",
+    "translation": "xác định nguyên nhân gốc",
+    "exampleSentence": "It took two days to identify the root cause of the memory leak.",
+    "exampleTranslation": "Phải mất hai ngày mới xác định được nguyên nhân gốc của lỗi rò rỉ bộ nhớ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "troubleshoot an issue",
+    "phonetic": "/ˈtrʌbəlˌʃut ən ˈɪʃu/",
+    "translation": "gỡ rối một vấn đề kỹ thuật",
+    "exampleSentence": "Support asked the on-call engineer to troubleshoot an issue affecting login for some users.",
+    "exampleTranslation": "Bên hỗ trợ nhờ kỹ sư trực gỡ rối một vấn đề đăng nhập đang ảnh hưởng vài người dùng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "assess the risk",
+    "phonetic": "/əˈsɛs ðə ˈrɪsk/",
+    "translation": "đánh giá rủi ro",
+    "exampleSentence": "Before the migration, we assessed the risk of losing data during the cutover.",
+    "exampleTranslation": "Trước khi migrate, tụi mình đánh giá rủi ro mất dữ liệu lúc chuyển đổi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "mitigate a risk",
+    "phonetic": "/ˈmɪtəˌɡeɪt ə ˈrɪsk/",
+    "translation": "giảm thiểu rủi ro",
+    "exampleSentence": "Feature flags help us mitigate a risk by turning bad code off instantly.",
+    "exampleTranslation": "Feature flag giúp tụi mình giảm rủi ro bằng cách tắt code lỗi ngay lập tức.",
+    "pos": "collocation"
+  },
+  {
+    "word": "take a risk",
+    "phonetic": "/ˈteɪk ə ˈrɪsk/",
+    "translation": "chấp nhận mạo hiểm",
+    "exampleSentence": "Shipping on Friday evening means taking a risk nobody on the team wants.",
+    "exampleTranslation": "Ship vào tối thứ Sáu là chấp nhận một rủi ro mà không ai trong nhóm muốn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "handle an incident",
+    "phonetic": "/ˈhændəl ən ˈɪnsɪdənt/",
+    "translation": "xử lý một sự cố đang xảy ra",
+    "exampleSentence": "Last night our on-call engineer handled an incident calmly and kept everyone updated.",
+    "exampleTranslation": "Đêm qua kỹ sư trực của bọn mình xử lý sự cố rất bình tĩnh và luôn cập nhật cho mọi người.",
+    "pos": "collocation"
+  },
+  {
+    "word": "revert a commit",
+    "phonetic": "/rɪˈvɜrt ə kəˈmɪt/",
+    "translation": "hoàn tác một commit",
+    "exampleSentence": "The quickest fix was to revert a commit and let the pipeline redeploy.",
+    "exampleTranslation": "Cách sửa nhanh nhất là hoàn tác một commit và để pipeline deploy lại.",
+    "pos": "collocation"
+  },
+  {
+    "word": "set priorities",
+    "phonetic": "/ˈsɛt praɪˈɔrətiz/",
+    "translation": "sắp xếp thứ tự ưu tiên",
+    "exampleSentence": "When everything is urgent, the lead must set priorities and say no to the rest.",
+    "exampleTranslation": "Khi việc nào cũng gấp, trưởng nhóm phải sắp xếp ưu tiên và từ chối phần còn lại.",
+    "pos": "collocation"
+  },
+  {
+    "word": "buy some time",
+    "phonetic": "/ˈbaɪ səm ˈtaɪm/",
+    "translation": "câu thêm thời gian",
+    "exampleSentence": "Adding a cache will buy some time until we can redesign the query.",
+    "exampleTranslation": "Thêm cache sẽ câu thêm thời gian cho đến khi mình thiết kế lại câu query.",
+    "pos": "collocation"
+  },
+  {
+    "word": "accumulate technical debt",
+    "phonetic": "/əˈkjumjəˌleɪt ˈtɛknɪkəl ˈdɛt/",
+    "translation": "tích tụ nợ kỹ thuật",
+    "exampleSentence": "Skipping refactors is how teams accumulate technical debt without noticing.",
+    "exampleTranslation": "Bỏ qua refactor là cách các nhóm tích tụ nợ kỹ thuật mà không hay biết.",
+    "pos": "collocation"
+  },
+  {
+    "word": "eliminate a possibility",
+    "phonetic": "/ɪˈlɪməˌneɪt ə ˌpɑsəˈbɪləti/",
+    "translation": "loại trừ một khả năng",
+    "exampleSentence": "The extra logs let us eliminate a possibility and focus on the cache.",
+    "exampleTranslation": "Mấy dòng log thêm giúp tụi mình loại trừ một khả năng và tập trung vào cache.",
+    "pos": "collocation"
+  },
+  {
+    "word": "identify a dependency",
+    "phonetic": "/aɪˈdɛntəˌfaɪ ə dɪˈpɛndənsi/",
+    "translation": "nhận ra một thứ phụ thuộc",
+    "exampleSentence": "The audit helped us identify a dependency nobody knew about.",
+    "exampleTranslation": "Đợt rà soát giúp bọn mình nhận ra một thứ phụ thuộc mà không ai biết.",
+    "pos": "collocation"
+  },
+  {
+    "word": "plan a fallback",
+    "phonetic": "/ˈplæn ə ˈfɔlˌbæk/",
+    "translation": "lên phương án dự phòng",
+    "exampleSentence": "It's wise to plan a fallback in case the vendor goes down.",
+    "exampleTranslation": "Nên lên phương án dự phòng phòng khi nhà cung cấp gặp sự cố.",
+    "pos": "collocation"
+  },
+  {
+    "word": "run a risk assessment",
+    "phonetic": "/ˈrʌn ə ˈrɪsk əˌsɛsmənt/",
+    "translation": "chạy một đợt đánh giá rủi ro",
+    "exampleSentence": "Security will run a risk assessment before the launch.",
+    "exampleTranslation": "Bên bảo mật sẽ chạy đợt đánh giá rủi ro trước khi ra mắt.",
+    "pos": "collocation"
+  },
+  {
+    "word": "document the lessons learned",
+    "phonetic": "/ˈdɑkjəˌmɛnt ðə ˈlɛsənz ˈlɝnd/",
+    "translation": "ghi lại bài học rút ra",
+    "exampleSentence": "We always document the lessons learned after a big incident.",
+    "exampleTranslation": "Sau mỗi sự cố lớn, bọn mình luôn ghi lại bài học rút ra.",
+    "pos": "collocation"
+  },
+  {
+    "word": "trace the problem",
+    "phonetic": "/ˈtreɪs ðə ˈprɑbləm/",
+    "translation": "lần theo dấu vấn đề",
+    "exampleSentence": "It took hours to trace the problem back to a config change.",
+    "exampleTranslation": "Mất hàng giờ mới lần ra vấn đề nằm ở một thay đổi cấu hình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "list the pros and cons",
+    "phonetic": "/ˈlɪst ðə ˈproʊz ən ˈkɑnz/",
+    "translation": "liệt kê ưu và nhược điểm",
+    "exampleSentence": "Before choosing a framework, list the pros and cons of each.",
+    "exampleTranslation": "Trước khi chọn framework, hãy liệt kê ưu và nhược điểm của từng cái.",
+    "pos": "collocation"
+  },
+  {
+    "word": "validate a hypothesis",
+    "phonetic": "/ˈvælɪˌdeɪt ə haɪˈpɑθəsɪs/",
+    "translation": "kiểm chứng một giả thuyết",
+    "exampleSentence": "A small load test helped us validate a hypothesis about the bottleneck.",
+    "exampleTranslation": "Một bài load test nhỏ giúp bọn mình kiểm chứng giả thuyết về điểm nghẽn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "file a complaint",
+    "phonetic": "/ˈfaɪl ə kəmˈpleɪnt/",
+    "translation": "gửi khiếu nại",
+    "exampleSentence": "Three customers filed a complaint after the checkout page started timing out.",
+    "exampleTranslation": "Ba khách hàng gửi khiếu nại sau khi trang thanh toán bắt đầu bị quá thời gian chờ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "report a problem",
+    "phonetic": "/rɪˈpɔrt ə ˈprɑbləm/",
+    "translation": "báo một vấn đề",
+    "exampleSentence": "A user reported a problem with exporting large CSV files last night.",
+    "exampleTranslation": "Tối qua có người dùng báo vấn đề khi xuất các file CSV lớn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "submit a request",
+    "phonetic": "/səbˈmɪt ə rɪˈkwɛst/",
+    "translation": "gửi một yêu cầu hỗ trợ",
+    "exampleSentence": "Customers can submit a request through the portal and track its status.",
+    "exampleTranslation": "Khách hàng có thể gửi yêu cầu qua cổng hỗ trợ và theo dõi trạng thái của nó.",
+    "pos": "collocation"
+  },
+  {
+    "word": "provide support",
+    "phonetic": "/prəˈvaɪd səˈpɔrt/",
+    "translation": "cung cấp dịch vụ hỗ trợ",
+    "exampleSentence": "Our small team can provide support in English and Vietnamese during business hours.",
+    "exampleTranslation": "Nhóm nhỏ của bọn mình có thể hỗ trợ bằng tiếng Anh và tiếng Việt trong giờ hành chính.",
+    "pos": "collocation"
+  },
+  {
+    "word": "offer a refund",
+    "phonetic": "/ˈɔfər ə ˈriˌfʌnd/",
+    "translation": "đề nghị hoàn tiền",
+    "exampleSentence": "We offered a refund to everyone who was billed twice.",
+    "exampleTranslation": "Tụi mình đề nghị hoàn tiền cho tất cả người bị tính phí hai lần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "apologize for the inconvenience",
+    "phonetic": "/əˈpɑləˌdʒaɪz fɔr ði ˌɪnkənˈvinjəns/",
+    "translation": "xin lỗi vì sự bất tiện",
+    "exampleSentence": "The email should apologize for the inconvenience and explain what we're doing next.",
+    "exampleTranslation": "Email nên xin lỗi vì sự bất tiện và giải thích bước mình sẽ làm tiếp theo.",
+    "pos": "collocation"
+  },
+  {
+    "word": "collect user feedback",
+    "phonetic": "/kəˈlɛkt ˈjuzər ˈfidˌbæk/",
+    "translation": "thu thập phản hồi người dùng",
+    "exampleSentence": "The beta lets us collect user feedback before the public launch.",
+    "exampleTranslation": "Bản beta cho phép tụi mình thu thập phản hồi người dùng trước khi ra mắt rộng rãi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "send a notification",
+    "phonetic": "/ˈsɛnd ə ˌnoʊtəfəˈkeɪʃən/",
+    "translation": "gửi thông báo đẩy",
+    "exampleSentence": "The app will send a notification when the order status changes.",
+    "exampleTranslation": "Ứng dụng sẽ gửi thông báo khi trạng thái đơn hàng thay đổi.",
+    "pos": "collocation"
+  },
+  {
+    "word": "cancel a subscription",
+    "phonetic": "/ˈkænsəl ə səbˈskrɪpʃən/",
+    "translation": "hủy gói đăng ký",
+    "exampleSentence": "Customers should be able to cancel a subscription in two clicks.",
+    "exampleTranslation": "Khách hàng nên có thể hủy gói đăng ký chỉ với hai cú nhấp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "upgrade the plan",
+    "phonetic": "/ˈʌpˌɡreɪd ðə ˈplæn/",
+    "translation": "nâng cấp gói dịch vụ",
+    "exampleSentence": "Teams that need more seats can upgrade the plan without contacting sales.",
+    "exampleTranslation": "Các nhóm cần thêm chỗ ngồi có thể nâng cấp gói mà không cần liên hệ bộ phận bán hàng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "grant permission",
+    "phonetic": "/ˈɡrænt pərˈmɪʃən/",
+    "translation": "cấp quyền",
+    "exampleSentence": "Admins can grant permission to external contractors for a limited time only.",
+    "exampleTranslation": "Quản trị viên chỉ có thể cấp quyền cho bên thầu ngoài trong thời gian giới hạn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "check the status",
+    "phonetic": "/ˈtʃɛk ðə ˈsteɪtəs/",
+    "translation": "kiểm tra trạng thái",
+    "exampleSentence": "You can check the status of your request on the support page anytime.",
+    "exampleTranslation": "Bạn có thể kiểm tra trạng thái yêu cầu trên trang hỗ trợ bất cứ lúc nào.",
+    "pos": "collocation"
+  },
+  {
+    "word": "go the extra mile",
+    "phonetic": "/ˈɡoʊ ði ˈɛkstrə ˈmaɪl/",
+    "translation": "nỗ lực vượt mong đợi",
+    "exampleSentence": "Our support lead went the extra mile and fixed the customer's data by hand.",
+    "exampleTranslation": "Trưởng nhóm hỗ trợ đã nỗ lực hơn mong đợi và sửa dữ liệu của khách bằng tay.",
+    "pos": "collocation"
+  },
+  {
+    "word": "build trust",
+    "phonetic": "/ˈbɪld ˈtrʌst/",
+    "translation": "xây dựng lòng tin",
+    "exampleSentence": "Honest postmortems help us build trust with customers after an incident.",
+    "exampleTranslation": "Báo cáo hậu kiểm trung thực giúp tụi mình xây dựng lòng tin với khách sau sự cố.",
+    "pos": "collocation"
+  },
+  {
+    "word": "manage expectations",
+    "phonetic": "/ˈmænɪdʒ ˌɛkspɛkˈteɪʃənz/",
+    "translation": "quản lý kỳ vọng của khách",
+    "exampleSentence": "Be honest about timelines to manage expectations and avoid angry follow-ups.",
+    "exampleTranslation": "Hãy nói thật về thời hạn để quản lý kỳ vọng và tránh những email nhắc giận dữ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "retain customers",
+    "phonetic": "/rɪˈteɪn ˈkʌstəmərz/",
+    "translation": "giữ chân khách hàng",
+    "exampleSentence": "Fast bug fixes are the cheapest way to retain customers.",
+    "exampleTranslation": "Sửa lỗi nhanh là cách rẻ nhất để giữ chân khách hàng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "escalate a complaint",
+    "phonetic": "/ˈɛskəˌleɪt ə kəmˈpleɪnt/",
+    "translation": "chuyển khiếu nại lên cấp trên",
+    "exampleSentence": "Support had to escalate the complaint to the engineering team.",
+    "exampleTranslation": "Bên hỗ trợ phải chuyển khiếu nại lên nhóm kỹ thuật.",
+    "pos": "collocation"
+  },
+  {
+    "word": "answer a query",
+    "phonetic": "/ˈænsɚ ə ˈkwɪri/",
+    "translation": "trả lời một thắc mắc",
+    "exampleSentence": "Our team tries to answer a query within an hour.",
+    "exampleTranslation": "Nhóm mình cố trả lời một thắc mắc trong vòng một tiếng.",
+    "pos": "collocation"
+  },
+  {
+    "word": "issue a refund",
+    "phonetic": "/ˈɪʃu ə ˈriˌfʌnd/",
+    "translation": "hoàn tiền cho khách",
+    "exampleSentence": "Billing will issue a refund once the duplicate charge is confirmed.",
+    "exampleTranslation": "Bộ phận thanh toán sẽ hoàn tiền khi xác nhận bị tính tiền hai lần.",
+    "pos": "collocation"
+  },
+  {
+    "word": "log a support request",
+    "phonetic": "/ˈlɔɡ ə səˈpɔrt rɪˈkwɛst/",
+    "translation": "ghi nhận một yêu cầu hỗ trợ",
+    "exampleSentence": "Customers can log a support request from the help page.",
+    "exampleTranslation": "Khách hàng có thể ghi nhận yêu cầu hỗ trợ từ trang trợ giúp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "apply for a job",
+    "phonetic": "/əˈplaɪ fɔr ə ˈdʒɑb/",
+    "translation": "nộp đơn xin việc",
+    "exampleSentence": "I applied for a job at a startup and heard back within two days.",
+    "exampleTranslation": "Mình nộp đơn xin việc ở một startup và nhận phản hồi trong hai ngày.",
+    "pos": "collocation"
+  },
+  {
+    "word": "polish your CV",
+    "phonetic": "/ˈpɑlɪʃ jʊr ˌsi ˈvi/",
+    "translation": "trau chuốt CV",
+    "exampleSentence": "Before applying, polish your CV and cut anything older than ten years.",
+    "exampleTranslation": "Trước khi nộp đơn, hãy trau chuốt CV và bỏ những gì cũ hơn mười năm.",
+    "pos": "collocation"
+  },
+  {
+    "word": "schedule an interview",
+    "phonetic": "/ˈskɛdʒul ən ˈɪntərˌvju/",
+    "translation": "hẹn lịch phỏng vấn",
+    "exampleSentence": "The recruiter scheduled an interview for Tuesday morning, right before my stand-up.",
+    "exampleTranslation": "Nhà tuyển dụng hẹn lịch phỏng vấn vào sáng thứ Ba, ngay trước buổi stand-up của mình.",
+    "pos": "collocation"
+  },
+  {
+    "word": "ace the interview",
+    "phonetic": "/ˈeɪs ði ˈɪntərˌvju/",
+    "translation": "làm xuất sắc buổi phỏng vấn",
+    "exampleSentence": "She aced the interview by walking through her design choices out loud.",
+    "exampleTranslation": "Cô ấy làm xuất sắc buổi phỏng vấn nhờ vừa nói to vừa giải thích các lựa chọn thiết kế.",
+    "pos": "collocation"
+  },
+  {
+    "word": "do a mock interview",
+    "phonetic": "/ˈdu ə ˈmɑk ˈɪntərˌvju/",
+    "translation": "phỏng vấn thử",
+    "exampleSentence": "I did a mock interview with a friend to practice system design.",
+    "exampleTranslation": "Mình phỏng vấn thử với một người bạn để luyện thiết kế hệ thống.",
+    "pos": "collocation"
+  },
+  {
+    "word": "tackle a coding challenge",
+    "phonetic": "/ˈtækəl ə ˈkoʊdɪŋ ˈtʃælɪndʒ/",
+    "translation": "giải một bài thử thách code",
+    "exampleSentence": "Candidates have ninety minutes to tackle a coding challenge in the language of their choice.",
+    "exampleTranslation": "Ứng viên có chín mươi phút giải một bài thử thách code bằng ngôn ngữ tự chọn.",
+    "pos": "collocation"
+  },
+  {
+    "word": "negotiate a salary",
+    "phonetic": "/nɪˈɡoʊʃiˌeɪt ə ˈsæləri/",
+    "translation": "thương lượng mức lương",
+    "exampleSentence": "It's normal to negotiate a salary after you receive a written offer.",
+    "exampleTranslation": "Thương lượng mức lương sau khi nhận offer bằng văn bản là chuyện bình thường.",
+    "pos": "collocation"
+  },
+  {
+    "word": "accept an offer",
+    "phonetic": "/ækˈsɛpt ən ˈɔfər/",
+    "translation": "nhận lời mời làm việc",
+    "exampleSentence": "She accepted an offer from a fintech company and starts next month.",
+    "exampleTranslation": "Cô ấy nhận lời mời từ một công ty fintech và bắt đầu vào tháng sau.",
+    "pos": "collocation"
+  },
+  {
+    "word": "decline an offer",
+    "phonetic": "/dɪˈklaɪn ən ˈɔfər/",
+    "translation": "từ chối lời mời làm việc",
+    "exampleSentence": "He politely declined an offer because the commute was too long.",
+    "exampleTranslation": "Anh ấy lịch sự từ chối lời mời vì quãng đường đi làm quá xa.",
+    "pos": "collocation"
+  },
+  {
+    "word": "give notice",
+    "phonetic": "/ˈɡɪv ˈnoʊtɪs/",
+    "translation": "báo trước khi nghỉ việc",
+    "exampleSentence": "Most contracts say you must give notice thirty days before your last day.",
+    "exampleTranslation": "Hầu hết hợp đồng yêu cầu bạn báo trước ba mươi ngày trước ngày làm cuối.",
+    "pos": "collocation"
+  },
+  {
+    "word": "switch careers",
+    "phonetic": "/ˈswɪtʃ kəˈrɪrz/",
+    "translation": "chuyển nghề",
+    "exampleSentence": "After five years of testing, he switched careers and became a backend developer.",
+    "exampleTranslation": "Sau năm năm làm kiểm thử, anh ấy chuyển nghề và trở thành lập trình viên backend.",
+    "pos": "collocation"
+  },
+  {
+    "word": "build a portfolio",
+    "phonetic": "/ˈbɪld ə pɔrtˈfoʊlioʊ/",
+    "translation": "xây dựng hồ sơ dự án",
+    "exampleSentence": "Juniors should build a portfolio that shows real, deployed projects.",
+    "exampleTranslation": "Người mới nên xây dựng portfolio gồm các dự án thật đã được triển khai.",
+    "pos": "collocation"
+  },
+  {
+    "word": "expand your network",
+    "phonetic": "/ɪkˈspænd jʊr ˈnɛtˌwɜrk/",
+    "translation": "mở rộng mạng lưới quan hệ",
+    "exampleSentence": "Meetups are a cheap way to expand your network in the local tech scene.",
+    "exampleTranslation": "Các buổi meetup là cách rẻ để mở rộng quan hệ trong giới công nghệ địa phương.",
+    "pos": "collocation"
+  },
+  {
+    "word": "lead a team",
+    "phonetic": "/ˈlid ə ˈtim/",
+    "translation": "dẫn dắt một nhóm",
+    "exampleSentence": "After the reorg, she led a team of six engineers across two time zones.",
+    "exampleTranslation": "Sau đợt tái cơ cấu, cô ấy dẫn dắt sáu kỹ sư làm việc ở hai múi giờ.",
+    "pos": "collocation"
+  },
+  {
+    "word": "climb the career ladder",
+    "phonetic": "/ˈklaɪm ðə kəˈrɪr ˈlædər/",
+    "translation": "thăng tiến trong sự nghiệp",
+    "exampleSentence": "Moving from developer to tech lead is one way to climb the career ladder.",
+    "exampleTranslation": "Từ lập trình viên lên tech lead là một cách để thăng tiến trong sự nghiệp.",
+    "pos": "collocation"
+  },
+  {
+    "word": "land a job",
+    "phonetic": "/ˈlænd ə ˈdʒɑb/",
+    "translation": "kiếm được một công việc",
+    "exampleSentence": "It took him four months to land a job after the layoffs.",
+    "exampleTranslation": "Anh ấy mất bốn tháng mới kiếm được việc sau đợt cắt giảm nhân sự.",
+    "pos": "collocation"
+  },
+  {
+    "word": "avoid burnout",
+    "phonetic": "/əˈvɔɪd ˈbɜrnˌaʊt/",
+    "translation": "tránh kiệt sức",
+    "exampleSentence": "Regular breaks help you avoid burnout when deadlines pile up.",
+    "exampleTranslation": "Nghỉ giải lao đều đặn giúp bạn tránh kiệt sức khi deadline dồn lại.",
+    "pos": "collocation"
+  },
+  {
+    "word": "write a cover letter",
+    "phonetic": "/ˈraɪt ə ˈkʌvər ˈlɛtər/",
+    "translation": "viết thư xin việc",
+    "exampleSentence": "Some companies expect you to write a cover letter explaining why you want the job.",
+    "exampleTranslation": "Một số công ty muốn bạn viết thư xin việc giải thích vì sao bạn muốn vị trí này.",
+    "pos": "collocation"
+  },
+  {
+    "word": "provide a reference",
+    "phonetic": "/prəˈvaɪd ə ˈrɛfərəns/",
+    "translation": "cung cấp người giới thiệu",
+    "exampleSentence": "Could you provide a reference if a recruiter contacts you next week?",
+    "exampleTranslation": "Bạn cung cấp người giới thiệu được không nếu tuần sau nhà tuyển dụng liên hệ?",
+    "pos": "collocation"
+  },
+  {
+    "word": "negotiate a raise",
+    "phonetic": "/nɪˈɡoʊʃiˌeɪt ə ˈreɪz/",
+    "translation": "thương lượng tăng lương",
+    "exampleSentence": "She prepared a list of results to negotiate a raise.",
+    "exampleTranslation": "Cô ấy chuẩn bị danh sách thành tích để thương lượng tăng lương.",
+    "pos": "collocation"
+  }
+]

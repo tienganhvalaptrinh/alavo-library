@@ -1,0 +1,1442 @@
+[
+  {
+    "word": "high-level",
+    "phonetic": "/ˈhaɪ ˈlɛvəl/",
+    "translation": "ở mức cao, tổng quan",
+    "exampleSentence": "The high-level design shows how the services talk to each other.",
+    "exampleTranslation": "Bản thiết kế tổng quan cho thấy các dịch vụ giao tiếp với nhau ra sao.",
+    "pos": "adjective"
+  },
+  {
+    "word": "low-level",
+    "phonetic": "/ˈloʊ ˈlɛvəl/",
+    "translation": "cấp thấp, sát phần cứng",
+    "exampleSentence": "We wrote the driver in C because it needs low-level access to memory.",
+    "exampleTranslation": "Bọn mình viết driver bằng C vì nó cần truy cập cấp thấp vào bộ nhớ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "well-structured",
+    "phonetic": "/ˈwɛl ˈstrʌktʃərd/",
+    "translation": "có cấu trúc rõ ràng",
+    "exampleSentence": "Her pull request was easy to review because the code was well-structured.",
+    "exampleTranslation": "Pull request của cô ấy dễ review vì code có cấu trúc rõ ràng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "loosely-coupled",
+    "phonetic": "/ˈluslɪ ˈkʌpəld/",
+    "translation": "liên kết lỏng lẻo giữa các phần",
+    "exampleSentence": "Our team is moving toward loosely-coupled services that deploy on their own.",
+    "exampleTranslation": "Nhóm mình đang chuyển sang các dịch vụ liên kết lỏng, tự triển khai độc lập.",
+    "pos": "adjective"
+  },
+  {
+    "word": "tightly-coupled",
+    "phonetic": "/ˈtaɪtlɪ ˈkʌpəld/",
+    "translation": "gắn chặt, phụ thuộc nhau",
+    "exampleSentence": "The billing and user modules are tightly-coupled, so changes break both.",
+    "exampleTranslation": "Module thanh toán và module người dùng gắn chặt nhau nên sửa cái này hỏng cả hai.",
+    "pos": "adjective"
+  },
+  {
+    "word": "object-oriented",
+    "phonetic": "/ˈɑbdʒɛkt ˈɔriɛntɪd/",
+    "translation": "hướng đối tượng",
+    "exampleSentence": "Java is an object-oriented language, so most logic lives in classes.",
+    "exampleTranslation": "Java là ngôn ngữ hướng đối tượng nên phần lớn logic nằm trong các class.",
+    "pos": "adjective"
+  },
+  {
+    "word": "data-driven",
+    "phonetic": "/ˈdeɪtə ˈdrɪvən/",
+    "translation": "dựa trên số liệu để quyết định",
+    "exampleSentence": "We need a data-driven approach before deciding which feature to cut.",
+    "exampleTranslation": "Mình cần cách tiếp cận dựa trên số liệu trước khi quyết định cắt tính năng nào.",
+    "pos": "adjective"
+  },
+  {
+    "word": "event-driven",
+    "phonetic": "/ɪˈvɛnt ˈdrɪvən/",
+    "translation": "hướng sự kiện",
+    "exampleSentence": "The order system is event-driven, so each step reacts to a message.",
+    "exampleTranslation": "Hệ thống đơn hàng hướng sự kiện nên mỗi bước phản ứng theo một message.",
+    "pos": "adjective"
+  },
+  {
+    "word": "type-safe",
+    "phonetic": "/ˈtaɪp ˈseɪf/",
+    "translation": "an toàn về kiểu dữ liệu",
+    "exampleSentence": "TypeScript gives us a type-safe way to call the API from the frontend.",
+    "exampleTranslation": "TypeScript cho bọn mình cách gọi API từ frontend an toàn về kiểu dữ liệu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "human-readable",
+    "phonetic": "/ˈhjumən ˈridəbəl/",
+    "translation": "người đọc hiểu được",
+    "exampleSentence": "Please use a human-readable error message instead of a raw stack trace.",
+    "exampleTranslation": "Hãy dùng thông báo lỗi người đọc hiểu được thay vì stack trace thô.",
+    "pos": "adjective"
+  },
+  {
+    "word": "machine-readable",
+    "phonetic": "/məˈʃin ˈridəbəl/",
+    "translation": "máy đọc và xử lý được",
+    "exampleSentence": "The report also exports a machine-readable JSON file for the CI pipeline.",
+    "exampleTranslation": "Báo cáo cũng xuất ra file JSON máy xử lý được cho CI pipeline.",
+    "pos": "adjective"
+  },
+  {
+    "word": "well-documented",
+    "phonetic": "/ˈwɛl ˈdɑkjəˌmɛntɪd/",
+    "translation": "có tài liệu đầy đủ",
+    "exampleSentence": "Every endpoint in the new API is well-documented with working examples.",
+    "exampleTranslation": "Mọi endpoint trong API mới đều có tài liệu đầy đủ kèm ví dụ chạy được.",
+    "pos": "adjective"
+  },
+  {
+    "word": "error-prone",
+    "phonetic": "/ˈɛrɚ ˈproʊn/",
+    "translation": "dễ gây ra lỗi",
+    "exampleSentence": "Copying config values by hand is error-prone, so let's script it.",
+    "exampleTranslation": "Copy giá trị config bằng tay rất dễ sai, nên mình viết script cho nó.",
+    "pos": "adjective"
+  },
+  {
+    "word": "hard-coded",
+    "phonetic": "/ˈhɑrd ˈkoʊdɪd/",
+    "translation": "viết cứng trong code",
+    "exampleSentence": "I found a hard-coded password in the old deploy script.",
+    "exampleTranslation": "Mình thấy một mật khẩu viết cứng trong script deploy cũ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "test-driven",
+    "phonetic": "/ˈtɛst ˈdrɪvən/",
+    "translation": "viết test trước rồi mới code",
+    "exampleSentence": "Our team follows a test-driven workflow, so tests come before the code.",
+    "exampleTranslation": "Nhóm mình làm theo quy trình viết test trước, nên test có trước code.",
+    "pos": "adjective"
+  },
+  {
+    "word": "single-purpose",
+    "phonetic": "/ˈsɪŋgəl ˈpɜrpəs/",
+    "translation": "chỉ làm một việc",
+    "exampleSentence": "Each function in this module is single-purpose, which makes testing simple.",
+    "exampleTranslation": "Mỗi hàm trong module này chỉ làm một việc nên việc test rất đơn giản.",
+    "pos": "adjective"
+  },
+  {
+    "word": "language-agnostic",
+    "phonetic": "/ˈlæŋgwɪdʒ ægˈnɑstɪk/",
+    "translation": "không phụ thuộc ngôn ngữ lập trình",
+    "exampleSentence": "The protocol is language-agnostic, so any team can write a client.",
+    "exampleTranslation": "Giao thức này không phụ thuộc ngôn ngữ nên team nào cũng viết được client.",
+    "pos": "adjective"
+  },
+  {
+    "word": "over-engineered",
+    "phonetic": "/ˈoʊvɚ ˌɛndʒɪˈnɪrd/",
+    "translation": "thiết kế phức tạp quá mức cần",
+    "exampleSentence": "This over-engineered solution needs five services to send a single email.",
+    "exampleTranslation": "Giải pháp phức tạp quá mức này cần năm service chỉ để gửi một email.",
+    "pos": "adjective"
+  },
+  {
+    "word": "self-explanatory",
+    "phonetic": "/ˈsɛlf ɪkˈsplænəˌtɔri/",
+    "translation": "tự nó đã dễ hiểu",
+    "exampleSentence": "The variable names are self-explanatory, so this part needs no comments.",
+    "exampleTranslation": "Tên biến đã tự dễ hiểu nên phần này không cần comment.",
+    "pos": "adjective"
+  },
+  {
+    "word": "strongly-typed",
+    "phonetic": "/ˈstrɔŋli ˈtaɪpt/",
+    "translation": "ràng buộc kiểu dữ liệu chặt chẽ",
+    "exampleSentence": "Go is a strongly-typed language, which catches many bugs at compile time.",
+    "exampleTranslation": "Go là ngôn ngữ kiểm kiểu chặt, giúp bắt nhiều lỗi ngay lúc compile.",
+    "pos": "adjective"
+  },
+  {
+    "word": "long-running",
+    "phonetic": "/ˈlɔŋ ˈrʌnɪŋ/",
+    "translation": "chạy trong thời gian dài",
+    "exampleSentence": "A long-running query locked the table during the morning peak.",
+    "exampleTranslation": "Một query chạy lâu đã khoá bảng trong giờ cao điểm buổi sáng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "fault-tolerant",
+    "phonetic": "/ˈfɔlt ˈtɑlərənt/",
+    "translation": "chịu được lỗi",
+    "exampleSentence": "We want a fault-tolerant queue that survives a node failure.",
+    "exampleTranslation": "Bọn mình muốn một hàng đợi chịu lỗi, vẫn sống khi một node chết.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-traffic",
+    "phonetic": "/ˈhaɪ ˈtræfɪk/",
+    "translation": "lượng truy cập lớn",
+    "exampleSentence": "The high-traffic endpoints are cached to protect the database.",
+    "exampleTranslation": "Các endpoint có lượng truy cập lớn được cache để bảo vệ database.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-performance",
+    "phonetic": "/ˈhaɪ pɚˈfɔrməns/",
+    "translation": "hiệu năng cao",
+    "exampleSentence": "They rewrote the parser in Rust to build a high-performance tool.",
+    "exampleTranslation": "Họ viết lại parser bằng Rust để có công cụ hiệu năng cao.",
+    "pos": "adjective"
+  },
+  {
+    "word": "low-latency",
+    "phonetic": "/ˈloʊ ˈleɪtənsi/",
+    "translation": "độ trễ thấp",
+    "exampleSentence": "Trading apps depend on low-latency connections between data centers.",
+    "exampleTranslation": "Ứng dụng giao dịch phụ thuộc vào kết nối độ trễ thấp giữa các data center.",
+    "pos": "adjective"
+  },
+  {
+    "word": "real-time",
+    "phonetic": "/ˈril ˈtaɪm/",
+    "translation": "thời gian thực",
+    "exampleSentence": "The dashboard shows real-time metrics from every production server.",
+    "exampleTranslation": "Dashboard hiển thị số liệu thời gian thực từ mọi server production.",
+    "pos": "adjective"
+  },
+  {
+    "word": "memory-intensive",
+    "phonetic": "/ˈmɛməri ɪnˈtɛnsɪv/",
+    "translation": "tốn nhiều bộ nhớ",
+    "exampleSentence": "Image resizing is a memory-intensive job, so we gave the workers more RAM.",
+    "exampleTranslation": "Resize ảnh là việc tốn nhiều bộ nhớ nên bọn mình cấp thêm RAM cho worker.",
+    "pos": "adjective"
+  },
+  {
+    "word": "resource-intensive",
+    "phonetic": "/ˈrisɔrs ɪnˈtɛnsɪv/",
+    "translation": "tốn nhiều tài nguyên nói chung",
+    "exampleSentence": "Running the full test suite is resource-intensive, so it only runs nightly.",
+    "exampleTranslation": "Chạy toàn bộ test suite rất tốn tài nguyên nên chỉ chạy hằng đêm.",
+    "pos": "adjective"
+  },
+  {
+    "word": "CPU-bound",
+    "phonetic": "/ˌsi pi ˈju ˈbaʊnd/",
+    "translation": "bị giới hạn bởi CPU",
+    "exampleSentence": "This task is CPU-bound, so adding more threads won't help.",
+    "exampleTranslation": "Tác vụ này bị giới hạn bởi CPU nên thêm thread cũng không giúp gì.",
+    "pos": "adjective"
+  },
+  {
+    "word": "self-healing",
+    "phonetic": "/ˈsɛlf ˈhilɪŋ/",
+    "translation": "tự phục hồi",
+    "exampleSentence": "Kubernetes gives us a self-healing setup that restarts crashed pods.",
+    "exampleTranslation": "Kubernetes cho bọn mình hệ thống tự phục hồi, tự khởi động lại pod bị crash.",
+    "pos": "adjective"
+  },
+  {
+    "word": "fail-safe",
+    "phonetic": "/ˈfeɪl ˈseɪf/",
+    "translation": "an toàn khi xảy ra sự cố",
+    "exampleSentence": "The payment flow has a fail-safe default that blocks the charge on error.",
+    "exampleTranslation": "Luồng thanh toán có mặc định an toàn khi sự cố, chặn giao dịch nếu gặp lỗi.",
+    "pos": "adjective"
+  },
+  {
+    "word": "non-blocking",
+    "phonetic": "/nɑn ˈblɑkɪŋ/",
+    "translation": "không chặn luồng xử lý",
+    "exampleSentence": "Node.js uses non-blocking I/O, so one thread can serve many requests.",
+    "exampleTranslation": "Node.js dùng I/O không chặn nên một thread phục vụ được nhiều request.",
+    "pos": "adjective"
+  },
+  {
+    "word": "thread-safe",
+    "phonetic": "/ˈθrɛd ˈseɪf/",
+    "translation": "an toàn khi nhiều luồng dùng chung",
+    "exampleSentence": "This cache class isn't thread-safe, so wrap it in a lock.",
+    "exampleTranslation": "Class cache này không an toàn đa luồng, nên hãy bọc nó bằng lock.",
+    "pos": "adjective"
+  },
+  {
+    "word": "mission-critical",
+    "phonetic": "/ˈmɪʃən ˈkrɪtɪkəl/",
+    "translation": "sống còn với hoạt động",
+    "exampleSentence": "Our hospital client runs a mission-critical system that can't go down.",
+    "exampleTranslation": "Khách hàng bệnh viện của bọn mình chạy hệ thống sống còn, không được sập.",
+    "pos": "adjective"
+  },
+  {
+    "word": "latency-sensitive",
+    "phonetic": "/ˈleɪtənsi ˈsɛnsətɪv/",
+    "translation": "nhạy cảm với độ trễ",
+    "exampleSentence": "Video calls are latency-sensitive, so we route users to the nearest region.",
+    "exampleTranslation": "Cuộc gọi video nhạy cảm với độ trễ nên bọn mình định tuyến tới vùng gần nhất.",
+    "pos": "adjective"
+  },
+  {
+    "word": "write-heavy",
+    "phonetic": "/ˈraɪt ˈhɛvi/",
+    "translation": "chủ yếu là ghi dữ liệu",
+    "exampleSentence": "Logging creates a write-heavy workload, so we picked a time-series database.",
+    "exampleTranslation": "Logging tạo tải chủ yếu là ghi, nên bọn mình chọn time-series database.",
+    "pos": "adjective"
+  },
+  {
+    "word": "read-heavy",
+    "phonetic": "/ˈrid ˈhɛvi/",
+    "translation": "chủ yếu là đọc dữ liệu",
+    "exampleSentence": "Our product catalog is read-heavy, so read replicas fit well.",
+    "exampleTranslation": "Catalog sản phẩm của mình chủ yếu là đọc, nên read replica rất hợp.",
+    "pos": "adjective"
+  },
+  {
+    "word": "auto-scaling",
+    "phonetic": "/ˈɔtoʊ ˈskeɪlɪŋ/",
+    "translation": "tự động tăng giảm quy mô",
+    "exampleSentence": "We set up an auto-scaling group that adds servers when CPU passes 70 percent.",
+    "exampleTranslation": "Bọn mình dựng nhóm tự động tăng giảm quy mô, thêm server khi CPU qua 70 phần trăm.",
+    "pos": "adjective"
+  },
+  {
+    "word": "long-lived",
+    "phonetic": "/ˈlɔŋ ˈlaɪvd/",
+    "translation": "tồn tại trong thời gian dài",
+    "exampleSentence": "Avoid long-lived connections to the database unless they use a pool.",
+    "exampleTranslation": "Tránh các kết nối tồn tại lâu tới database trừ khi dùng connection pool.",
+    "pos": "adjective"
+  },
+  {
+    "word": "short-lived",
+    "phonetic": "/ˈʃɔrt ˈlaɪvd/",
+    "translation": "chỉ tồn tại trong thời gian ngắn",
+    "exampleSentence": "The service issues a short-lived token that expires after fifteen minutes.",
+    "exampleTranslation": "Dịch vụ cấp một token sống ngắn, hết hạn sau mười lăm phút.",
+    "pos": "adjective"
+  },
+  {
+    "word": "backward-compatible",
+    "phonetic": "/ˈbækwɚd kəmˈpætəbəl/",
+    "translation": "tương thích ngược với bản cũ",
+    "exampleSentence": "This release is backward-compatible, so existing clients keep working.",
+    "exampleTranslation": "Bản phát hành này tương thích ngược nên các client hiện có vẫn chạy.",
+    "pos": "adjective"
+  },
+  {
+    "word": "forward-compatible",
+    "phonetic": "/ˈfɔrwɚd kəmˈpætəbəl/",
+    "translation": "tương thích với phiên bản mới hơn",
+    "exampleSentence": "We designed the schema to be forward-compatible with future fields.",
+    "exampleTranslation": "Bọn mình thiết kế schema để tương thích với các trường trong tương lai.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cross-platform",
+    "phonetic": "/ˈkrɔs ˈplætfɔrm/",
+    "translation": "chạy trên nhiều hệ điều hành",
+    "exampleSentence": "Flutter lets us ship a cross-platform app from one codebase.",
+    "exampleTranslation": "Flutter cho phép bọn mình phát hành app đa nền tảng từ một codebase.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cross-browser",
+    "phonetic": "/ˈkrɔs ˈbraʊzɚ/",
+    "translation": "chạy được trên nhiều trình duyệt",
+    "exampleSentence": "QA found a cross-browser bug that only appears in older browsers.",
+    "exampleTranslation": "QA tìm thấy lỗi giữa các trình duyệt chỉ xuất hiện trên trình duyệt cũ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "platform-independent",
+    "phonetic": "/ˈplætfɔrm ˌɪndɪˈpɛndənt/",
+    "translation": "không phụ thuộc nền tảng cụ thể",
+    "exampleSentence": "We store dates in a platform-independent format called ISO 8601.",
+    "exampleTranslation": "Bọn mình lưu ngày tháng theo định dạng độc lập nền tảng gọi là ISO 8601.",
+    "pos": "adjective"
+  },
+  {
+    "word": "vendor-neutral",
+    "phonetic": "/ˈvɛndɚ ˈnutrəl/",
+    "translation": "không bị ràng buộc nhà cung cấp",
+    "exampleSentence": "OpenTelemetry is a vendor-neutral standard for collecting traces and metrics.",
+    "exampleTranslation": "OpenTelemetry là chuẩn không ràng buộc nhà cung cấp để thu thập trace và metric.",
+    "pos": "adjective"
+  },
+  {
+    "word": "open-source",
+    "phonetic": "/ˈoʊpən ˈsɔrs/",
+    "translation": "mã nguồn mở",
+    "exampleSentence": "We replaced the paid tool with an open-source library.",
+    "exampleTranslation": "Bọn mình thay công cụ trả phí bằng một thư viện mã nguồn mở.",
+    "pos": "adjective"
+  },
+  {
+    "word": "third-party",
+    "phonetic": "/ˈθɜrd ˈpɑrti/",
+    "translation": "của bên thứ ba",
+    "exampleSentence": "Each third-party dependency must be approved by the security team.",
+    "exampleTranslation": "Mỗi dependency của bên thứ ba phải được đội bảo mật duyệt.",
+    "pos": "adjective"
+  },
+  {
+    "word": "mobile-friendly",
+    "phonetic": "/ˈmoʊbəl ˈfrɛndli/",
+    "translation": "hiển thị tốt trên điện thoại",
+    "exampleSentence": "The checkout page isn't mobile-friendly yet, so users zoom in a lot.",
+    "exampleTranslation": "Trang thanh toán chưa hiển thị tốt trên điện thoại nên người dùng phải zoom nhiều.",
+    "pos": "adjective"
+  },
+  {
+    "word": "mobile-first",
+    "phonetic": "/ˈmoʊbəl ˈfɜrst/",
+    "translation": "thiết kế ưu tiên điện thoại trước",
+    "exampleSentence": "Our designers take a mobile-first approach and scale up to desktop later.",
+    "exampleTranslation": "Designer của mình theo hướng ưu tiên điện thoại, sau đó mới mở rộng lên desktop.",
+    "pos": "adjective"
+  },
+  {
+    "word": "web-based",
+    "phonetic": "/ˈwɛb ˈbeɪst/",
+    "translation": "chạy trên nền web",
+    "exampleSentence": "The admin panel is a web-based tool, so there's nothing to install.",
+    "exampleTranslation": "Trang quản trị là công cụ nền web nên không cần cài gì.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cloud-native",
+    "phonetic": "/ˈklaʊd ˈneɪtɪv/",
+    "translation": "thiết kế riêng cho môi trường cloud",
+    "exampleSentence": "We're migrating the monolith to a cloud-native architecture over six months.",
+    "exampleTranslation": "Bọn mình đang chuyển monolith sang kiến trúc cloud-native trong sáu tháng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cloud-based",
+    "phonetic": "/ˈklaʊd ˈbeɪst/",
+    "translation": "chạy và lưu trên cloud",
+    "exampleSentence": "Many teams prefer a cloud-based IDE so new hires can start in minutes.",
+    "exampleTranslation": "Nhiều team thích IDE trên cloud để người mới bắt đầu được trong vài phút.",
+    "pos": "adjective"
+  },
+  {
+    "word": "browser-based",
+    "phonetic": "/ˈbraʊzɚ ˈbeɪst/",
+    "translation": "chạy ngay trong trình duyệt",
+    "exampleSentence": "The demo is a browser-based editor that needs no plugin.",
+    "exampleTranslation": "Bản demo là trình soạn thảo chạy trong trình duyệt, không cần plugin.",
+    "pos": "adjective"
+  },
+  {
+    "word": "standards-compliant",
+    "phonetic": "/ˈstændɚdz kəmˈplaɪənt/",
+    "translation": "tuân thủ chuẩn kỹ thuật",
+    "exampleSentence": "Make sure the HTML output is standards-compliant before we publish the page.",
+    "exampleTranslation": "Hãy đảm bảo HTML xuất ra tuân thủ chuẩn trước khi mình đăng trang.",
+    "pos": "adjective"
+  },
+  {
+    "word": "platform-specific",
+    "phonetic": "/ˈplætfɔrm spəˈsɪfɪk/",
+    "translation": "riêng cho một nền tảng",
+    "exampleSentence": "Put any platform-specific code in its own folder to keep the core clean.",
+    "exampleTranslation": "Hãy đặt code riêng cho từng nền tảng vào thư mục riêng để giữ phần lõi sạch.",
+    "pos": "adjective"
+  },
+  {
+    "word": "vendor-specific",
+    "phonetic": "/ˈvɛndɚ spəˈsɪfɪk/",
+    "translation": "chỉ dùng được với một nhà cung cấp",
+    "exampleSentence": "Avoid vendor-specific features if we might switch cloud providers later.",
+    "exampleTranslation": "Tránh các tính năng riêng của một nhà cung cấp nếu sau này có thể đổi cloud.",
+    "pos": "adjective"
+  },
+  {
+    "word": "device-agnostic",
+    "phonetic": "/dɪˈvaɪs ægˈnɑstɪk/",
+    "translation": "không phụ thuộc loại thiết bị",
+    "exampleSentence": "Our API is device-agnostic, so phones and smart TVs use the same endpoints.",
+    "exampleTranslation": "API của mình không phụ thuộc thiết bị nên điện thoại và smart TV dùng chung endpoint.",
+    "pos": "adjective"
+  },
+  {
+    "word": "container-based",
+    "phonetic": "/kənˈteɪnɚ ˈbeɪst/",
+    "translation": "chạy trong container",
+    "exampleSentence": "We moved to a container-based deployment instead of installing on bare servers.",
+    "exampleTranslation": "Bọn mình chuyển sang triển khai bằng container thay vì cài lên server trần.",
+    "pos": "adjective"
+  },
+  {
+    "word": "plug-and-play",
+    "phonetic": "/ˈplʌɡ ən ˈpleɪ/",
+    "translation": "cắm vào là chạy, không cần cấu hình",
+    "exampleSentence": "The new SDK is plug-and-play for most projects.",
+    "exampleTranslation": "SDK mới cắm vào là chạy với hầu hết các dự án.",
+    "pos": "adjective"
+  },
+  {
+    "word": "user-facing",
+    "phonetic": "/ˈjuzɚ ˈfeɪsɪŋ/",
+    "translation": "người dùng nhìn thấy trực tiếp",
+    "exampleSentence": "We shouldn't ship user-facing changes on Friday afternoon.",
+    "exampleTranslation": "Đừng phát hành thay đổi người dùng thấy được vào chiều thứ Sáu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "customer-facing",
+    "phonetic": "/ˈkʌstəmɚ ˈfeɪsɪŋ/",
+    "translation": "tiếp xúc trực tiếp với khách hàng",
+    "exampleSentence": "Support is a customer-facing team, so their Slack channel is always busy.",
+    "exampleTranslation": "Bên support là team làm việc trực tiếp với khách hàng nên kênh Slack lúc nào cũng bận.",
+    "pos": "adjective"
+  },
+  {
+    "word": "public-facing",
+    "phonetic": "/ˈpʌblɪk ˈfeɪsɪŋ/",
+    "translation": "mở ra internet bên ngoài",
+    "exampleSentence": "The public-facing API sits behind a gateway with rate limiting.",
+    "exampleTranslation": "API mở ra bên ngoài nằm sau một gateway có giới hạn tốc độ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "user-friendly",
+    "phonetic": "/ˈjuzɚ ˈfrɛndli/",
+    "translation": "dễ sử dụng",
+    "exampleSentence": "The new error page is more user-friendly than the old stack trace.",
+    "exampleTranslation": "Trang lỗi mới dễ dùng hơn nhiều so với stack trace cũ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "user-centered",
+    "phonetic": "/ˈjuzɚ ˈsɛntɚd/",
+    "translation": "lấy người dùng làm trung tâm",
+    "exampleSentence": "Good UX needs a user-centered process, starting with interviews.",
+    "exampleTranslation": "UX tốt cần quy trình lấy người dùng làm trung tâm, bắt đầu từ phỏng vấn.",
+    "pos": "adjective"
+  },
+  {
+    "word": "revenue-generating",
+    "phonetic": "/ˈrɛvənu ˈdʒɛnəˌreɪtɪŋ/",
+    "translation": "tạo ra doanh thu",
+    "exampleSentence": "Leadership wants us to focus on revenue-generating features this quarter.",
+    "exampleTranslation": "Ban lãnh đạo muốn mình tập trung vào các tính năng tạo doanh thu quý này.",
+    "pos": "adjective"
+  },
+  {
+    "word": "business-critical",
+    "phonetic": "/ˈbɪznɪs ˈkrɪtɪkəl/",
+    "translation": "thiết yếu với việc kinh doanh",
+    "exampleSentence": "Treat this as a business-critical bug, because it blocks every new sign-up.",
+    "exampleTranslation": "Hãy coi đây là bug thiết yếu, vì nó chặn mọi lượt đăng ký mới.",
+    "pos": "adjective"
+  },
+  {
+    "word": "feature-rich",
+    "phonetic": "/ˈfitʃɚ ˈrɪtʃ/",
+    "translation": "nhiều tính năng phong phú",
+    "exampleSentence": "The editor is feature-rich, but new users find it overwhelming.",
+    "exampleTranslation": "Trình soạn thảo nhiều tính năng, nhưng người mới thấy bị choáng ngợp.",
+    "pos": "adjective"
+  },
+  {
+    "word": "pay-as-you-go",
+    "phonetic": "/ˈpeɪ æz ju ˈgoʊ/",
+    "translation": "trả tiền theo mức dùng",
+    "exampleSentence": "We chose a pay-as-you-go plan because our traffic is unpredictable.",
+    "exampleTranslation": "Bọn mình chọn gói trả theo mức dùng vì lưu lượng khó đoán.",
+    "pos": "adjective"
+  },
+  {
+    "word": "subscription-based",
+    "phonetic": "/səbˈskrɪpʃən ˈbeɪst/",
+    "translation": "thu phí theo gói định kỳ",
+    "exampleSentence": "Our subscription-based model brings in steady revenue every month.",
+    "exampleTranslation": "Mô hình thu phí theo gói định kỳ của mình mang về doanh thu ổn định hằng tháng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "invite-only",
+    "phonetic": "/ˈɪnvaɪt ˈoʊnli/",
+    "translation": "chỉ vào được khi có lời mời",
+    "exampleSentence": "The beta is invite-only, so send me the emails of your testers.",
+    "exampleTranslation": "Bản beta chỉ dành cho người được mời, nên gửi mình email của tester nhé.",
+    "pos": "adjective"
+  },
+  {
+    "word": "self-service",
+    "phonetic": "/ˈsɛlf ˈsɜrvɪs/",
+    "translation": "người dùng tự làm, không cần hỗ trợ",
+    "exampleSentence": "We built a self-service portal so customers can reset their own passwords.",
+    "exampleTranslation": "Bọn mình làm cổng tự phục vụ để khách tự đặt lại mật khẩu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-priority",
+    "phonetic": "/ˈhaɪ praɪˈɔrəti/",
+    "translation": "ưu tiên cao",
+    "exampleSentence": "This high-priority ticket needs a fix before the release goes out.",
+    "exampleTranslation": "Ticket ưu tiên cao này cần được sửa trước khi release.",
+    "pos": "adjective"
+  },
+  {
+    "word": "low-priority",
+    "phonetic": "/ˈloʊ praɪˈɔrəti/",
+    "translation": "ưu tiên thấp",
+    "exampleSentence": "That bug is low-priority, so we'll leave it in the backlog.",
+    "exampleTranslation": "Bug đó ưu tiên thấp nên mình để nó trong backlog.",
+    "pos": "adjective"
+  },
+  {
+    "word": "must-have",
+    "phonetic": "/ˈmʌst ˌhæv/",
+    "translation": "bắt buộc phải có",
+    "exampleSentence": "Search is a must-have feature for the first release.",
+    "exampleTranslation": "Tìm kiếm là tính năng bắt buộc phải có cho bản phát hành đầu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "nice-to-have",
+    "phonetic": "/ˈnaɪs tə ˌhæv/",
+    "translation": "có thì tốt, không bắt buộc",
+    "exampleSentence": "Dark mode is a nice-to-have item, so it can wait until next sprint.",
+    "exampleTranslation": "Dark mode là thứ có thì tốt nên có thể đợi sang sprint sau.",
+    "pos": "adjective"
+  },
+  {
+    "word": "customer-reported",
+    "phonetic": "/ˈkʌstəmɚ rɪˈpɔrtɪd/",
+    "translation": "do khách hàng báo",
+    "exampleSentence": "Our team fixed three customer-reported bugs before the demo.",
+    "exampleTranslation": "Team mình đã sửa ba bug do khách hàng báo trước buổi demo.",
+    "pos": "adjective"
+  },
+  {
+    "word": "user-generated",
+    "phonetic": "/ˈjuzɚ ˈdʒɛnəˌreɪtɪd/",
+    "translation": "do người dùng tạo ra",
+    "exampleSentence": "We need to filter user-generated content before it appears on the feed.",
+    "exampleTranslation": "Mình cần lọc nội dung người dùng tạo ra trước khi nó lên feed.",
+    "pos": "adjective"
+  },
+  {
+    "word": "ad-supported",
+    "phonetic": "/ˈæd səˈpɔrtɪd/",
+    "translation": "miễn phí nhờ quảng cáo",
+    "exampleSentence": "The free tier is ad-supported, while the paid tier has no ads.",
+    "exampleTranslation": "Gói miễn phí sống nhờ quảng cáo, còn gói trả phí không có quảng cáo.",
+    "pos": "adjective"
+  },
+  {
+    "word": "pixel-perfect",
+    "phonetic": "/ˈpɪksəl ˈpɜrfɪkt/",
+    "translation": "khớp từng pixel với thiết kế",
+    "exampleSentence": "The designer expects a pixel-perfect match with the approved mockup.",
+    "exampleTranslation": "Designer mong muốn bản dựng khớp từng pixel với mockup đã duyệt.",
+    "pos": "adjective"
+  },
+  {
+    "word": "production-ready",
+    "phonetic": "/prəˈdʌkʃən ˈrɛdi/",
+    "translation": "sẵn sàng chạy thật",
+    "exampleSentence": "The new service isn't production-ready without proper monitoring and alerts.",
+    "exampleTranslation": "Dịch vụ mới chưa sẵn sàng chạy thật nếu chưa có giám sát và cảnh báo đàng hoàng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "battle-tested",
+    "phonetic": "/ˈbætl ˈtɛstɪd/",
+    "translation": "đã được kiểm chứng thực tế",
+    "exampleSentence": "We chose a battle-tested library instead of writing our own.",
+    "exampleTranslation": "Bọn mình chọn thư viện đã được kiểm chứng thực tế thay vì tự viết.",
+    "pos": "adjective"
+  },
+  {
+    "word": "well-tested",
+    "phonetic": "/ˈwɛl ˈtɛstɪd/",
+    "translation": "được kiểm thử kỹ lưỡng",
+    "exampleSentence": "The payment module is well-tested, with over 400 unit tests.",
+    "exampleTranslation": "Module thanh toán được test kỹ, với hơn 400 unit test.",
+    "pos": "adjective"
+  },
+  {
+    "word": "well-maintained",
+    "phonetic": "/ˈwɛl meɪnˈteɪnd/",
+    "translation": "được bảo trì cẩn thận",
+    "exampleSentence": "Pick a well-maintained package that gets regular security updates.",
+    "exampleTranslation": "Hãy chọn package được bảo trì tốt, thường xuyên có bản vá bảo mật.",
+    "pos": "adjective"
+  },
+  {
+    "word": "bug-free",
+    "phonetic": "/ˈbʌg ˈfri/",
+    "translation": "không còn lỗi",
+    "exampleSentence": "No one can promise a bug-free release, but we can reduce the risk.",
+    "exampleTranslation": "Không ai hứa được bản phát hành không lỗi, nhưng mình giảm được rủi ro.",
+    "pos": "adjective"
+  },
+  {
+    "word": "half-baked",
+    "phonetic": "/ˈhæf ˈbeɪkt/",
+    "translation": "làm dở dang, chưa chín",
+    "exampleSentence": "I don't want to demo a half-baked feature to the client.",
+    "exampleTranslation": "Mình không muốn demo một tính năng làm dở cho khách hàng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "quick-and-dirty",
+    "phonetic": "/ˈkwɪk ænd ˈdɜrti/",
+    "translation": "làm nhanh, chưa gọn gàng",
+    "exampleSentence": "This is a quick-and-dirty fix, and we'll clean it up next week.",
+    "exampleTranslation": "Đây là bản sửa nhanh cho xong, tuần sau mình sẽ dọn lại.",
+    "pos": "adjective"
+  },
+  {
+    "word": "rock-solid",
+    "phonetic": "/ˈrɑk ˈsɑlɪd/",
+    "translation": "cực kỳ ổn định",
+    "exampleSentence": "Their API has been rock-solid for years, with almost no downtime.",
+    "exampleTranslation": "API của họ cực kỳ ổn định suốt nhiều năm, gần như không có downtime.",
+    "pos": "adjective"
+  },
+  {
+    "word": "state-of-the-art",
+    "phonetic": "/ˈsteɪt əv ði ˈɑrt/",
+    "translation": "công nghệ tiên tiến nhất hiện nay",
+    "exampleSentence": "They use a state-of-the-art model for detecting fraud.",
+    "exampleTranslation": "Họ dùng một mô hình tiên tiến nhất để phát hiện gian lận.",
+    "pos": "adjective"
+  },
+  {
+    "word": "best-in-class",
+    "phonetic": "/ˈbɛst ɪn ˈklæs/",
+    "translation": "tốt nhất trong phân khúc",
+    "exampleSentence": "The vendor offers best-in-class uptime, with a 99.99 percent guarantee.",
+    "exampleTranslation": "Nhà cung cấp cam kết uptime tốt nhất phân khúc, bảo đảm 99,99 phần trăm.",
+    "pos": "adjective"
+  },
+  {
+    "word": "industry-standard",
+    "phonetic": "/ˈɪndəstri ˈstændɚd/",
+    "translation": "chuẩn chung của ngành",
+    "exampleSentence": "We use industry-standard encryption to protect customer data.",
+    "exampleTranslation": "Bọn mình dùng mã hoá chuẩn chung của ngành để bảo vệ dữ liệu khách.",
+    "pos": "adjective"
+  },
+  {
+    "word": "enterprise-grade",
+    "phonetic": "/ˈɛntɚˌpraɪz ˈgreɪd/",
+    "translation": "đạt chuẩn cho doanh nghiệp lớn",
+    "exampleSentence": "Large clients expect enterprise-grade security, including audit logs and SSO.",
+    "exampleTranslation": "Khách lớn mong đợi bảo mật cấp doanh nghiệp, gồm audit log và SSO.",
+    "pos": "adjective"
+  },
+  {
+    "word": "production-grade",
+    "phonetic": "/prəˈdʌkʃən ˈgreɪd/",
+    "translation": "đạt chuẩn chất lượng production",
+    "exampleSentence": "We need a production-grade setup, not a laptop demo with default settings.",
+    "exampleTranslation": "Mình cần cấu hình đạt chuẩn production, không phải demo trên laptop với cài đặt mặc định.",
+    "pos": "adjective"
+  },
+  {
+    "word": "well-defined",
+    "phonetic": "/ˈwɛl dɪˈfaɪnd/",
+    "translation": "được xác định rõ ràng",
+    "exampleSentence": "A well-defined ticket lists the goal, the scope, and the acceptance criteria.",
+    "exampleTranslation": "Một ticket rõ ràng ghi mục tiêu, phạm vi và tiêu chí chấp nhận.",
+    "pos": "adjective"
+  },
+  {
+    "word": "ill-defined",
+    "phonetic": "/ˈɪl dɪˈfaɪnd/",
+    "translation": "mơ hồ, chưa được xác định rõ",
+    "exampleSentence": "The task is ill-defined, so I'll ask the product owner for details.",
+    "exampleTranslation": "Task này còn mơ hồ nên mình sẽ hỏi product owner thêm chi tiết.",
+    "pos": "adjective"
+  },
+  {
+    "word": "up-to-date",
+    "phonetic": "/ˈʌp tə ˈdeɪt/",
+    "translation": "mới nhất, đã cập nhật",
+    "exampleSentence": "The README is up-to-date, so you can follow the setup steps.",
+    "exampleTranslation": "README đã được cập nhật nên bạn cứ làm theo các bước cài đặt.",
+    "pos": "adjective"
+  },
+  {
+    "word": "out-of-date",
+    "phonetic": "/ˈaʊt əv ˈdeɪt/",
+    "translation": "đã cũ, lỗi thời",
+    "exampleSentence": "This out-of-date dependency has a known security hole.",
+    "exampleTranslation": "Dependency lỗi thời này có một lỗ hổng bảo mật đã biết.",
+    "pos": "adjective"
+  },
+  {
+    "word": "short-term",
+    "phonetic": "/ˈʃɔrt ˈtɜrm/",
+    "translation": "ngắn hạn, tạm thời",
+    "exampleSentence": "The cache is a short-term workaround until we fix the query.",
+    "exampleTranslation": "Cache chỉ là giải pháp tạm thời cho tới khi mình sửa xong query.",
+    "pos": "adjective"
+  },
+  {
+    "word": "ready-made",
+    "phonetic": "/ˈrɛdi ˈmeɪd/",
+    "translation": "có sẵn, dùng ngay",
+    "exampleSentence": "There's a ready-made component for date pickers, so let's not build one.",
+    "exampleTranslation": "Đã có component làm sẵn cho date picker, nên đừng tự viết.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-quality",
+    "phonetic": "/ˈhaɪ ˈkwɑləti/",
+    "translation": "chất lượng cao",
+    "exampleSentence": "Clear logs and tests are signs of high-quality code.",
+    "exampleTranslation": "Log rõ ràng và có test là dấu hiệu của code chất lượng cao.",
+    "pos": "adjective"
+  },
+  {
+    "word": "client-side",
+    "phonetic": "/ˈklaɪənt ˈsaɪd/",
+    "translation": "chạy ở phía client",
+    "exampleSentence": "We moved the form validation to client-side code to save requests.",
+    "exampleTranslation": "Bọn mình chuyển phần kiểm tra form sang code phía client để đỡ request.",
+    "pos": "adjective"
+  },
+  {
+    "word": "server-side",
+    "phonetic": "/ˈsɜrvɚ ˈsaɪd/",
+    "translation": "xử lý ở phía server",
+    "exampleSentence": "You still need server-side validation, because users can bypass the browser.",
+    "exampleTranslation": "Bạn vẫn cần kiểm tra phía server, vì người dùng có thể qua mặt trình duyệt.",
+    "pos": "adjective"
+  },
+  {
+    "word": "front-end",
+    "phonetic": "/ˈfrʌnt ˈɛnd/",
+    "translation": "thuộc phần giao diện",
+    "exampleSentence": "The front-end team is waiting for the new endpoint to finish.",
+    "exampleTranslation": "Team giao diện đang chờ endpoint mới hoàn thành.",
+    "pos": "adjective"
+  },
+  {
+    "word": "back-end",
+    "phonetic": "/ˈbæk ˈɛnd/",
+    "translation": "thuộc phần xử lý phía sau",
+    "exampleSentence": "She joined as a back-end engineer working on the payments API.",
+    "exampleTranslation": "Cô ấy vào làm kỹ sư phía sau, phụ trách API thanh toán.",
+    "pos": "adjective"
+  },
+  {
+    "word": "full-stack",
+    "phonetic": "/ˈfʊl ˈstæk/",
+    "translation": "làm cả giao diện lẫn máy chủ",
+    "exampleSentence": "We're hiring a full-stack developer who knows React and Python.",
+    "exampleTranslation": "Bọn mình đang tuyển lập trình viên full-stack biết React và Python.",
+    "pos": "adjective"
+  },
+  {
+    "word": "in-house",
+    "phonetic": "/ˈɪn ˈhaʊs/",
+    "translation": "tự làm trong công ty",
+    "exampleSentence": "We built an in-house tool for tracking deploys instead of buying one.",
+    "exampleTranslation": "Bọn mình tự làm công cụ theo dõi deploy thay vì mua.",
+    "pos": "adjective"
+  },
+  {
+    "word": "self-hosted",
+    "phonetic": "/ˈsɛlf ˈhoʊstɪd/",
+    "translation": "tự cài và vận hành trên máy mình",
+    "exampleSentence": "Some clients insist on a self-hosted version for privacy reasons.",
+    "exampleTranslation": "Một số khách yêu cầu bản tự host vì lý do riêng tư.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cloud-hosted",
+    "phonetic": "/ˈklaʊd ˈhoʊstɪd/",
+    "translation": "được host trên cloud",
+    "exampleSentence": "Our cloud-hosted database is only reachable from inside the private network.",
+    "exampleTranslation": "Database host trên cloud của mình chỉ truy cập được từ trong mạng riêng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "fully-managed",
+    "phonetic": "/ˈfʊli ˈmænɪdʒd/",
+    "translation": "nhà cung cấp lo toàn bộ vận hành",
+    "exampleSentence": "A fully-managed service saves us from patching servers ourselves.",
+    "exampleTranslation": "Dịch vụ được quản lý hoàn toàn giúp mình khỏi phải tự vá server.",
+    "pos": "adjective"
+  },
+  {
+    "word": "multi-region",
+    "phonetic": "/ˈmʌlti ˈridʒən/",
+    "translation": "chạy ở nhiều vùng địa lý",
+    "exampleSentence": "A multi-region deployment keeps the app online if one region fails.",
+    "exampleTranslation": "Triển khai nhiều vùng giữ app hoạt động nếu một vùng gặp sự cố.",
+    "pos": "adjective"
+  },
+  {
+    "word": "multi-cloud",
+    "phonetic": "/ˈmʌlti ˈklaʊd/",
+    "translation": "dùng nhiều nhà cung cấp cloud",
+    "exampleSentence": "Management asked for a multi-cloud strategy to avoid depending on one provider.",
+    "exampleTranslation": "Ban quản lý yêu cầu chiến lược nhiều cloud để khỏi phụ thuộc một nhà cung cấp.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cross-region",
+    "phonetic": "/ˈkrɔs ˈridʒən/",
+    "translation": "giữa các vùng khác nhau",
+    "exampleSentence": "The cross-region replication adds about 80 milliseconds of delay.",
+    "exampleTranslation": "Việc sao chép giữa các vùng làm trễ thêm khoảng 80 mili giây.",
+    "pos": "adjective"
+  },
+  {
+    "word": "in-memory",
+    "phonetic": "/ɪn ˈmɛməri/",
+    "translation": "lưu trong bộ nhớ RAM",
+    "exampleSentence": "We keep sessions in an in-memory store because reads must be instant.",
+    "exampleTranslation": "Bọn mình giữ session trong kho lưu trên RAM vì việc đọc phải tức thì.",
+    "pos": "adjective"
+  },
+  {
+    "word": "on-device",
+    "phonetic": "/ɑn dɪˈvaɪs/",
+    "translation": "xử lý ngay trên thiết bị",
+    "exampleSentence": "The app uses on-device processing, so photos never leave the phone.",
+    "exampleTranslation": "App xử lý ngay trên thiết bị nên ảnh không bao giờ rời khỏi điện thoại.",
+    "pos": "adjective"
+  },
+  {
+    "word": "in-process",
+    "phonetic": "/ɪn ˈprɑsɛs/",
+    "translation": "chạy cùng tiến trình với app",
+    "exampleSentence": "An in-process cache is fast, but each instance keeps its own copy.",
+    "exampleTranslation": "Cache chạy cùng tiến trình thì nhanh, nhưng mỗi instance giữ một bản riêng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "out-of-process",
+    "phonetic": "/ˈaʊt əv ˈprɑsɛs/",
+    "translation": "chạy ở tiến trình riêng",
+    "exampleSentence": "We moved to an out-of-process worker, so a crash won't take down the app.",
+    "exampleTranslation": "Bọn mình chuyển sang worker chạy tiến trình riêng, nên crash không làm sập app.",
+    "pos": "adjective"
+  },
+  {
+    "word": "off-site",
+    "phonetic": "/ˈɔf ˈsaɪt/",
+    "translation": "đặt ở nơi khác, ngoài công ty",
+    "exampleSentence": "We keep an off-site backup in case the data center burns down.",
+    "exampleTranslation": "Bọn mình giữ bản sao lưu ở nơi khác phòng khi data center cháy.",
+    "pos": "adjective"
+  },
+  {
+    "word": "on-site",
+    "phonetic": "/ˈɑn ˈsaɪt/",
+    "translation": "tại chỗ, ngay tại địa điểm",
+    "exampleSentence": "The on-site servers are old, so we plan to move everything to the cloud.",
+    "exampleTranslation": "Các server tại chỗ đã cũ nên bọn mình định chuyển hết lên cloud.",
+    "pos": "adjective"
+  },
+  {
+    "word": "over-the-air",
+    "phonetic": "/ˈoʊvɚ ði ˈɛr/",
+    "translation": "cập nhật từ xa qua sóng không dây",
+    "exampleSentence": "The firmware gets an over-the-air update every month without a cable.",
+    "exampleTranslation": "Firmware được cập nhật từ xa mỗi tháng mà không cần dây cáp.",
+    "pos": "adjective"
+  },
+  {
+    "word": "peer-to-peer",
+    "phonetic": "/ˈpɪr tə ˈpɪr/",
+    "translation": "ngang hàng, không qua server trung tâm",
+    "exampleSentence": "The file sharing feature uses a peer-to-peer connection to save server bandwidth.",
+    "exampleTranslation": "Tính năng chia sẻ file dùng kết nối ngang hàng để tiết kiệm băng thông server.",
+    "pos": "adjective"
+  },
+  {
+    "word": "read-only",
+    "phonetic": "/ˈrid ˈoʊnli/",
+    "translation": "chỉ đọc, không sửa được",
+    "exampleSentence": "The analyst only has read-only access to the production database.",
+    "exampleTranslation": "Nhà phân tích chỉ có quyền chỉ-đọc vào database production.",
+    "pos": "adjective"
+  },
+  {
+    "word": "write-only",
+    "phonetic": "/ˈraɪt ˈoʊnli/",
+    "translation": "chỉ ghi, không đọc lại được",
+    "exampleSentence": "The log bucket is write-only, so services can add entries but not read them.",
+    "exampleTranslation": "Bucket log chỉ cho ghi, các service thêm được dòng nhưng không đọc được.",
+    "pos": "adjective"
+  },
+  {
+    "word": "read-write",
+    "phonetic": "/ˈrid ˈraɪt/",
+    "translation": "vừa đọc vừa ghi được",
+    "exampleSentence": "Give the deploy bot read-write permission on that one repository only.",
+    "exampleTranslation": "Hãy cấp cho bot deploy quyền đọc và ghi chỉ trên repository đó.",
+    "pos": "adjective"
+  },
+  {
+    "word": "append-only",
+    "phonetic": "/əˈpɛnd ˈoʊnli/",
+    "translation": "chỉ được thêm vào, không sửa xoá",
+    "exampleSentence": "An append-only audit log can't be edited after an event is written.",
+    "exampleTranslation": "Audit log chỉ-thêm không thể sửa sau khi một sự kiện đã được ghi.",
+    "pos": "adjective"
+  },
+  {
+    "word": "role-based",
+    "phonetic": "/ˈroʊl ˈbeɪst/",
+    "translation": "phân quyền theo vai trò",
+    "exampleSentence": "We use role-based access, so managers see reports that developers can't.",
+    "exampleTranslation": "Bọn mình dùng phân quyền theo vai trò nên quản lý thấy báo cáo mà dev không thấy.",
+    "pos": "adjective"
+  },
+  {
+    "word": "permission-based",
+    "phonetic": "/pɚˈmɪʃən ˈbeɪst/",
+    "translation": "kiểm soát theo từng quyền riêng lẻ",
+    "exampleSentence": "A permission-based system lets us grant each action separately.",
+    "exampleTranslation": "Hệ thống theo từng quyền cho phép mình cấp riêng từng hành động.",
+    "pos": "adjective"
+  },
+  {
+    "word": "token-based",
+    "phonetic": "/ˈtoʊkən ˈbeɪst/",
+    "translation": "xác thực bằng token",
+    "exampleSentence": "The mobile app uses token-based authentication instead of session cookies.",
+    "exampleTranslation": "App di động dùng xác thực bằng token thay vì session cookie.",
+    "pos": "adjective"
+  },
+  {
+    "word": "password-protected",
+    "phonetic": "/ˈpæswɝd prəˈtɛktɪd/",
+    "translation": "được khoá bằng mật khẩu",
+    "exampleSentence": "The staging site is password-protected, so ask me for the login.",
+    "exampleTranslation": "Site staging được khoá bằng mật khẩu, nên hãy hỏi mình tài khoản.",
+    "pos": "adjective"
+  },
+  {
+    "word": "admin-only",
+    "phonetic": "/ˈædmɪn ˈoʊnli/",
+    "translation": "chỉ dành cho quản trị viên",
+    "exampleSentence": "This endpoint is admin-only, so regular users get a 403 error.",
+    "exampleTranslation": "Endpoint này chỉ dành cho admin nên người dùng thường nhận lỗi 403.",
+    "pos": "adjective"
+  },
+  {
+    "word": "two-factor",
+    "phonetic": "/ˈtu ˈfæktɚ/",
+    "translation": "gồm hai bước xác minh",
+    "exampleSentence": "All engineers must turn on two-factor authentication before Friday.",
+    "exampleTranslation": "Mọi kỹ sư phải bật xác thực hai yếu tố trước thứ Sáu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "case-sensitive",
+    "phonetic": "/ˈkeɪs ˈsɛnsətɪv/",
+    "translation": "phân biệt chữ hoa chữ thường",
+    "exampleSentence": "Linux file paths are case-sensitive, which broke our script on the build server.",
+    "exampleTranslation": "Đường dẫn file trên Linux phân biệt hoa thường, làm hỏng script trên build server.",
+    "pos": "adjective"
+  },
+  {
+    "word": "case-insensitive",
+    "phonetic": "/ˈkeɪs ˌɪnˈsɛnsətɪv/",
+    "translation": "không phân biệt hoa thường",
+    "exampleSentence": "The email lookup is case-insensitive, so upper and lower case both match.",
+    "exampleTranslation": "Việc tra cứu email không phân biệt hoa thường nên viết hoa hay thường đều khớp.",
+    "pos": "adjective"
+  },
+  {
+    "word": "non-null",
+    "phonetic": "/nɑn ˈnʌl/",
+    "translation": "không được là null",
+    "exampleSentence": "The user ID is a non-null column, so inserts without it fail.",
+    "exampleTranslation": "User ID là cột không được null nên insert thiếu nó sẽ thất bại.",
+    "pos": "adjective"
+  },
+  {
+    "word": "single-use",
+    "phonetic": "/ˈsɪŋgəl ˈjus/",
+    "translation": "chỉ dùng được một lần",
+    "exampleSentence": "The reset link is a single-use token that expires after one click.",
+    "exampleTranslation": "Link đặt lại mật khẩu là token dùng một lần, hết hiệu lực sau một lần bấm.",
+    "pos": "adjective"
+  },
+  {
+    "word": "soft-deleted",
+    "phonetic": "/ˈsɔft dɪˈlitɪd/",
+    "translation": "bị đánh dấu xoá nhưng vẫn còn",
+    "exampleSentence": "Support can restore soft-deleted accounts for up to thirty days.",
+    "exampleTranslation": "Bên support khôi phục được tài khoản bị xoá mềm trong tối đa ba mươi ngày.",
+    "pos": "adjective"
+  },
+  {
+    "word": "rate-limited",
+    "phonetic": "/ˈreɪt ˈlɪmɪtɪd/",
+    "translation": "bị giới hạn số lần gọi",
+    "exampleSentence": "Our public API is rate-limited to 100 requests per minute per key.",
+    "exampleTranslation": "API công khai của mình bị giới hạn 100 request mỗi phút cho mỗi key.",
+    "pos": "adjective"
+  },
+  {
+    "word": "tamper-proof",
+    "phonetic": "/ˈtæmpɚ ˈpruf/",
+    "translation": "chống bị sửa đổi trái phép",
+    "exampleSentence": "The auditors asked for tamper-proof storage for all financial records.",
+    "exampleTranslation": "Kiểm toán yêu cầu nơi lưu trữ chống sửa đổi cho mọi hồ sơ tài chính.",
+    "pos": "adjective"
+  },
+  {
+    "word": "access-controlled",
+    "phonetic": "/ˈæksɛs kənˈtroʊld/",
+    "translation": "có kiểm soát quyền truy cập",
+    "exampleSentence": "Every access-controlled folder logs who opened which file.",
+    "exampleTranslation": "Mọi thư mục có kiểm soát truy cập đều ghi lại ai đã mở file nào.",
+    "pos": "adjective"
+  },
+  {
+    "word": "write-protected",
+    "phonetic": "/ˈraɪt prəˈtɛktɪd/",
+    "translation": "được bảo vệ chống ghi đè",
+    "exampleSentence": "The backup disk is write-protected to prevent accidents.",
+    "exampleTranslation": "Ổ đĩa sao lưu được bảo vệ chống ghi đè để tránh nhầm lẫn.",
+    "pos": "adjective"
+  },
+  {
+    "word": "view-only",
+    "phonetic": "/ˈvju ˈoʊnli/",
+    "translation": "chỉ được xem, không sửa",
+    "exampleSentence": "Guests get a view-only link to the design file.",
+    "exampleTranslation": "Khách chỉ nhận được đường dẫn xem, không sửa, tới file thiết kế.",
+    "pos": "adjective"
+  },
+  {
+    "word": "time-consuming",
+    "phonetic": "/ˈtaɪm kənˈsumɪŋ/",
+    "translation": "tốn nhiều thời gian",
+    "exampleSentence": "Manual regression testing is time-consuming, so we automated it.",
+    "exampleTranslation": "Test hồi quy bằng tay rất tốn thời gian nên bọn mình đã tự động hoá.",
+    "pos": "adjective"
+  },
+  {
+    "word": "time-sensitive",
+    "phonetic": "/ˈtaɪm ˈsɛnsətɪv/",
+    "translation": "gấp, phải xử lý đúng hạn",
+    "exampleSentence": "This is a time-sensitive fix, so please review it today.",
+    "exampleTranslation": "Đây là bản sửa gấp nên hãy review nó trong hôm nay.",
+    "pos": "adjective"
+  },
+  {
+    "word": "time-boxed",
+    "phonetic": "/ˈtaɪm ˈbɑkst/",
+    "translation": "giới hạn trong khung thời gian cố định",
+    "exampleSentence": "Let's do a time-boxed spike of two days to compare both options.",
+    "exampleTranslation": "Mình làm một spike giới hạn hai ngày để so sánh cả hai phương án.",
+    "pos": "adjective"
+  },
+  {
+    "word": "time-saving",
+    "phonetic": "/ˈtaɪm ˈseɪvɪŋ/",
+    "translation": "giúp tiết kiệm thời gian",
+    "exampleSentence": "The new CLI has a time-saving shortcut for creating branches.",
+    "exampleTranslation": "CLI mới có phím tắt tiết kiệm thời gian để tạo branch.",
+    "pos": "adjective"
+  },
+  {
+    "word": "labor-intensive",
+    "phonetic": "/ˈleɪbɚ ɪnˈtɛnsɪv/",
+    "translation": "tốn nhiều sức người",
+    "exampleSentence": "Migrating the old data is labor-intensive because every record needs a manual check.",
+    "exampleTranslation": "Di chuyển dữ liệu cũ tốn nhiều sức người vì mỗi bản ghi cần kiểm tay.",
+    "pos": "adjective"
+  },
+  {
+    "word": "low-effort",
+    "phonetic": "/ˈloʊ ˈɛfɚt/",
+    "translation": "ít công sức",
+    "exampleSentence": "Renaming the variables is a low-effort change that improves readability.",
+    "exampleTranslation": "Đổi tên biến là thay đổi ít công sức nhưng giúp code dễ đọc hơn.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-effort",
+    "phonetic": "/ˈhaɪ ˈɛfɚt/",
+    "translation": "tốn nhiều công sức",
+    "exampleSentence": "Supporting the old API version is high-effort and brings very little value.",
+    "exampleTranslation": "Hỗ trợ phiên bản API cũ tốn nhiều công sức mà mang lại rất ít giá trị.",
+    "pos": "adjective"
+  },
+  {
+    "word": "low-risk",
+    "phonetic": "/ˈloʊ ˈrɪsk/",
+    "translation": "rủi ro thấp",
+    "exampleSentence": "Changing the log format is a low-risk deploy, so we can do it today.",
+    "exampleTranslation": "Đổi định dạng log là lần deploy rủi ro thấp nên làm hôm nay được.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-risk",
+    "phonetic": "/ˈhaɪ ˈrɪsk/",
+    "translation": "rủi ro cao",
+    "exampleSentence": "Database migrations are high-risk changes, so we run them at night.",
+    "exampleTranslation": "Migration database là thay đổi rủi ro cao nên bọn mình chạy vào ban đêm.",
+    "pos": "adjective"
+  },
+  {
+    "word": "long-term",
+    "phonetic": "/ˈlɔŋ ˈtɜrm/",
+    "translation": "dài hạn",
+    "exampleSentence": "We need a long-term fix, not another patch on top of the old one.",
+    "exampleTranslation": "Mình cần giải pháp dài hạn, không phải thêm một bản vá nữa lên cái cũ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "last-minute",
+    "phonetic": "/ˈlæst ˈmɪnɪt/",
+    "translation": "phút chót, sát giờ",
+    "exampleSentence": "A last-minute change from the client delayed the release by two days.",
+    "exampleTranslation": "Một thay đổi phút chót từ khách đã làm release trễ hai ngày.",
+    "pos": "adjective"
+  },
+  {
+    "word": "day-to-day",
+    "phonetic": "/ˈdeɪ tə ˈdeɪ/",
+    "translation": "hằng ngày, thường nhật",
+    "exampleSentence": "Most of my day-to-day work is reviewing pull requests and fixing bugs.",
+    "exampleTranslation": "Phần lớn công việc hằng ngày của mình là review pull request và sửa bug.",
+    "pos": "adjective"
+  },
+  {
+    "word": "week-long",
+    "phonetic": "/ˈwik ˈlɔŋ/",
+    "translation": "kéo dài cả tuần",
+    "exampleSentence": "The week-long outage made us rethink our whole backup strategy.",
+    "exampleTranslation": "Sự cố kéo dài cả tuần khiến bọn mình nghĩ lại cả chiến lược sao lưu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "one-off",
+    "phonetic": "/ˈwʌn ˈɔf/",
+    "translation": "làm một lần, không lặp lại",
+    "exampleSentence": "That was a one-off script, so don't add it to the repo.",
+    "exampleTranslation": "Đó là script chạy một lần thôi nên đừng thêm nó vào repo.",
+    "pos": "adjective"
+  },
+  {
+    "word": "ad-hoc",
+    "phonetic": "/ˈæd ˈhɑk/",
+    "translation": "làm tạm theo tình huống",
+    "exampleSentence": "We run ad-hoc queries on the replica whenever finance asks for numbers.",
+    "exampleTranslation": "Bọn mình chạy query đột xuất trên replica mỗi khi bên tài chính hỏi số liệu.",
+    "pos": "adjective"
+  },
+  {
+    "word": "fast-paced",
+    "phonetic": "/ˈfæst ˈpeɪst/",
+    "translation": "nhịp độ nhanh",
+    "exampleSentence": "It's a fast-paced startup, so priorities change almost every week.",
+    "exampleTranslation": "Đây là startup nhịp độ nhanh nên ưu tiên đổi gần như mỗi tuần.",
+    "pos": "adjective"
+  },
+  {
+    "word": "round-the-clock",
+    "phonetic": "/ˈraʊnd ðə ˈklɑk/",
+    "translation": "suốt ngày đêm",
+    "exampleSentence": "The platform needs round-the-clock monitoring because customers span many time zones.",
+    "exampleTranslation": "Nền tảng cần giám sát suốt ngày đêm vì khách hàng ở nhiều múi giờ.",
+    "pos": "adjective"
+  },
+  {
+    "word": "on-call",
+    "phonetic": "/ˈɑn ˈkɔl/",
+    "translation": "đang trực sự cố",
+    "exampleSentence": "The on-call engineer got paged at 3 a.m. about a full disk.",
+    "exampleTranslation": "Kỹ sư đang trực bị gọi lúc 3 giờ sáng vì đầy ổ đĩa.",
+    "pos": "adjective"
+  },
+  {
+    "word": "full-time",
+    "phonetic": "/ˈfʊl ˈtaɪm/",
+    "translation": "toàn thời gian",
+    "exampleSentence": "We just hired two full-time engineers to maintain the mobile app.",
+    "exampleTranslation": "Bọn mình vừa thuê hai kỹ sư toàn thời gian để bảo trì app di động.",
+    "pos": "adjective"
+  },
+  {
+    "word": "part-time",
+    "phonetic": "/ˈpɑrt ˈtaɪm/",
+    "translation": "bán thời gian",
+    "exampleSentence": "A part-time contractor helps us with documentation on Tuesdays and Thursdays.",
+    "exampleTranslation": "Một cộng tác viên bán thời gian giúp bọn mình viết tài liệu vào thứ Ba và thứ Năm.",
+    "pos": "adjective"
+  },
+  {
+    "word": "hands-on",
+    "phonetic": "/ˈhændz ˈɑn/",
+    "translation": "trực tiếp làm, thực hành",
+    "exampleSentence": "We're looking for a hands-on tech lead who still writes code.",
+    "exampleTranslation": "Bọn mình tìm tech lead trực tiếp làm, vẫn còn viết code.",
+    "pos": "adjective"
+  },
+  {
+    "word": "hands-off",
+    "phonetic": "/ˈhændz ˈɔf/",
+    "translation": "ít can thiệp, để người khác tự làm",
+    "exampleSentence": "My manager has a hands-off style and trusts us to make decisions.",
+    "exampleTranslation": "Sếp mình có phong cách ít can thiệp và tin tưởng tụi mình tự quyết.",
+    "pos": "adjective"
+  },
+  {
+    "word": "detail-oriented",
+    "phonetic": "/dɪˈteɪl ˈɔriɛntɪd/",
+    "translation": "chú ý đến từng chi tiết",
+    "exampleSentence": "She's a detail-oriented reviewer who catches small bugs others miss.",
+    "exampleTranslation": "Cô ấy là người review kỹ từng chi tiết, bắt được lỗi nhỏ mà người khác bỏ sót.",
+    "pos": "adjective"
+  },
+  {
+    "word": "results-driven",
+    "phonetic": "/rɪˈzʌlts ˈdrɪvən/",
+    "translation": "luôn hướng tới kết quả",
+    "exampleSentence": "We want a results-driven engineer who delivers working features each sprint.",
+    "exampleTranslation": "Bọn mình muốn kỹ sư hướng tới kết quả, giao tính năng chạy được mỗi sprint.",
+    "pos": "adjective"
+  },
+  {
+    "word": "self-motivated",
+    "phonetic": "/ˈsɛlf ˈmoʊtəˌveɪtɪd/",
+    "translation": "tự có động lực",
+    "exampleSentence": "Remote work suits self-motivated people who don't need daily check-ins.",
+    "exampleTranslation": "Làm từ xa hợp với người tự có động lực, không cần kiểm tra mỗi ngày.",
+    "pos": "adjective"
+  },
+  {
+    "word": "self-taught",
+    "phonetic": "/ˈsɛlf ˈtɔt/",
+    "translation": "tự học, không qua trường lớp",
+    "exampleSentence": "He is a self-taught developer who learned Python from online tutorials.",
+    "exampleTranslation": "Anh ấy là lập trình viên tự học, học Python từ các bài hướng dẫn trên mạng.",
+    "pos": "adjective"
+  },
+  {
+    "word": "cross-functional",
+    "phonetic": "/ˈkrɔs ˈfʌŋkʃənəl/",
+    "translation": "gồm nhiều chức năng khác nhau",
+    "exampleSentence": "Our cross-functional team has developers, designers, and a QA engineer.",
+    "exampleTranslation": "Team liên chức năng của mình có dev, designer và một kỹ sư QA.",
+    "pos": "adjective"
+  },
+  {
+    "word": "open-minded",
+    "phonetic": "/ˈoʊpən ˈmaɪndɪd/",
+    "translation": "sẵn sàng nghe ý kiến khác",
+    "exampleSentence": "The tech lead is open-minded, so you can challenge his design in the meeting.",
+    "exampleTranslation": "Tech lead rất cởi mở nên bạn có thể phản biện thiết kế của anh ấy trong buổi họp.",
+    "pos": "adjective"
+  },
+  {
+    "word": "easy-going",
+    "phonetic": "/ˈizi ˈgoʊɪŋ/",
+    "translation": "dễ tính, thoải mái",
+    "exampleSentence": "Our team is easy-going, so asking for help never feels awkward.",
+    "exampleTranslation": "Team mình dễ tính nên việc nhờ giúp không bao giờ gượng gạo.",
+    "pos": "adjective"
+  },
+  {
+    "word": "hard-working",
+    "phonetic": "/ˈhɑrd ˈwɜrkɪŋ/",
+    "translation": "chăm chỉ",
+    "exampleSentence": "Her hard-working attitude helped the team meet the deadline.",
+    "exampleTranslation": "Thái độ chăm chỉ của cô ấy giúp cả team kịp hạn chót.",
+    "pos": "adjective"
+  },
+  {
+    "word": "well-organized",
+    "phonetic": "/ˈwɛl ˈɔrgəˌnaɪzd/",
+    "translation": "ngăn nắp, có tổ chức",
+    "exampleSentence": "Her sprint board is well-organized, so everyone knows what to do next.",
+    "exampleTranslation": "Bảng sprint của cô ấy rất ngăn nắp nên ai cũng biết việc tiếp theo.",
+    "pos": "adjective"
+  },
+  {
+    "word": "high-performing",
+    "phonetic": "/ˈhaɪ pɚˈfɔrmɪŋ/",
+    "translation": "làm việc hiệu quả vượt trội",
+    "exampleSentence": "A high-performing team ships small changes often and learns from mistakes.",
+    "exampleTranslation": "Một team hiệu quả vượt trội phát hành thay đổi nhỏ thường xuyên và học từ lỗi.",
+    "pos": "adjective"
+  },
+  {
+    "word": "remote-first",
+    "phonetic": "/rɪˈmoʊt ˈfɜrst/",
+    "translation": "ưu tiên làm việc từ xa",
+    "exampleSentence": "We're a remote-first company, so every meeting has a video link.",
+    "exampleTranslation": "Công ty mình ưu tiên làm từ xa nên cuộc họp nào cũng có link video.",
+    "pos": "adjective"
+  },
+  {
+    "word": "entry-level",
+    "phonetic": "/ˈɛntri ˈlɛvəl/",
+    "translation": "cấp mới vào nghề",
+    "exampleSentence": "Our team posted an entry-level role for graduates with basic JavaScript skills.",
+    "exampleTranslation": "Team mình đăng vị trí mới vào nghề cho sinh viên mới ra trường biết JavaScript cơ bản.",
+    "pos": "adjective"
+  },
+  {
+    "word": "mid-level",
+    "phonetic": "/ˈmɪd ˈlɛvəl/",
+    "translation": "cấp trung, vài năm kinh nghiệm",
+    "exampleSentence": "We need one mid-level developer who can work without much guidance.",
+    "exampleTranslation": "Bọn mình cần một dev cấp trung có thể làm việc mà ít cần hướng dẫn.",
+    "pos": "adjective"
+  },
+  {
+    "word": "senior-level",
+    "phonetic": "/ˈsinjɚ ˈlɛvəl/",
+    "translation": "cấp cao, nhiều kinh nghiệm",
+    "exampleSentence": "Designing the architecture is a senior-level responsibility in our team.",
+    "exampleTranslation": "Thiết kế kiến trúc là trách nhiệm cấp senior trong team mình.",
+    "pos": "adjective"
+  },
+  {
+    "word": "non-technical",
+    "phonetic": "/nɑn ˈtɛknɪkəl/",
+    "translation": "không có chuyên môn kỹ thuật",
+    "exampleSentence": "Explain the outage in plain words for the non-technical stakeholders.",
+    "exampleTranslation": "Hãy giải thích sự cố bằng lời đơn giản cho các bên liên quan không rành kỹ thuật.",
+    "pos": "adjective"
+  },
+  {
+    "word": "tech-savvy",
+    "phonetic": "/ˈtɛk ˈsævi/",
+    "translation": "rành công nghệ",
+    "exampleSentence": "Our tech-savvy users noticed the API change before we announced it.",
+    "exampleTranslation": "Những người dùng rành công nghệ đã thấy thay đổi API trước khi mình báo.",
+    "pos": "adjective"
+  },
+  {
+    "word": "goal-oriented",
+    "phonetic": "/ˈgoʊl ˈɔriɛntɪd/",
+    "translation": "hướng tới mục tiêu",
+    "exampleSentence": "A goal-oriented team keeps each standup short and focused on blockers.",
+    "exampleTranslation": "Team hướng tới mục tiêu giữ mỗi buổi standup ngắn gọn và tập trung vào blocker.",
+    "pos": "adjective"
+  },
+  {
+    "word": "problem-solving",
+    "phonetic": "/ˈprɑbləm ˈsɑlvɪŋ/",
+    "translation": "giải quyết vấn đề",
+    "exampleSentence": "Strong problem-solving skills matter more than knowing every framework.",
+    "exampleTranslation": "Kỹ năng giải quyết vấn đề tốt quan trọng hơn việc biết mọi framework.",
+    "pos": "adjective"
+  }
+]

@@ -1,0 +1,2402 @@
+[
+  {
+    "word": "pull request",
+    "phonetic": "/ˈpʊl rɪˌkwɛst/",
+    "translation": "yêu cầu gộp code vào nhánh chính",
+    "exampleSentence": "Please open a pull request before the end of the day.",
+    "exampleTranslation": "Hãy mở pull request trước khi hết ngày nhé.",
+    "pos": "noun"
+  },
+  {
+    "word": "merge conflict",
+    "phonetic": "/ˈmɝdʒ ˌkɑnflɪkt/",
+    "translation": "xung đột khi gộp code",
+    "exampleSentence": "I hit a merge conflict when I rebased on the main branch.",
+    "exampleTranslation": "Mình gặp xung đột khi gộp code lúc rebase lên nhánh chính.",
+    "pos": "noun"
+  },
+  {
+    "word": "commit message",
+    "phonetic": "/kəˈmɪt ˌmɛsɪdʒ/",
+    "translation": "nội dung mô tả một commit",
+    "exampleSentence": "A good commit message explains why the change was needed.",
+    "exampleTranslation": "Một commit message tốt giải thích vì sao cần thay đổi đó.",
+    "pos": "noun"
+  },
+  {
+    "word": "code review",
+    "phonetic": "/ˈkoʊd rɪˌvju/",
+    "translation": "buổi đọc và nhận xét code",
+    "exampleSentence": "Our team does a code review for every change before it ships.",
+    "exampleTranslation": "Team mình review code cho mọi thay đổi trước khi phát hành.",
+    "pos": "noun"
+  },
+  {
+    "word": "feature branch",
+    "phonetic": "/ˈfitʃɚ ˌbræntʃ/",
+    "translation": "nhánh riêng để làm một tính năng",
+    "exampleSentence": "She created a feature branch for the new search page.",
+    "exampleTranslation": "Cô ấy tạo một nhánh riêng cho trang tìm kiếm mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "source code",
+    "phonetic": "/ˈsɔrs ˌkoʊd/",
+    "translation": "mã nguồn",
+    "exampleSentence": "The source code is stored in a private repository.",
+    "exampleTranslation": "Mã nguồn được lưu trong một repository riêng tư.",
+    "pos": "noun"
+  },
+  {
+    "word": "code base",
+    "phonetic": "/ˈkoʊd ˌbeɪs/",
+    "translation": "toàn bộ code của một dự án",
+    "exampleSentence": "It took me a week to get familiar with the code base.",
+    "exampleTranslation": "Mình mất một tuần để làm quen với toàn bộ code của dự án.",
+    "pos": "noun"
+  },
+  {
+    "word": "dead code",
+    "phonetic": "/ˈdɛd ˌkoʊd/",
+    "translation": "code không còn được chạy tới",
+    "exampleSentence": "We removed a lot of dead code during the cleanup.",
+    "exampleTranslation": "Bọn mình đã xoá rất nhiều code không còn dùng khi dọn dẹp.",
+    "pos": "noun"
+  },
+  {
+    "word": "boilerplate code",
+    "phonetic": "/ˈbɔɪlɚˌpleɪt ˌkoʊd/",
+    "translation": "code mẫu lặp đi lặp lại",
+    "exampleSentence": "This generator saves us from writing boilerplate code by hand.",
+    "exampleTranslation": "Công cụ sinh code này giúp bọn mình khỏi viết code mẫu bằng tay.",
+    "pos": "noun"
+  },
+  {
+    "word": "code smell",
+    "phonetic": "/ˈkoʊd ˌsmɛl/",
+    "translation": "dấu hiệu code thiết kế chưa tốt",
+    "exampleSentence": "A function with ten parameters is a code smell.",
+    "exampleTranslation": "Một hàm có mười tham số là dấu hiệu code thiết kế chưa tốt.",
+    "pos": "noun"
+  },
+  {
+    "word": "release branch",
+    "phonetic": "/ˈriˌlis ˌbræntʃ/",
+    "translation": "nhánh dành cho bản phát hành",
+    "exampleSentence": "Only bug fixes are allowed on the release branch.",
+    "exampleTranslation": "Trên nhánh phát hành chỉ được phép sửa lỗi.",
+    "pos": "noun"
+  },
+  {
+    "word": "build script",
+    "phonetic": "/ˈbɪld ˌskrɪpt/",
+    "translation": "script dùng để dựng dự án",
+    "exampleSentence": "The build script fails on my machine but works in CI.",
+    "exampleTranslation": "Script dựng dự án lỗi trên máy mình nhưng chạy được trên CI.",
+    "pos": "noun"
+  },
+  {
+    "word": "package manager",
+    "phonetic": "/ˈpækɪdʒ ˌmænɪdʒɚ/",
+    "translation": "công cụ quản lý thư viện",
+    "exampleSentence": "We switched to a faster package manager last quarter.",
+    "exampleTranslation": "Quý trước bọn mình chuyển sang một công cụ quản lý thư viện nhanh hơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "dependency tree",
+    "phonetic": "/dɪˈpɛndənsi ˌtri/",
+    "translation": "cây thư viện phụ thuộc lẫn nhau",
+    "exampleSentence": "Let me check the dependency tree to find the outdated library.",
+    "exampleTranslation": "Để mình xem cây thư viện phụ thuộc để tìm thư viện cũ.",
+    "pos": "noun"
+  },
+  {
+    "word": "lock file",
+    "phonetic": "/ˈlɑk ˌfaɪl/",
+    "translation": "file ghi cố định phiên bản thư viện",
+    "exampleSentence": "Don't forget to commit the lock file with your changes.",
+    "exampleTranslation": "Đừng quên commit file khoá phiên bản cùng với thay đổi của bạn.",
+    "pos": "noun"
+  },
+  {
+    "word": "git history",
+    "phonetic": "/ˈɡɪt ˌhɪstri/",
+    "translation": "lịch sử các commit trong repo",
+    "exampleSentence": "I searched the git history to see who changed this line.",
+    "exampleTranslation": "Mình tìm trong lịch sử commit để xem ai đã sửa dòng này.",
+    "pos": "noun"
+  },
+  {
+    "word": "code owner",
+    "phonetic": "/ˈkoʊd ˌoʊnɚ/",
+    "translation": "người chịu trách nhiệm một phần code",
+    "exampleSentence": "The code owner must approve any change to the billing module.",
+    "exampleTranslation": "Người chịu trách nhiệm phải duyệt mọi thay đổi ở module thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "linting rule",
+    "phonetic": "/ˈlɪntɪŋ ˌrul/",
+    "translation": "quy tắc tự kiểm tra style code",
+    "exampleSentence": "We added a new linting rule to ban unused imports.",
+    "exampleTranslation": "Bọn mình thêm một quy tắc kiểm tra style để cấm import thừa.",
+    "pos": "noun"
+  },
+  {
+    "word": "git hook",
+    "phonetic": "/ˈɡɪt ˌhʊk/",
+    "translation": "đoạn script tự chạy khi dùng git",
+    "exampleSentence": "A git hook runs the formatter before every commit.",
+    "exampleTranslation": "Một git hook chạy công cụ format code trước mỗi lần commit.",
+    "pos": "noun"
+  },
+  {
+    "word": "version control",
+    "phonetic": "/ˈvɝʒən kənˌtroʊl/",
+    "translation": "hệ thống quản lý phiên bản code",
+    "exampleSentence": "Everything, including config files, should be under version control.",
+    "exampleTranslation": "Mọi thứ, kể cả file cấu hình, nên được đưa vào hệ thống quản lý phiên bản.",
+    "pos": "noun"
+  },
+  {
+    "word": "load balancer",
+    "phonetic": "/ˈloʊd ˌbælənsɚ/",
+    "translation": "bộ cân bằng tải",
+    "exampleSentence": "The load balancer sends traffic to the healthy servers only.",
+    "exampleTranslation": "Bộ cân bằng tải chỉ chuyển lưu lượng tới các máy chủ khoẻ.",
+    "pos": "noun"
+  },
+  {
+    "word": "message queue",
+    "phonetic": "/ˈmɛsɪdʒ ˌkju/",
+    "translation": "hàng đợi tin nhắn",
+    "exampleSentence": "We put the emails in a message queue to smooth the load.",
+    "exampleTranslation": "Bọn mình đưa email vào hàng đợi tin nhắn để giảm tải.",
+    "pos": "noun"
+  },
+  {
+    "word": "message broker",
+    "phonetic": "/ˈmɛsɪdʒ ˌbroʊkɚ/",
+    "translation": "phần mềm trung chuyển tin nhắn",
+    "exampleSentence": "The message broker delivers each event to every subscriber.",
+    "exampleTranslation": "Phần mềm trung chuyển tin nhắn gửi mỗi sự kiện tới mọi bên đăng ký.",
+    "pos": "noun"
+  },
+  {
+    "word": "event bus",
+    "phonetic": "/ɪˈvɛnt ˌbʌs/",
+    "translation": "kênh chung để phát sự kiện",
+    "exampleSentence": "Each service publishes its updates to the event bus.",
+    "exampleTranslation": "Mỗi service đẩy cập nhật của mình lên kênh sự kiện chung.",
+    "pos": "noun"
+  },
+  {
+    "word": "service mesh",
+    "phonetic": "/ˈsɝvɪs ˌmɛʃ/",
+    "translation": "lớp quản lý giao tiếp giữa các service",
+    "exampleSentence": "A service mesh gives us retries and metrics without changing the code.",
+    "exampleTranslation": "Lớp quản lý giao tiếp giữa service cho bọn mình retry và metric mà không sửa code.",
+    "pos": "noun"
+  },
+  {
+    "word": "single point of failure",
+    "phonetic": "/ˈsɪŋɡəl ˈpɔɪnt əv ˈfeɪljɚ/",
+    "translation": "điểm mà hỏng là cả hệ thống sập",
+    "exampleSentence": "Our one database server is a single point of failure.",
+    "exampleTranslation": "Máy chủ database duy nhất của bọn mình là điểm mà hỏng là cả hệ thống sập.",
+    "pos": "noun"
+  },
+  {
+    "word": "design pattern",
+    "phonetic": "/dɪˈzaɪn ˌpætɚn/",
+    "translation": "mẫu thiết kế phổ biến",
+    "exampleSentence": "The team chose a well-known design pattern for the payment flow.",
+    "exampleTranslation": "Team chọn một mẫu thiết kế phổ biến cho luồng thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "system design",
+    "phonetic": "/ˈsɪstəm dɪˌzaɪn/",
+    "translation": "thiết kế tổng thể hệ thống",
+    "exampleSentence": "Candidates often get a system design question in the final interview.",
+    "exampleTranslation": "Ứng viên thường nhận một câu hỏi thiết kế hệ thống ở vòng phỏng vấn cuối.",
+    "pos": "noun"
+  },
+  {
+    "word": "data flow",
+    "phonetic": "/ˈdeɪtə ˌfloʊ/",
+    "translation": "đường đi của dữ liệu",
+    "exampleSentence": "Can you draw the data flow from the app to the database?",
+    "exampleTranslation": "Bạn vẽ giúp đường đi của dữ liệu từ app tới database được không?",
+    "pos": "noun"
+  },
+  {
+    "word": "service boundary",
+    "phonetic": "/ˈsɝvɪs ˌbaʊndri/",
+    "translation": "ranh giới trách nhiệm giữa các service",
+    "exampleSentence": "We argued about where to draw the service boundary for orders.",
+    "exampleTranslation": "Bọn mình đã tranh luận về chỗ vạch ranh giới service cho đơn hàng.",
+    "pos": "noun"
+  },
+  {
+    "word": "failure mode",
+    "phonetic": "/ˈfeɪljɚ ˌmoʊd/",
+    "translation": "cách một hệ thống có thể hỏng",
+    "exampleSentence": "We listed every failure mode of the payment service in the doc.",
+    "exampleTranslation": "Bọn mình liệt kê mọi cách hỏng của service thanh toán trong tài liệu.",
+    "pos": "noun"
+  },
+  {
+    "word": "fallback mechanism",
+    "phonetic": "/ˈfɔlˌbæk ˌmɛkənɪzəm/",
+    "translation": "cơ chế dự phòng khi chức năng lỗi",
+    "exampleSentence": "There is a fallback mechanism that serves cached data when the API is down.",
+    "exampleTranslation": "Có một cơ chế dự phòng trả dữ liệu cache khi API ngừng hoạt động.",
+    "pos": "noun"
+  },
+  {
+    "word": "circuit breaker",
+    "phonetic": "/ˈsɝkɪt ˌbreɪkɚ/",
+    "translation": "cơ chế ngắt gọi service đang lỗi",
+    "exampleSentence": "The circuit breaker stopped calls to the slow recommendation service.",
+    "exampleTranslation": "Cơ chế ngắt đã chặn các lời gọi tới service gợi ý đang chậm.",
+    "pos": "noun"
+  },
+  {
+    "word": "retry policy",
+    "phonetic": "/ˈriˌtraɪ ˌpɑləsi/",
+    "translation": "quy tắc thử lại khi gặp lỗi",
+    "exampleSentence": "Our retry policy waits longer after each failed attempt.",
+    "exampleTranslation": "Quy tắc thử lại của bọn mình chờ lâu hơn sau mỗi lần thất bại.",
+    "pos": "noun"
+  },
+  {
+    "word": "background job",
+    "phonetic": "/ˈbækˌɡraʊnd ˌdʒɑb/",
+    "translation": "tác vụ chạy ngầm ngoài request",
+    "exampleSentence": "Sending the report is handled by a background job.",
+    "exampleTranslation": "Việc gửi báo cáo do một tác vụ chạy ngầm xử lý.",
+    "pos": "noun"
+  },
+  {
+    "word": "worker process",
+    "phonetic": "/ˈwɝkɚ ˌprɑsɛs/",
+    "translation": "tiến trình xử lý việc từ hàng đợi",
+    "exampleSentence": "Each worker process picks one task from the queue at a time.",
+    "exampleTranslation": "Mỗi tiến trình xử lý lấy từng tác vụ một từ hàng đợi.",
+    "pos": "noun"
+  },
+  {
+    "word": "cache layer",
+    "phonetic": "/ˈkæʃ ˌleɪɚ/",
+    "translation": "tầng lưu tạm nằm trước database",
+    "exampleSentence": "Adding a cache layer cut our database load by half.",
+    "exampleTranslation": "Thêm một tầng lưu tạm đã giảm một nửa tải của database.",
+    "pos": "noun"
+  },
+  {
+    "word": "event stream",
+    "phonetic": "/ɪˈvɛnt ˌstrim/",
+    "translation": "dòng sự kiện liên tục",
+    "exampleSentence": "The analytics service reads from a real-time event stream.",
+    "exampleTranslation": "Service phân tích đọc từ một dòng sự kiện thời gian thực.",
+    "pos": "noun"
+  },
+  {
+    "word": "service discovery",
+    "phonetic": "/ˈsɝvɪs dɪˌskʌvɚi/",
+    "translation": "cơ chế tự tìm địa chỉ service",
+    "exampleSentence": "With service discovery, we don't hard-code any server addresses.",
+    "exampleTranslation": "Nhờ cơ chế tự tìm địa chỉ service, bọn mình không gắn cứng địa chỉ máy chủ.",
+    "pos": "noun"
+  },
+  {
+    "word": "architecture diagram",
+    "phonetic": "/ˈɑrkɪˌtɛktʃɚ ˌdaɪəɡræm/",
+    "translation": "sơ đồ kiến trúc hệ thống",
+    "exampleSentence": "I'll update the architecture diagram after the migration.",
+    "exampleTranslation": "Mình sẽ cập nhật sơ đồ kiến trúc hệ thống sau khi di chuyển xong.",
+    "pos": "noun"
+  },
+  {
+    "word": "primary key",
+    "phonetic": "/ˈpraɪˌmɛri ˌki/",
+    "translation": "khoá chính của bảng",
+    "exampleSentence": "Every table in this schema needs a primary key.",
+    "exampleTranslation": "Mọi bảng trong schema này đều cần một khoá chính.",
+    "pos": "noun"
+  },
+  {
+    "word": "foreign key",
+    "phonetic": "/ˈfɔrən ˌki/",
+    "translation": "khoá ngoại liên kết sang bảng khác",
+    "exampleSentence": "The orders table has a foreign key pointing to the users table.",
+    "exampleTranslation": "Bảng đơn hàng có một khoá ngoại trỏ tới bảng người dùng.",
+    "pos": "noun"
+  },
+  {
+    "word": "database schema",
+    "phonetic": "/ˈdeɪtəˌbeɪs ˌskimə/",
+    "translation": "lược đồ cấu trúc cơ sở dữ liệu",
+    "exampleSentence": "Please review the new database schema before we create the tables.",
+    "exampleTranslation": "Hãy xem lược đồ cơ sở dữ liệu mới trước khi bọn mình tạo bảng.",
+    "pos": "noun"
+  },
+  {
+    "word": "schema migration",
+    "phonetic": "/ˈskimə maɪˌɡreɪʃən/",
+    "translation": "script thay đổi cấu trúc database",
+    "exampleSentence": "The schema migration adds a column for phone numbers.",
+    "exampleTranslation": "Script thay đổi cấu trúc database thêm một cột cho số điện thoại.",
+    "pos": "noun"
+  },
+  {
+    "word": "query plan",
+    "phonetic": "/ˈkwɪri ˌplæn/",
+    "translation": "kế hoạch thực thi một truy vấn",
+    "exampleSentence": "I checked the query plan and found a missing index.",
+    "exampleTranslation": "Mình xem kế hoạch thực thi truy vấn và thấy thiếu một index.",
+    "pos": "noun"
+  },
+  {
+    "word": "full table scan",
+    "phonetic": "/ˈfʊl ˈteɪbəl ˌskæn/",
+    "translation": "quét toàn bộ bảng để tìm dòng",
+    "exampleSentence": "This query triggers a full table scan on a huge table.",
+    "exampleTranslation": "Truy vấn này kích hoạt việc quét toàn bộ một bảng rất lớn.",
+    "pos": "noun"
+  },
+  {
+    "word": "connection pool",
+    "phonetic": "/kəˈnɛkʃən ˌpul/",
+    "translation": "nhóm kết nối database dùng lại",
+    "exampleSentence": "The connection pool ran out of connections during the traffic spike.",
+    "exampleTranslation": "Nhóm kết nối đã hết kết nối trong lúc lưu lượng tăng đột biến.",
+    "pos": "noun"
+  },
+  {
+    "word": "read replica",
+    "phonetic": "/ˈrid ˌrɛplɪkə/",
+    "translation": "bản sao database chỉ để đọc",
+    "exampleSentence": "Reports run on a read replica so production stays fast.",
+    "exampleTranslation": "Các báo cáo chạy trên bản sao chỉ đọc để production vẫn nhanh.",
+    "pos": "noun"
+  },
+  {
+    "word": "data warehouse",
+    "phonetic": "/ˈdeɪtə ˌwɛrˌhaʊs/",
+    "translation": "kho dữ liệu dùng cho phân tích",
+    "exampleSentence": "Sales numbers are loaded into the data warehouse every night.",
+    "exampleTranslation": "Số liệu bán hàng được nạp vào kho dữ liệu phân tích mỗi đêm.",
+    "pos": "noun"
+  },
+  {
+    "word": "data pipeline",
+    "phonetic": "/ˈdeɪtə ˌpaɪpˌlaɪn/",
+    "translation": "chuỗi bước tự động xử lý dữ liệu",
+    "exampleSentence": "Our data pipeline cleans and transforms the raw logs.",
+    "exampleTranslation": "Chuỗi bước xử lý dữ liệu của bọn mình làm sạch và biến đổi log thô.",
+    "pos": "noun"
+  },
+  {
+    "word": "stored procedure",
+    "phonetic": "/ˈstɔrd prəˌsidʒɚ/",
+    "translation": "thủ tục viết sẵn lưu trong database",
+    "exampleSentence": "The old billing logic still lives in a stored procedure.",
+    "exampleTranslation": "Logic thanh toán cũ vẫn nằm trong một thủ tục lưu sẵn trong database.",
+    "pos": "noun"
+  },
+  {
+    "word": "data model",
+    "phonetic": "/ˈdeɪtə ˌmɑdəl/",
+    "translation": "mô hình tổ chức dữ liệu",
+    "exampleSentence": "We redesigned the data model to support multiple currencies.",
+    "exampleTranslation": "Bọn mình thiết kế lại mô hình dữ liệu để hỗ trợ nhiều loại tiền.",
+    "pos": "noun"
+  },
+  {
+    "word": "database backup",
+    "phonetic": "/ˈdeɪtəˌbeɪs ˌbækˌʌp/",
+    "translation": "bản sao lưu của database",
+    "exampleSentence": "A database backup is taken automatically every six hours.",
+    "exampleTranslation": "Một bản sao lưu database được tạo tự động mỗi sáu giờ.",
+    "pos": "noun"
+  },
+  {
+    "word": "test data",
+    "phonetic": "/ˈtɛst ˌdeɪtə/",
+    "translation": "dữ liệu dùng để chạy test",
+    "exampleSentence": "Never use real customer records as test data.",
+    "exampleTranslation": "Đừng bao giờ dùng hồ sơ khách hàng thật làm dữ liệu test.",
+    "pos": "noun"
+  },
+  {
+    "word": "seed data",
+    "phonetic": "/ˈsid ˌdeɪtə/",
+    "translation": "dữ liệu khởi tạo ban đầu",
+    "exampleSentence": "The script loads seed data into a fresh local database.",
+    "exampleTranslation": "Script nạp dữ liệu khởi tạo vào một database local mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "data lake",
+    "phonetic": "/ˈdeɪtə ˌleɪk/",
+    "translation": "nơi chứa dữ liệu thô đủ loại",
+    "exampleSentence": "We dump every raw export into the data lake first.",
+    "exampleTranslation": "Bọn mình đổ mọi bản export thô vào nơi chứa dữ liệu thô trước.",
+    "pos": "noun"
+  },
+  {
+    "word": "key-value store",
+    "phonetic": "/ˈki ˈvælju ˌstɔr/",
+    "translation": "kho lưu dữ liệu theo cặp khoá-giá trị",
+    "exampleSentence": "Session data is kept in a fast key-value store.",
+    "exampleTranslation": "Dữ liệu phiên được giữ trong một kho khoá-giá trị rất nhanh.",
+    "pos": "noun"
+  },
+  {
+    "word": "transaction log",
+    "phonetic": "/trænˈzækʃən ˌlɔɡ/",
+    "translation": "nhật ký ghi mọi thay đổi của database",
+    "exampleSentence": "The transaction log lets us restore data to any point in time.",
+    "exampleTranslation": "Nhật ký ghi thay đổi cho phép khôi phục dữ liệu về bất kỳ thời điểm nào.",
+    "pos": "noun"
+  },
+  {
+    "word": "lock contention",
+    "phonetic": "/ˈlɑk kənˌtɛnʃən/",
+    "translation": "nhiều giao dịch tranh nhau một khoá",
+    "exampleSentence": "We saw heavy lock contention on the inventory table.",
+    "exampleTranslation": "Bọn mình thấy nhiều giao dịch tranh nhau khoá trên bảng tồn kho.",
+    "pos": "noun"
+  },
+  {
+    "word": "batch job",
+    "phonetic": "/ˈbætʃ ˌdʒɑb/",
+    "translation": "tác vụ xử lý dữ liệu theo lô",
+    "exampleSentence": "The nightly batch job recalculates every customer's balance.",
+    "exampleTranslation": "Tác vụ xử lý theo lô hằng đêm tính lại số dư của mọi khách hàng.",
+    "pos": "noun"
+  },
+  {
+    "word": "API gateway",
+    "phonetic": "/ˌeɪ piˈaɪ ˈɡeɪtˌweɪ/",
+    "translation": "cổng chung nhận mọi request tới API",
+    "exampleSentence": "Every request goes through the API gateway first.",
+    "exampleTranslation": "Mọi request đều đi qua cổng API trước tiên.",
+    "pos": "noun"
+  },
+  {
+    "word": "rate limit",
+    "phonetic": "/ˈreɪt ˌlɪmɪt/",
+    "translation": "giới hạn số request được gửi",
+    "exampleSentence": "We hit the rate limit while importing the old data.",
+    "exampleTranslation": "Bọn mình chạm giới hạn số request khi nhập dữ liệu cũ.",
+    "pos": "noun"
+  },
+  {
+    "word": "request body",
+    "phonetic": "/rɪˈkwɛst ˌbɑdi/",
+    "translation": "phần nội dung gửi kèm request",
+    "exampleSentence": "The request body of this endpoint must be valid JSON.",
+    "exampleTranslation": "Phần nội dung gửi kèm request phải là JSON hợp lệ.",
+    "pos": "noun"
+  },
+  {
+    "word": "status code",
+    "phonetic": "/ˈstætəs ˌkoʊd/",
+    "translation": "mã trạng thái trong phản hồi HTTP",
+    "exampleSentence": "The server returned a 500 status code for every call.",
+    "exampleTranslation": "Máy chủ trả về mã trạng thái 500 cho mọi lời gọi.",
+    "pos": "noun"
+  },
+  {
+    "word": "error message",
+    "phonetic": "/ˈɛrɚ ˌmɛsɪdʒ/",
+    "translation": "thông báo cho biết lỗi gì",
+    "exampleSentence": "The error message doesn't tell users how to fix the problem.",
+    "exampleTranslation": "Thông báo lỗi không cho người dùng biết cách khắc phục.",
+    "pos": "noun"
+  },
+  {
+    "word": "API key",
+    "phonetic": "/ˌeɪ piˈaɪ ˈki/",
+    "translation": "chuỗi bí mật để gọi API",
+    "exampleSentence": "Never commit your API key to a public repository.",
+    "exampleTranslation": "Đừng bao giờ commit khoá API của bạn lên repository công khai.",
+    "pos": "noun"
+  },
+  {
+    "word": "query parameter",
+    "phonetic": "/ˈkwɪri pəˌræmɪtɚ/",
+    "translation": "tham số nằm trên URL sau dấu hỏi",
+    "exampleSentence": "Use a query parameter to filter the results by date.",
+    "exampleTranslation": "Dùng tham số trên URL để lọc kết quả theo ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "base URL",
+    "phonetic": "/ˈbeɪs ˌju ɑr ˈɛl/",
+    "translation": "địa chỉ gốc của API",
+    "exampleSentence": "Set the base URL in the config for each environment.",
+    "exampleTranslation": "Hãy đặt địa chỉ gốc của API trong file cấu hình cho từng môi trường.",
+    "pos": "noun"
+  },
+  {
+    "word": "request header",
+    "phonetic": "/rɪˈkwɛst ˌhɛdɚ/",
+    "translation": "thông tin phụ gửi kèm đầu request",
+    "exampleSentence": "The client sends its language in a request header.",
+    "exampleTranslation": "Client gửi ngôn ngữ của nó trong phần thông tin phụ ở đầu request.",
+    "pos": "noun"
+  },
+  {
+    "word": "callback URL",
+    "phonetic": "/ˈkɔlˌbæk ˌju ɑr ˈɛl/",
+    "translation": "địa chỉ để hệ thống khác gọi lại",
+    "exampleSentence": "Please register the callback URL in the partner's dashboard.",
+    "exampleTranslation": "Hãy đăng ký địa chỉ gọi lại trong trang quản trị của đối tác.",
+    "pos": "noun"
+  },
+  {
+    "word": "reverse proxy",
+    "phonetic": "/rɪˈvɝs ˌprɑksi/",
+    "translation": "proxy đứng trước server để nhận request",
+    "exampleSentence": "A reverse proxy terminates HTTPS before traffic reaches the app.",
+    "exampleTranslation": "Một proxy đứng trước server xử lý HTTPS trước khi lưu lượng tới app.",
+    "pos": "noun"
+  },
+  {
+    "word": "DNS record",
+    "phonetic": "/ˌdi ɛn ˈɛs ˌrɛkɚd/",
+    "translation": "bản ghi cấu hình tên miền",
+    "exampleSentence": "I updated the DNS record to point to the new server.",
+    "exampleTranslation": "Mình đã sửa bản ghi tên miền để trỏ tới máy chủ mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "network latency",
+    "phonetic": "/ˈnɛtˌwɝk ˌleɪtənsi/",
+    "translation": "độ trễ khi truyền dữ liệu qua mạng",
+    "exampleSentence": "High network latency makes the mobile app feel slow.",
+    "exampleTranslation": "Độ trễ mạng cao làm app di động có cảm giác chậm.",
+    "pos": "noun"
+  },
+  {
+    "word": "packet loss",
+    "phonetic": "/ˈpækɪt ˌlɔs/",
+    "translation": "hiện tượng mất gói dữ liệu khi truyền",
+    "exampleSentence": "Video calls stutter when there is packet loss on the line.",
+    "exampleTranslation": "Cuộc gọi video bị giật khi đường truyền bị mất gói dữ liệu.",
+    "pos": "noun"
+  },
+  {
+    "word": "round trip",
+    "phonetic": "/ˈraʊnd ˌtrɪp/",
+    "translation": "một vòng gửi request và nhận phản hồi",
+    "exampleSentence": "Batching the calls saves several round trips to the server.",
+    "exampleTranslation": "Gộp các lời gọi lại giúp tiết kiệm nhiều vòng request tới máy chủ.",
+    "pos": "noun"
+  },
+  {
+    "word": "proxy server",
+    "phonetic": "/ˈprɑksi ˌsɝvɚ/",
+    "translation": "máy chủ trung gian chuyển tiếp request",
+    "exampleSentence": "Our office traffic goes through a proxy server.",
+    "exampleTranslation": "Lưu lượng của văn phòng đi qua một máy chủ trung gian.",
+    "pos": "noun"
+  },
+  {
+    "word": "API endpoint",
+    "phonetic": "/ˌeɪ piˈaɪ ˈɛndˌpɔɪnt/",
+    "translation": "địa chỉ của một chức năng API",
+    "exampleSentence": "We added a new API endpoint to export invoices.",
+    "exampleTranslation": "Bọn mình thêm một địa chỉ API mới để xuất hoá đơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "API contract",
+    "phonetic": "/ˌeɪ piˈaɪ ˈkɑnˌtrækt/",
+    "translation": "thoả thuận về dạng request và phản hồi",
+    "exampleSentence": "Changing a field name would break the API contract.",
+    "exampleTranslation": "Đổi tên một trường sẽ phá vỡ thoả thuận về dạng request và phản hồi.",
+    "pos": "noun"
+  },
+  {
+    "word": "connection timeout",
+    "phonetic": "/kəˈnɛkʃən ˌtaɪmˌaʊt/",
+    "translation": "lỗi hết thời gian chờ kết nối",
+    "exampleSentence": "We got a connection timeout when calling the payment partner.",
+    "exampleTranslation": "Bọn mình gặp lỗi hết thời gian chờ kết nối khi gọi đối tác thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "firewall rule",
+    "phonetic": "/ˈfaɪɚˌwɔl ˌrul/",
+    "translation": "quy tắc cho phép hoặc chặn lưu lượng",
+    "exampleSentence": "Ask ops to add a firewall rule for port 5432.",
+    "exampleTranslation": "Hãy nhờ bên vận hành thêm quy tắc cho phép lưu lượng ở cổng 5432.",
+    "pos": "noun"
+  },
+  {
+    "word": "unit test",
+    "phonetic": "/ˈjunɪt ˌtɛst/",
+    "translation": "test cho từng hàm nhỏ",
+    "exampleSentence": "I wrote a unit test for the date parsing function.",
+    "exampleTranslation": "Mình đã viết một unit test cho hàm xử lý ngày tháng.",
+    "pos": "noun"
+  },
+  {
+    "word": "test case",
+    "phonetic": "/ˈtɛst ˌkeɪs/",
+    "translation": "một tình huống kiểm thử cụ thể",
+    "exampleSentence": "Each test case describes the steps and the expected result.",
+    "exampleTranslation": "Mỗi tình huống kiểm thử mô tả các bước và kết quả mong đợi.",
+    "pos": "noun"
+  },
+  {
+    "word": "test suite",
+    "phonetic": "/ˈtɛst ˌswit/",
+    "translation": "bộ gồm nhiều test chạy cùng nhau",
+    "exampleSentence": "The full test suite takes about twelve minutes on CI.",
+    "exampleTranslation": "Cả bộ test mất khoảng mười hai phút trên CI.",
+    "pos": "noun"
+  },
+  {
+    "word": "test coverage",
+    "phonetic": "/ˈtɛst ˌkʌvərɪdʒ/",
+    "translation": "tỷ lệ code được test chạy qua",
+    "exampleSentence": "Our test coverage dropped below eighty percent this week.",
+    "exampleTranslation": "Tỷ lệ code được test phủ của bọn mình tuần này xuống dưới tám mươi phần trăm.",
+    "pos": "noun"
+  },
+  {
+    "word": "integration test",
+    "phonetic": "/ˌɪntəˈɡreɪʃən ˌtɛst/",
+    "translation": "test nhiều thành phần chạy cùng nhau",
+    "exampleSentence": "An integration test caught the bug between the API and the database.",
+    "exampleTranslation": "Một integration test đã bắt được lỗi giữa API và database.",
+    "pos": "noun"
+  },
+  {
+    "word": "regression test",
+    "phonetic": "/rɪˈɡrɛʃən ˌtɛst/",
+    "translation": "test chống lỗi cũ quay lại",
+    "exampleSentence": "Add a regression test so this bug never comes back.",
+    "exampleTranslation": "Hãy thêm một test chống lỗi cũ quay lại để bug này không tái diễn.",
+    "pos": "noun"
+  },
+  {
+    "word": "smoke test",
+    "phonetic": "/ˈsmoʊk ˌtɛst/",
+    "translation": "test nhanh các chức năng chính",
+    "exampleSentence": "QA ran a quick smoke test right after the deploy.",
+    "exampleTranslation": "QA chạy một test nhanh các chức năng chính ngay sau khi deploy.",
+    "pos": "noun"
+  },
+  {
+    "word": "load test",
+    "phonetic": "/ˈloʊd ˌtɛst/",
+    "translation": "test khả năng chịu tải lớn",
+    "exampleSentence": "We'll run a load test before the big sale starts.",
+    "exampleTranslation": "Bọn mình sẽ chạy test chịu tải trước khi đợt giảm giá lớn bắt đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "test environment",
+    "phonetic": "/ˈtɛst ɪnˌvaɪrənmənt/",
+    "translation": "môi trường riêng để chạy test",
+    "exampleSentence": "The test environment is down again, so I can't verify my fix.",
+    "exampleTranslation": "Môi trường test lại ngừng hoạt động nên mình không kiểm chứng được bản sửa.",
+    "pos": "noun"
+  },
+  {
+    "word": "test plan",
+    "phonetic": "/ˈtɛst ˌplæn/",
+    "translation": "kế hoạch kiểm thử cho một đợt",
+    "exampleSentence": "The QA lead shared a test plan for the new checkout flow.",
+    "exampleTranslation": "QA lead đã chia sẻ kế hoạch kiểm thử cho luồng thanh toán mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "repro steps",
+    "phonetic": "/ˈriproʊ ˌstɛps/",
+    "translation": "các bước để tái hiện lỗi",
+    "exampleSentence": "Please add clear repro steps to the ticket.",
+    "exampleTranslation": "Hãy ghi rõ các bước tái hiện lỗi vào ticket.",
+    "pos": "noun"
+  },
+  {
+    "word": "flaky test",
+    "phonetic": "/ˈfleɪki ˌtɛst/",
+    "translation": "test lúc qua lúc rớt thất thường",
+    "exampleSentence": "That flaky test failed again, even though nobody touched the code.",
+    "exampleTranslation": "Test lúc qua lúc rớt đó lại thất bại dù không ai đụng vào code.",
+    "pos": "noun"
+  },
+  {
+    "word": "mock server",
+    "phonetic": "/ˈmɑk ˌsɝvɚ/",
+    "translation": "máy chủ giả để thay dịch vụ thật",
+    "exampleSentence": "We use a mock server instead of calling the real payment API.",
+    "exampleTranslation": "Bọn mình dùng máy chủ giả thay vì gọi API thanh toán thật.",
+    "pos": "noun"
+  },
+  {
+    "word": "test fixture",
+    "phonetic": "/ˈtɛst ˌfɪkstʃɚ/",
+    "translation": "dữ liệu dựng sẵn để test dùng lại",
+    "exampleSentence": "Each test loads the same test fixture before it runs.",
+    "exampleTranslation": "Mỗi test nạp cùng một bộ dữ liệu dựng sẵn trước khi chạy.",
+    "pos": "noun"
+  },
+  {
+    "word": "test runner",
+    "phonetic": "/ˈtɛst ˌrʌnɚ/",
+    "translation": "công cụ tìm và chạy các test",
+    "exampleSentence": "The test runner shows which tests failed in red.",
+    "exampleTranslation": "Công cụ chạy test hiển thị các test thất bại bằng màu đỏ.",
+    "pos": "noun"
+  },
+  {
+    "word": "assertion error",
+    "phonetic": "/əˈsɝʃən ˌɛrɚ/",
+    "translation": "lỗi khi kết quả khác mong đợi",
+    "exampleSentence": "The log shows an assertion error on line forty-two.",
+    "exampleTranslation": "Log cho thấy một lỗi so sánh kết quả ở dòng bốn mươi hai.",
+    "pos": "noun"
+  },
+  {
+    "word": "test failure",
+    "phonetic": "/ˈtɛst ˌfeɪljɚ/",
+    "translation": "một lần test bị rớt",
+    "exampleSentence": "Every test failure blocks the merge until someone looks at it.",
+    "exampleTranslation": "Mỗi lần test bị rớt đều chặn việc gộp code cho tới khi có người xem.",
+    "pos": "noun"
+  },
+  {
+    "word": "manual testing",
+    "phonetic": "/ˈmænjuəl ˌtɛstɪŋ/",
+    "translation": "kiểm thử bằng tay, không dùng script",
+    "exampleSentence": "Some layout bugs can only be found through manual testing.",
+    "exampleTranslation": "Một số lỗi bố cục chỉ tìm được qua kiểm thử bằng tay.",
+    "pos": "noun"
+  },
+  {
+    "word": "end-to-end test",
+    "phonetic": "/ˌɛnd tu ˈɛnd ˌtɛst/",
+    "translation": "test cả luồng từ đầu đến cuối",
+    "exampleSentence": "The end-to-end test logs in, adds an item, and pays.",
+    "exampleTranslation": "Test từ đầu đến cuối đăng nhập, thêm sản phẩm rồi thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "performance benchmark",
+    "phonetic": "/pɚˈfɔrməns ˌbɛntʃˌmɑrk/",
+    "translation": "phép đo hiệu năng để so sánh",
+    "exampleSentence": "I ran a performance benchmark before and after the refactor.",
+    "exampleTranslation": "Mình đã chạy một phép đo hiệu năng trước và sau khi refactor.",
+    "pos": "noun"
+  },
+  {
+    "word": "deployment pipeline",
+    "phonetic": "/dɪˈplɔɪmənt ˌpaɪpˌlaɪn/",
+    "translation": "chuỗi bước tự động đưa code lên",
+    "exampleSentence": "The deployment pipeline runs the tests and then ships to staging.",
+    "exampleTranslation": "Chuỗi bước tự động chạy test rồi đưa code lên staging.",
+    "pos": "noun"
+  },
+  {
+    "word": "release candidate",
+    "phonetic": "/ˈriˌlis ˌkændɪdət/",
+    "translation": "bản gần hoàn thiện chờ duyệt phát hành",
+    "exampleSentence": "QA is testing the release candidate this afternoon.",
+    "exampleTranslation": "Chiều nay QA đang test bản chờ duyệt phát hành.",
+    "pos": "noun"
+  },
+  {
+    "word": "release cycle",
+    "phonetic": "/ˈriˌlis ˌsaɪkəl/",
+    "translation": "chu kỳ giữa các lần phát hành",
+    "exampleSentence": "We moved from a monthly to a weekly release cycle.",
+    "exampleTranslation": "Bọn mình chuyển từ chu kỳ phát hành hằng tháng sang hằng tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "feature flag",
+    "phonetic": "/ˈfitʃɚ ˌflæɡ/",
+    "translation": "công tắc bật tắt một tính năng",
+    "exampleSentence": "The new dashboard is hidden behind a feature flag.",
+    "exampleTranslation": "Trang dashboard mới được giấu sau một công tắc bật tắt tính năng.",
+    "pos": "noun"
+  },
+  {
+    "word": "code freeze",
+    "phonetic": "/ˈkoʊd ˌfriz/",
+    "translation": "giai đoạn không được gộp code mới",
+    "exampleSentence": "There is a code freeze from Friday until the launch.",
+    "exampleTranslation": "Có một giai đoạn đóng băng code từ thứ Sáu cho tới lúc ra mắt.",
+    "pos": "noun"
+  },
+  {
+    "word": "rollback plan",
+    "phonetic": "/ˈroʊlˌbæk ˌplæn/",
+    "translation": "kế hoạch quay về bản cũ",
+    "exampleSentence": "Do we have a rollback plan if the migration fails?",
+    "exampleTranslation": "Bọn mình có kế hoạch quay về bản cũ nếu việc di chuyển lỗi không?",
+    "pos": "noun"
+  },
+  {
+    "word": "deployment window",
+    "phonetic": "/dɪˈplɔɪmənt ˌwɪndoʊ/",
+    "translation": "khung giờ được phép deploy",
+    "exampleSentence": "Our deployment window for the new release opens at ten tonight.",
+    "exampleTranslation": "Khung giờ được phép deploy của bọn mình mở lúc mười giờ tối nay.",
+    "pos": "noun"
+  },
+  {
+    "word": "health check",
+    "phonetic": "/ˈhɛlθ ˌtʃɛk/",
+    "translation": "lời gọi kiểm tra service còn sống",
+    "exampleSentence": "The load balancer removes any server that fails the health check.",
+    "exampleTranslation": "Bộ cân bằng tải loại bỏ máy chủ nào không qua lời gọi kiểm tra sống.",
+    "pos": "noun"
+  },
+  {
+    "word": "canary release",
+    "phonetic": "/kəˈnɛri ˌrilis/",
+    "translation": "phát hành thử cho một nhóm nhỏ trước",
+    "exampleSentence": "We started a canary release with five percent of users.",
+    "exampleTranslation": "Bọn mình bắt đầu phát hành thử cho năm phần trăm người dùng.",
+    "pos": "noun"
+  },
+  {
+    "word": "blue-green deployment",
+    "phonetic": "/ˌblu ˈɡrin dɪˈplɔɪmənt/",
+    "translation": "chạy hai bản song song, chuyển lưu lượng",
+    "exampleSentence": "A blue-green deployment lets us switch back in seconds.",
+    "exampleTranslation": "Cách chạy hai bản song song giúp bọn mình chuyển ngược lại trong vài giây.",
+    "pos": "noun"
+  },
+  {
+    "word": "build artifact",
+    "phonetic": "/ˈbɪld ˌɑrtɪfækt/",
+    "translation": "file tạo ra sau khi build xong",
+    "exampleSentence": "The pipeline uploads each build artifact to the storage server.",
+    "exampleTranslation": "Pipeline tải từng file sau khi build lên máy chủ lưu trữ.",
+    "pos": "noun"
+  },
+  {
+    "word": "build server",
+    "phonetic": "/ˈbɪld ˌsɝvɚ/",
+    "translation": "máy chủ chuyên chạy build",
+    "exampleSentence": "The build server ran out of disk space last night.",
+    "exampleTranslation": "Máy chủ chạy build đã hết dung lượng đĩa đêm qua.",
+    "pos": "noun"
+  },
+  {
+    "word": "environment variable",
+    "phonetic": "/ɪnˈvaɪrənmənt ˌvɛriəbəl/",
+    "translation": "biến cấu hình đặt theo môi trường",
+    "exampleSentence": "Store the database password in an environment variable.",
+    "exampleTranslation": "Hãy lưu mật khẩu database trong một biến môi trường.",
+    "pos": "noun"
+  },
+  {
+    "word": "config file",
+    "phonetic": "/ˈkɑnfɪɡ ˌfaɪl/",
+    "translation": "file chứa cấu hình của ứng dụng",
+    "exampleSentence": "The timeout is set in the config file, not in the code.",
+    "exampleTranslation": "Thời gian chờ được đặt trong file cấu hình chứ không phải trong code.",
+    "pos": "noun"
+  },
+  {
+    "word": "version number",
+    "phonetic": "/ˈvɝʒən ˌnʌmbɚ/",
+    "translation": "số hiệu của phiên bản phát hành",
+    "exampleSentence": "Bump the version number before you tag the release.",
+    "exampleTranslation": "Hãy tăng số hiệu phiên bản trước khi gắn tag cho bản phát hành.",
+    "pos": "noun"
+  },
+  {
+    "word": "approval gate",
+    "phonetic": "/əˈpruvəl ˌɡeɪt/",
+    "translation": "bước chờ người duyệt trong pipeline",
+    "exampleSentence": "The pipeline pauses at an approval gate before production.",
+    "exampleTranslation": "Pipeline dừng ở một bước chờ người duyệt trước khi lên production.",
+    "pos": "noun"
+  },
+  {
+    "word": "container image",
+    "phonetic": "/kənˈteɪnɚ ˌɪmɪdʒ/",
+    "translation": "gói đã đóng sẵn để chạy container",
+    "exampleSentence": "We build one container image and reuse it in every environment.",
+    "exampleTranslation": "Bọn mình build một gói container rồi dùng lại ở mọi môi trường.",
+    "pos": "noun"
+  },
+  {
+    "word": "deployment log",
+    "phonetic": "/dɪˈplɔɪmənt ˌlɔɡ/",
+    "translation": "nhật ký ghi lại lần triển khai",
+    "exampleSentence": "Check the deployment log to see which step failed.",
+    "exampleTranslation": "Hãy xem nhật ký triển khai để biết bước nào bị lỗi.",
+    "pos": "noun"
+  },
+  {
+    "word": "staging environment",
+    "phonetic": "/ˈsteɪdʒɪŋ ɪnˌvaɪrənmənt/",
+    "translation": "môi trường chạy thử giống production",
+    "exampleSentence": "The staging environment mirrors production almost exactly, so test there first.",
+    "exampleTranslation": "Môi trường chạy thử giống production gần như hoàn toàn.",
+    "pos": "noun"
+  },
+  {
+    "word": "maintenance window",
+    "phonetic": "/ˈmeɪntənəns ˌwɪndoʊ/",
+    "translation": "khung giờ bảo trì đã báo trước",
+    "exampleSentence": "The database upgrade is scheduled in Sunday's maintenance window.",
+    "exampleTranslation": "Việc nâng cấp database được lên lịch trong khung giờ bảo trì Chủ nhật.",
+    "pos": "noun"
+  },
+  {
+    "word": "availability zone",
+    "phonetic": "/əˌveɪləˈbɪləti ˌzoʊn/",
+    "translation": "vùng tách biệt trong một khu vực cloud",
+    "exampleSentence": "We run servers in two availability zones for safety.",
+    "exampleTranslation": "Bọn mình chạy máy chủ ở hai vùng tách biệt để an toàn.",
+    "pos": "noun"
+  },
+  {
+    "word": "virtual machine",
+    "phonetic": "/ˈvɝtʃuəl məˌʃin/",
+    "translation": "máy ảo",
+    "exampleSentence": "I started a virtual machine to reproduce the customer's setup.",
+    "exampleTranslation": "Mình khởi động một máy ảo để tái hiện môi trường của khách.",
+    "pos": "noun"
+  },
+  {
+    "word": "auto scaling group",
+    "phonetic": "/ˈɔtoʊ ˌskeɪlɪŋ ˌɡrup/",
+    "translation": "nhóm máy tự tăng giảm số lượng",
+    "exampleSentence": "The auto scaling group adds servers when traffic goes up.",
+    "exampleTranslation": "Nhóm máy tự tăng giảm số lượng thêm máy chủ khi lưu lượng tăng.",
+    "pos": "noun"
+  },
+  {
+    "word": "storage bucket",
+    "phonetic": "/ˈstɔrɪdʒ ˌbʌkɪt/",
+    "translation": "thùng chứa file trên cloud",
+    "exampleSentence": "All user uploads are saved in a private storage bucket.",
+    "exampleTranslation": "Mọi file người dùng tải lên được lưu trong một thùng chứa riêng tư.",
+    "pos": "noun"
+  },
+  {
+    "word": "cloud provider",
+    "phonetic": "/ˈklaʊd prəˌvaɪdɚ/",
+    "translation": "công ty cung cấp dịch vụ cloud",
+    "exampleSentence": "Our cloud provider had an outage in one region yesterday.",
+    "exampleTranslation": "Công ty cung cấp cloud của bọn mình hôm qua bị sự cố ở một khu vực.",
+    "pos": "noun"
+  },
+  {
+    "word": "data center",
+    "phonetic": "/ˈdeɪtə ˌsɛntɚ/",
+    "translation": "toà nhà đặt hàng nghìn máy chủ",
+    "exampleSentence": "The new data center is only ten kilometers from our office.",
+    "exampleTranslation": "Trung tâm dữ liệu mới chỉ cách văn phòng bọn mình mười cây số.",
+    "pos": "noun"
+  },
+  {
+    "word": "compute instance",
+    "phonetic": "/kəmˈpjut ˌɪnstəns/",
+    "translation": "một máy chủ ảo thuê trên cloud",
+    "exampleSentence": "Each compute instance costs about thirty dollars a month.",
+    "exampleTranslation": "Mỗi máy chủ ảo thuê trên cloud tốn khoảng ba mươi đô một tháng.",
+    "pos": "noun"
+  },
+  {
+    "word": "container registry",
+    "phonetic": "/kənˈteɪnɚ ˌrɛdʒɪstri/",
+    "translation": "nơi lưu và chia sẻ các container image",
+    "exampleSentence": "The pipeline pushes every image to the container registry.",
+    "exampleTranslation": "Pipeline đẩy mọi image lên nơi lưu các container image.",
+    "pos": "noun"
+  },
+  {
+    "word": "Kubernetes cluster",
+    "phonetic": "/ˌkubɚˈnɛtɪs ˌklʌstɚ/",
+    "translation": "nhóm máy do Kubernetes quản lý",
+    "exampleSentence": "Our staging apps all run in one small Kubernetes cluster.",
+    "exampleTranslation": "Các app staging của bọn mình đều chạy trong một cụm Kubernetes nhỏ.",
+    "pos": "noun"
+  },
+  {
+    "word": "worker node",
+    "phonetic": "/ˈwɝkɚ ˌnoʊd/",
+    "translation": "máy trong cụm dùng để chạy ứng dụng",
+    "exampleSentence": "One worker node ran out of memory and restarted the pods.",
+    "exampleTranslation": "Một máy trong cụm hết bộ nhớ và khởi động lại các pod.",
+    "pos": "noun"
+  },
+  {
+    "word": "cloud bill",
+    "phonetic": "/ˈklaʊd ˌbɪl/",
+    "translation": "hoá đơn thanh toán tiền cloud",
+    "exampleSentence": "Our cloud bill doubled after we enabled the new feature.",
+    "exampleTranslation": "Hoá đơn cloud của bọn mình tăng gấp đôi sau khi bật tính năng mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "billing alert",
+    "phonetic": "/ˈbɪlɪŋ əˌlɝt/",
+    "translation": "cảnh báo khi chi phí vượt mức",
+    "exampleSentence": "I set up a billing alert at five hundred dollars.",
+    "exampleTranslation": "Mình đã đặt một cảnh báo chi phí ở mức năm trăm đô.",
+    "pos": "noun"
+  },
+  {
+    "word": "resource group",
+    "phonetic": "/ˈriˌsɔrs ˌɡrup/",
+    "translation": "nhóm gom các tài nguyên cloud liên quan",
+    "exampleSentence": "Delete the whole resource group when the demo is over.",
+    "exampleTranslation": "Hãy xoá cả nhóm tài nguyên khi buổi demo kết thúc.",
+    "pos": "noun"
+  },
+  {
+    "word": "virtual network",
+    "phonetic": "/ˈvɝtʃuəl ˌnɛtwɝk/",
+    "translation": "mạng riêng ảo trong cloud",
+    "exampleSentence": "The database sits inside a private virtual network.",
+    "exampleTranslation": "Database nằm trong một mạng riêng ảo.",
+    "pos": "noun"
+  },
+  {
+    "word": "disk volume",
+    "phonetic": "/ˈdɪsk ˌvɑljum/",
+    "translation": "ổ đĩa ảo gắn vào máy",
+    "exampleSentence": "We expanded the disk volume because the logs filled it up.",
+    "exampleTranslation": "Bọn mình mở rộng ổ đĩa ảo vì log đã làm đầy nó.",
+    "pos": "noun"
+  },
+  {
+    "word": "backup policy",
+    "phonetic": "/ˈbækˌʌp ˌpɑləsi/",
+    "translation": "quy định sao lưu bao lâu một lần",
+    "exampleSentence": "Our backup policy keeps daily copies for thirty days.",
+    "exampleTranslation": "Quy định sao lưu của bọn mình giữ bản sao hằng ngày trong ba mươi ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "cloud region",
+    "phonetic": "/ˈklaʊd ˌridʒən/",
+    "translation": "khu vực địa lý đặt hạ tầng cloud",
+    "exampleSentence": "Pick a cloud region close to most of your users.",
+    "exampleTranslation": "Hãy chọn khu vực cloud gần phần lớn người dùng của bạn.",
+    "pos": "noun"
+  },
+  {
+    "word": "serverless function",
+    "phonetic": "/ˈsɝvɚləs ˌfʌŋkʃən/",
+    "translation": "hàm chạy mà không quản lý server",
+    "exampleSentence": "Image resizing for user avatars runs in a serverless function.",
+    "exampleTranslation": "Việc đổi kích thước ảnh chạy trong một hàm không cần quản lý server.",
+    "pos": "noun"
+  },
+  {
+    "word": "usage quota",
+    "phonetic": "/ˈjusɪdʒ ˌkwoʊtə/",
+    "translation": "hạn mức sử dụng tối đa",
+    "exampleSentence": "We reached our usage quota for the email service.",
+    "exampleTranslation": "Bọn mình đã chạm hạn mức sử dụng của dịch vụ email.",
+    "pos": "noun"
+  },
+  {
+    "word": "capacity planning",
+    "phonetic": "/kəˈpæsəti ˌplænɪŋ/",
+    "translation": "tính trước cần bao nhiêu tài nguyên",
+    "exampleSentence": "Capacity planning showed we need more servers before December.",
+    "exampleTranslation": "Việc tính trước tài nguyên cho thấy cần thêm máy chủ trước tháng Mười Hai.",
+    "pos": "noun"
+  },
+  {
+    "word": "access token",
+    "phonetic": "/ˈæksɛs ˌtoʊkən/",
+    "translation": "token cấp quyền gọi API",
+    "exampleSentence": "The access token expires after fifteen minutes, so the client must refresh it.",
+    "exampleTranslation": "Token cấp quyền hết hạn sau mười lăm phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "refresh token",
+    "phonetic": "/rɪˈfrɛʃ ˌtoʊkən/",
+    "translation": "token để lấy token truy cập mới",
+    "exampleSentence": "The app uses a refresh token to stay logged in.",
+    "exampleTranslation": "App dùng token làm mới để giữ trạng thái đăng nhập.",
+    "pos": "noun"
+  },
+  {
+    "word": "security patch",
+    "phonetic": "/sɪˈkjʊrəti ˌpætʃ/",
+    "translation": "bản vá lỗ hổng bảo mật",
+    "exampleSentence": "Please install the latest security patch on all servers.",
+    "exampleTranslation": "Hãy cài bản vá bảo mật mới nhất trên mọi máy chủ.",
+    "pos": "noun"
+  },
+  {
+    "word": "attack surface",
+    "phonetic": "/əˈtæk ˌsɝfɪs/",
+    "translation": "các điểm có thể bị tấn công",
+    "exampleSentence": "Removing unused endpoints from the public API reduces our attack surface.",
+    "exampleTranslation": "Gỡ các endpoint không dùng giúp thu nhỏ các điểm có thể bị tấn công.",
+    "pos": "noun"
+  },
+  {
+    "word": "threat model",
+    "phonetic": "/ˈθrɛt ˌmɑdəl/",
+    "translation": "bản phân tích các mối đe doạ",
+    "exampleSentence": "We wrote a threat model before building the payment feature.",
+    "exampleTranslation": "Bọn mình viết bản phân tích mối đe doạ trước khi làm tính năng thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "access control",
+    "phonetic": "/ˈæksɛs kənˌtroʊl/",
+    "translation": "cơ chế quyết định ai được làm gì",
+    "exampleSentence": "Strong access control keeps interns away from production data.",
+    "exampleTranslation": "Cơ chế phân quyền chặt chẽ giữ thực tập sinh xa dữ liệu production.",
+    "pos": "noun"
+  },
+  {
+    "word": "password hash",
+    "phonetic": "/ˈpæsˌwɝd ˌhæʃ/",
+    "translation": "chuỗi băm thay cho mật khẩu thật",
+    "exampleSentence": "We store only a password hash, never the real password.",
+    "exampleTranslation": "Bọn mình chỉ lưu chuỗi băm của mật khẩu, không bao giờ lưu mật khẩu thật.",
+    "pos": "noun"
+  },
+  {
+    "word": "SSL certificate",
+    "phonetic": "/ˌɛs ɛs ˈɛl sɚˌtɪfɪkət/",
+    "translation": "chứng chỉ giúp trang web dùng HTTPS",
+    "exampleSentence": "Our SSL certificate expires next week, so we must renew it.",
+    "exampleTranslation": "Chứng chỉ SSL của bọn mình hết hạn vào tuần sau nên phải gia hạn.",
+    "pos": "noun"
+  },
+  {
+    "word": "encryption key",
+    "phonetic": "/ɪnˈkrɪpʃən ˌki/",
+    "translation": "khoá dùng để mã hoá và giải mã",
+    "exampleSentence": "Please rotate the encryption key for the backups every ninety days.",
+    "exampleTranslation": "Hãy đổi khoá mã hoá sau mỗi chín mươi ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "secrets manager",
+    "phonetic": "/ˈsikrəts ˌmænɪdʒɚ/",
+    "translation": "nơi lưu mật khẩu và khoá an toàn",
+    "exampleSentence": "All credentials are kept in a secrets manager.",
+    "exampleTranslation": "Mọi thông tin đăng nhập được giữ trong một dịch vụ lưu giữ bí mật.",
+    "pos": "noun"
+  },
+  {
+    "word": "audit log",
+    "phonetic": "/ˈɔdɪt ˌlɔɡ/",
+    "translation": "nhật ký ghi ai đã làm gì",
+    "exampleSentence": "The audit log shows who deleted the production database.",
+    "exampleTranslation": "Nhật ký ghi hành động cho thấy ai đã xoá database production.",
+    "pos": "noun"
+  },
+  {
+    "word": "login attempt",
+    "phonetic": "/ˈlɔɡɪn əˌtɛmpt/",
+    "translation": "một lần thử đăng nhập",
+    "exampleSentence": "The system blocks an account after five failed login attempts.",
+    "exampleTranslation": "Hệ thống khoá tài khoản sau năm lần thử đăng nhập thất bại.",
+    "pos": "noun"
+  },
+  {
+    "word": "brute force attack",
+    "phonetic": "/ˈbrut fɔrs əˌtæk/",
+    "translation": "tấn công thử liên tục mọi mật khẩu",
+    "exampleSentence": "Rate limiting helps stop a brute force attack on the login page.",
+    "exampleTranslation": "Giới hạn số request giúp chặn kiểu tấn công thử mật khẩu ở trang đăng nhập.",
+    "pos": "noun"
+  },
+  {
+    "word": "phishing email",
+    "phonetic": "/ˈfɪʃɪŋ ˌimeɪl/",
+    "translation": "email giả mạo để lừa lấy thông tin",
+    "exampleSentence": "Several employees reported a phishing email this morning.",
+    "exampleTranslation": "Sáng nay một vài nhân viên báo có một email lừa đảo.",
+    "pos": "noun"
+  },
+  {
+    "word": "session cookie",
+    "phonetic": "/ˈsɛʃən ˌkʊki/",
+    "translation": "cookie giữ trạng thái đăng nhập",
+    "exampleSentence": "The session cookie is marked as secure and HTTP only.",
+    "exampleTranslation": "Cookie giữ trạng thái đăng nhập được đặt chế độ bảo mật và chỉ dùng cho HTTP.",
+    "pos": "noun"
+  },
+  {
+    "word": "penetration test",
+    "phonetic": "/ˌpɛnəˈtreɪʃən ˌtɛst/",
+    "translation": "thử xâm nhập để tìm lỗ hổng",
+    "exampleSentence": "An outside firm will run a penetration test next month.",
+    "exampleTranslation": "Một công ty bên ngoài sẽ làm bài thử xâm nhập vào tháng sau.",
+    "pos": "noun"
+  },
+  {
+    "word": "data breach",
+    "phonetic": "/ˈdeɪtə ˌbritʃ/",
+    "translation": "vụ dữ liệu bị lộ ra ngoài",
+    "exampleSentence": "A data breach can cost a company its customers' trust.",
+    "exampleTranslation": "Một vụ dữ liệu bị lộ có thể làm công ty mất lòng tin của khách hàng.",
+    "pos": "noun"
+  },
+  {
+    "word": "two-factor authentication",
+    "phonetic": "/ˌtu ˈfæktɚ ɔˌθɛntɪˈkeɪʃən/",
+    "translation": "xác thực bằng hai bước độc lập",
+    "exampleSentence": "We require two-factor authentication for every admin account.",
+    "exampleTranslation": "Bọn mình yêu cầu xác thực hai bước cho mọi tài khoản admin.",
+    "pos": "noun"
+  },
+  {
+    "word": "privilege escalation",
+    "phonetic": "/ˈprɪvəlɪdʒ ɛskəˌleɪʃən/",
+    "translation": "chiếm thêm quyền cao hơn mức được cấp",
+    "exampleSentence": "The bug allowed privilege escalation from a normal user to admin.",
+    "exampleTranslation": "Lỗi này cho phép chiếm quyền cao hơn, từ người dùng thường lên admin.",
+    "pos": "noun"
+  },
+  {
+    "word": "vulnerability scan",
+    "phonetic": "/ˌvʌlnərəˈbɪləti ˌskæn/",
+    "translation": "quét tự động tìm lỗ hổng",
+    "exampleSentence": "The weekly vulnerability scan found three outdated libraries.",
+    "exampleTranslation": "Đợt quét lỗ hổng hằng tuần tìm thấy ba thư viện cũ.",
+    "pos": "noun"
+  },
+  {
+    "word": "response time",
+    "phonetic": "/rɪˈspɑns ˌtaɪm/",
+    "translation": "thời gian phản hồi",
+    "exampleSentence": "The average response time dropped from two seconds to three hundred milliseconds.",
+    "exampleTranslation": "Thời gian phản hồi trung bình giảm từ hai giây xuống ba trăm mili giây.",
+    "pos": "noun"
+  },
+  {
+    "word": "page load time",
+    "phonetic": "/ˈpeɪdʒ loʊd ˌtaɪm/",
+    "translation": "thời gian tải trang",
+    "exampleSentence": "Marketing complained that the page load time on mobile was far too slow.",
+    "exampleTranslation": "Bên marketing phàn nàn là thời gian tải trang trên di động chậm quá.",
+    "pos": "noun"
+  },
+  {
+    "word": "memory leak",
+    "phonetic": "/ˈmɛməri ˌlik/",
+    "translation": "rò rỉ bộ nhớ",
+    "exampleSentence": "Our service restarts every night because of a memory leak in the worker.",
+    "exampleTranslation": "Service của bọn mình khởi động lại mỗi đêm vì có rò rỉ bộ nhớ trong worker.",
+    "pos": "noun"
+  },
+  {
+    "word": "performance bottleneck",
+    "phonetic": "/pɚˈfɔrməns ˈbɑtəlˌnɛk/",
+    "translation": "điểm nghẽn làm chậm hệ thống",
+    "exampleSentence": "Profiling showed that the image resizer was the main performance bottleneck.",
+    "exampleTranslation": "Kết quả profiling cho thấy bộ resize ảnh là điểm nghẽn chính làm chậm hệ thống.",
+    "pos": "noun"
+  },
+  {
+    "word": "cold start",
+    "phonetic": "/ˈkoʊld ˌstɑrt/",
+    "translation": "lần khởi động nguội chậm",
+    "exampleSentence": "Users who send the first request hit a cold start that takes five seconds.",
+    "exampleTranslation": "Người dùng gửi request đầu tiên sẽ gặp lần khởi động nguội mất năm giây.",
+    "pos": "noun"
+  },
+  {
+    "word": "cache hit rate",
+    "phonetic": "/ˈkæʃ ˈhɪt ˌreɪt/",
+    "translation": "tỉ lệ trúng cache",
+    "exampleSentence": "After the change, our cache hit rate went up to ninety-five percent.",
+    "exampleTranslation": "Sau thay đổi này, tỉ lệ trúng cache của bọn mình tăng lên chín mươi lăm phần trăm.",
+    "pos": "noun"
+  },
+  {
+    "word": "traffic spike",
+    "phonetic": "/ˈtræfɪk ˌspaɪk/",
+    "translation": "lượng truy cập tăng vọt",
+    "exampleSentence": "We scaled out early because a traffic spike was expected after the campaign.",
+    "exampleTranslation": "Bọn mình mở rộng sớm vì dự kiến lượng truy cập sẽ tăng vọt sau chiến dịch.",
+    "pos": "noun"
+  },
+  {
+    "word": "peak load",
+    "phonetic": "/ˈpik ˌloʊd/",
+    "translation": "tải cao điểm",
+    "exampleSentence": "The system handled peak load on the sale day without a single timeout.",
+    "exampleTranslation": "Hệ thống chịu được tải cao điểm vào ngày sale mà không bị timeout lần nào.",
+    "pos": "noun"
+  },
+  {
+    "word": "latency budget",
+    "phonetic": "/ˈleɪtənsi ˌbʌdʒɪt/",
+    "translation": "ngân sách độ trễ cho phép",
+    "exampleSentence": "Each service gets only fifty milliseconds of our total latency budget.",
+    "exampleTranslation": "Mỗi service chỉ được dùng năm mươi mili giây trong tổng ngân sách độ trễ của bọn mình.",
+    "pos": "noun"
+  },
+  {
+    "word": "throughput limit",
+    "phonetic": "/ˈθruˌpʊt ˌlɪmɪt/",
+    "translation": "giới hạn thông lượng xử lý",
+    "exampleSentence": "We hit the throughput limit of the single worker around noon yesterday.",
+    "exampleTranslation": "Bọn mình chạm giới hạn thông lượng của worker đơn vào khoảng trưa hôm qua.",
+    "pos": "noun"
+  },
+  {
+    "word": "CPU usage",
+    "phonetic": "/ˌsi pi ˈju ˌjusɪdʒ/",
+    "translation": "mức sử dụng CPU",
+    "exampleSentence": "I noticed that CPU usage stays above eighty percent whenever the export job runs.",
+    "exampleTranslation": "Mình để ý mức sử dụng CPU luôn trên tám mươi phần trăm mỗi khi job export chạy.",
+    "pos": "noun"
+  },
+  {
+    "word": "performance regression",
+    "phonetic": "/pɚˈfɔrməns rɪˌɡrɛʃən/",
+    "translation": "hiệu năng tụt đi sau thay đổi",
+    "exampleSentence": "The latest release introduced a performance regression that made search twice as slow.",
+    "exampleTranslation": "Bản phát hành mới gây ra tình trạng hiệu năng tụt đi, khiến tìm kiếm chậm gấp đôi.",
+    "pos": "noun"
+  },
+  {
+    "word": "startup time",
+    "phonetic": "/ˈstɑrtəp ˌtaɪm/",
+    "translation": "thời gian khởi động ứng dụng",
+    "exampleSentence": "Lazy loading cut the app's startup time by about forty percent.",
+    "exampleTranslation": "Lazy loading đã cắt giảm khoảng bốn mươi phần trăm thời gian khởi động ứng dụng.",
+    "pos": "noun"
+  },
+  {
+    "word": "bundle size",
+    "phonetic": "/ˈbʌndəl ˌsaɪz/",
+    "translation": "kích thước gói JavaScript",
+    "exampleSentence": "Please check the bundle size before you add another charting library.",
+    "exampleTranslation": "Hãy kiểm tra kích thước gói JavaScript trước khi thêm một thư viện biểu đồ nữa.",
+    "pos": "noun"
+  },
+  {
+    "word": "memory footprint",
+    "phonetic": "/ˈmɛməri ˌfʊtprɪnt/",
+    "translation": "dung lượng bộ nhớ chiếm dụng",
+    "exampleSentence": "We need to reduce the memory footprint so the app fits on smaller instances.",
+    "exampleTranslation": "Cần giảm dung lượng bộ nhớ chiếm dụng để ứng dụng chạy vừa trên instance nhỏ hơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "scaling limit",
+    "phonetic": "/ˈskeɪlɪŋ ˌlɪmɪt/",
+    "translation": "giới hạn khả năng mở rộng",
+    "exampleSentence": "Nobody knows the real scaling limit of this design until we try it.",
+    "exampleTranslation": "Không ai biết giới hạn khả năng mở rộng thật của thiết kế này cho đến khi thử.",
+    "pos": "noun"
+  },
+  {
+    "word": "hot path",
+    "phonetic": "/ˈhɑt ˌpæθ/",
+    "translation": "đoạn code chạy rất thường xuyên",
+    "exampleSentence": "Avoid logging inside the hot path because it runs millions of times per day.",
+    "exampleTranslation": "Đừng ghi log trong đoạn code chạy thường xuyên này vì nó chạy hàng triệu lần mỗi ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "baseline metric",
+    "phonetic": "/ˈbeɪslaɪn ˌmɛtrɪk/",
+    "translation": "chỉ số gốc để so sánh",
+    "exampleSentence": "Let's record a baseline metric first, then compare it after the refactor.",
+    "exampleTranslation": "Mình ghi lại chỉ số gốc trước, rồi so sánh với nó sau khi refactor.",
+    "pos": "noun"
+  },
+  {
+    "word": "performance budget",
+    "phonetic": "/pɚˈfɔrməns ˌbʌdʒɪt/",
+    "translation": "ngưỡng hiệu năng tối đa cho phép",
+    "exampleSentence": "Our performance budget says the home page must stay under one megabyte.",
+    "exampleTranslation": "Ngưỡng hiệu năng tối đa của bọn mình quy định trang chủ phải nhẹ hơn một megabyte.",
+    "pos": "noun"
+  },
+  {
+    "word": "bandwidth cap",
+    "phonetic": "/ˈbændˌwɪdθ ˈkæp/",
+    "translation": "trần băng thông",
+    "exampleSentence": "The hosting plan has a bandwidth cap of one terabyte.",
+    "exampleTranslation": "Gói hosting có trần băng thông là một terabyte.",
+    "pos": "noun"
+  },
+  {
+    "word": "sprint goal",
+    "phonetic": "/ˈsprɪnt ˌɡoʊl/",
+    "translation": "mục tiêu chính của sprint",
+    "exampleSentence": "Our sprint goal is to ship the new checkout flow by Friday.",
+    "exampleTranslation": "Mục tiêu chính của sprint này là đưa luồng thanh toán mới lên trước thứ Sáu.",
+    "pos": "noun"
+  },
+  {
+    "word": "sprint planning",
+    "phonetic": "/ˈsprɪnt ˌplænɪŋ/",
+    "translation": "buổi lập kế hoạch sprint",
+    "exampleSentence": "We'll pick the tickets for the next two weeks during sprint planning tomorrow.",
+    "exampleTranslation": "Bọn mình sẽ chọn các ticket cho hai tuần tới trong buổi lập kế hoạch sprint ngày mai.",
+    "pos": "noun"
+  },
+  {
+    "word": "backlog grooming",
+    "phonetic": "/ˈbæklɔɡ ˌɡrumɪŋ/",
+    "translation": "buổi làm rõ và sắp xếp backlog",
+    "exampleSentence": "Let's clarify that ticket in backlog grooming instead of guessing now.",
+    "exampleTranslation": "Mình làm rõ ticket đó trong buổi làm rõ và sắp xếp backlog thay vì đoán bây giờ.",
+    "pos": "noun"
+  },
+  {
+    "word": "story point",
+    "phonetic": "/ˈstɔri ˌpɔɪnt/",
+    "translation": "điểm ước lượng độ lớn công việc",
+    "exampleSentence": "I'd give this task five story points because the API is still unclear.",
+    "exampleTranslation": "Mình sẽ cho task này năm điểm ước lượng vì API vẫn chưa rõ ràng.",
+    "pos": "noun"
+  },
+  {
+    "word": "stand-up meeting",
+    "phonetic": "/ˈstænd ʌp ˌmitɪŋ/",
+    "translation": "họp đứng ngắn hằng ngày",
+    "exampleSentence": "The stand-up meeting starts at nine thirty, so please keep your update short.",
+    "exampleTranslation": "Họp đứng ngắn hằng ngày bắt đầu lúc chín giờ rưỡi, nên báo cáo gọn thôi nhé.",
+    "pos": "noun"
+  },
+  {
+    "word": "sprint review",
+    "phonetic": "/ˈsprɪnt rɪˌvju/",
+    "translation": "buổi demo kết quả cuối sprint",
+    "exampleSentence": "The client joined the sprint review and gave positive feedback on the dashboard.",
+    "exampleTranslation": "Khách hàng tham gia buổi demo kết quả cuối sprint và khen bảng điều khiển.",
+    "pos": "noun"
+  },
+  {
+    "word": "sprint retro",
+    "phonetic": "/ˈsprɪnt ˌrɛtroʊ/",
+    "translation": "buổi nhìn lại cách làm việc của sprint",
+    "exampleSentence": "In the sprint retro, we agreed to stop adding tickets in the middle of the sprint.",
+    "exampleTranslation": "Trong buổi nhìn lại cách làm việc, bọn mình thống nhất không thêm ticket giữa chừng sprint.",
+    "pos": "noun"
+  },
+  {
+    "word": "acceptance criteria",
+    "phonetic": "/əkˈsɛptəns kraɪˌtɪriə/",
+    "translation": "tiêu chí nghiệm thu",
+    "exampleSentence": "The ticket has no acceptance criteria, so nobody knows when it counts as done.",
+    "exampleTranslation": "Ticket này không có tiêu chí nghiệm thu nên không ai biết khi nào xem là xong.",
+    "pos": "noun"
+  },
+  {
+    "word": "burndown chart",
+    "phonetic": "/ˈbɜrndaʊn ˌtʃɑrt/",
+    "translation": "biểu đồ khối lượng việc còn lại",
+    "exampleSentence": "The burndown chart shows we're behind schedule because of the late design changes.",
+    "exampleTranslation": "Biểu đồ khối lượng việc còn lại cho thấy bọn mình trễ tiến độ vì đổi thiết kế muộn.",
+    "pos": "noun"
+  },
+  {
+    "word": "team velocity",
+    "phonetic": "/ˈtim vəˌlɑsɪti/",
+    "translation": "tốc độ làm việc trung bình của nhóm",
+    "exampleSentence": "Our team velocity is about thirty points per sprint, so don't overcommit.",
+    "exampleTranslation": "Tốc độ làm việc trung bình của nhóm khoảng ba mươi điểm mỗi sprint, nên đừng nhận quá nhiều.",
+    "pos": "noun"
+  },
+  {
+    "word": "kanban board",
+    "phonetic": "/ˈkɑnbɑn ˌbɔrd/",
+    "translation": "bảng theo dõi công việc theo cột",
+    "exampleSentence": "Please move your card on the kanban board when you start reviewing it.",
+    "exampleTranslation": "Hãy kéo thẻ của bạn trên bảng theo dõi công việc khi bắt đầu review.",
+    "pos": "noun"
+  },
+  {
+    "word": "work item",
+    "phonetic": "/ˈwɜrk ˌaɪtəm/",
+    "translation": "hạng mục công việc",
+    "exampleSentence": "Each work item should be small enough to finish within two days.",
+    "exampleTranslation": "Mỗi hạng mục công việc nên đủ nhỏ để làm xong trong hai ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "scope creep",
+    "phonetic": "/ˈskoʊp ˌkrip/",
+    "translation": "phạm vi dự án phình dần",
+    "exampleSentence": "The client keeps adding small requests, and that's classic scope creep.",
+    "exampleTranslation": "Khách cứ thêm các yêu cầu nhỏ, đó đúng là phạm vi dự án phình dần.",
+    "pos": "noun"
+  },
+  {
+    "word": "change request",
+    "phonetic": "/ˈtʃeɪndʒ rɪˌkwɛst/",
+    "translation": "yêu cầu thay đổi chính thức",
+    "exampleSentence": "Any new report needs a change request approved by the product owner.",
+    "exampleTranslation": "Mọi báo cáo mới đều cần một yêu cầu thay đổi chính thức được chủ sản phẩm duyệt.",
+    "pos": "noun"
+  },
+  {
+    "word": "sprint backlog",
+    "phonetic": "/ˈsprɪnt ˌbæklɔɡ/",
+    "translation": "danh sách việc đã chọn cho sprint",
+    "exampleSentence": "I added the login bug to the sprint backlog after talking to support.",
+    "exampleTranslation": "Mình đã thêm lỗi đăng nhập vào danh sách việc của sprint sau khi nói chuyện với bên hỗ trợ.",
+    "pos": "noun"
+  },
+  {
+    "word": "product backlog",
+    "phonetic": "/ˈprɑdəkt ˌbæklɔɡ/",
+    "translation": "danh sách toàn bộ yêu cầu sản phẩm",
+    "exampleSentence": "The idea is good, but it'll sit in the product backlog for a while.",
+    "exampleTranslation": "Ý tưởng hay đấy, nhưng nó sẽ nằm trong danh sách toàn bộ yêu cầu sản phẩm một thời gian.",
+    "pos": "noun"
+  },
+  {
+    "word": "spike ticket",
+    "phonetic": "/ˈspaɪk ˌtɪkɪt/",
+    "translation": "ticket dành thời gian ngắn để nghiên cứu",
+    "exampleSentence": "I created a spike ticket to investigate whether the new library supports our use case.",
+    "exampleTranslation": "Mình tạo một ticket nghiên cứu ngắn để xem thư viện mới có hỗ trợ trường hợp của mình không.",
+    "pos": "noun"
+  },
+  {
+    "word": "planning poker",
+    "phonetic": "/ˈplænɪŋ ˌpoʊkɚ/",
+    "translation": "trò chơi bài để cả nhóm ước lượng",
+    "exampleSentence": "We used planning poker so that nobody is influenced by the senior's estimate.",
+    "exampleTranslation": "Bọn mình dùng trò chơi bài để ước lượng nên không ai bị ảnh hưởng bởi con số của người senior.",
+    "pos": "noun"
+  },
+  {
+    "word": "working agreement",
+    "phonetic": "/ˈwɜrkɪŋ əˌɡrimənt/",
+    "translation": "thỏa thuận cách làm việc chung của nhóm",
+    "exampleSentence": "Our working agreement says every pull request gets a review within one day.",
+    "exampleTranslation": "Thỏa thuận cách làm việc chung của nhóm quy định mọi pull request được review trong một ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "daily scrum",
+    "phonetic": "/ˈdeɪli ˈskrʌm/",
+    "translation": "buổi scrum hằng ngày",
+    "exampleSentence": "Our daily scrum starts at nine thirty sharp.",
+    "exampleTranslation": "Buổi scrum hằng ngày của bọn mình bắt đầu đúng chín giờ rưỡi.",
+    "pos": "noun"
+  },
+  {
+    "word": "user story",
+    "phonetic": "/ˈjuzɚ ˌstɔri/",
+    "translation": "yêu cầu viết theo góc nhìn người dùng",
+    "exampleSentence": "Each user story should explain who needs the feature and why.",
+    "exampleTranslation": "Mỗi mô tả yêu cầu từ góc nhìn người dùng nên nói rõ ai cần tính năng và vì sao.",
+    "pos": "noun"
+  },
+  {
+    "word": "use case",
+    "phonetic": "/ˈjus ˌkeɪs/",
+    "translation": "tình huống sử dụng cụ thể",
+    "exampleSentence": "Can you share a real use case so we understand how customers use this?",
+    "exampleTranslation": "Bạn chia sẻ một tình huống sử dụng thật được không, để bọn mình hiểu khách dùng thế nào?",
+    "pos": "noun"
+  },
+  {
+    "word": "pain point",
+    "phonetic": "/ˈpeɪn ˌpɔɪnt/",
+    "translation": "điểm gây khó chịu cho người dùng",
+    "exampleSentence": "Slow onboarding is the biggest pain point in our customer interviews.",
+    "exampleTranslation": "Onboarding chậm là điểm gây khó chịu lớn nhất trong các buổi phỏng vấn khách hàng.",
+    "pos": "noun"
+  },
+  {
+    "word": "product roadmap",
+    "phonetic": "/ˈprɑdəkt ˌroʊdmæp/",
+    "translation": "lộ trình phát triển sản phẩm",
+    "exampleSentence": "The mobile app isn't on the product roadmap until next year.",
+    "exampleTranslation": "Ứng dụng di động chưa có trong lộ trình phát triển sản phẩm cho đến năm sau.",
+    "pos": "noun"
+  },
+  {
+    "word": "business case",
+    "phonetic": "/ˈbɪznɪs ˌkeɪs/",
+    "translation": "luận chứng về lợi ích kinh doanh",
+    "exampleSentence": "We need a solid business case before the board approves the new budget.",
+    "exampleTranslation": "Cần có luận chứng về lợi ích kinh doanh vững chắc trước khi ban lãnh đạo duyệt ngân sách mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "value proposition",
+    "phonetic": "/ˈvælju ˌprɑpəˈzɪʃən/",
+    "translation": "giá trị cốt lõi sản phẩm mang lại",
+    "exampleSentence": "Our value proposition is simple: setup in five minutes without a developer.",
+    "exampleTranslation": "Giá trị cốt lõi sản phẩm hứa mang lại rất đơn giản: cài đặt trong năm phút, không cần lập trình viên.",
+    "pos": "noun"
+  },
+  {
+    "word": "market share",
+    "phonetic": "/ˈmɑrkɪt ˌʃɛr/",
+    "translation": "thị phần",
+    "exampleSentence": "Our market share in Southeast Asia grew by three percent last quarter.",
+    "exampleTranslation": "Thị phần của bọn mình ở Đông Nam Á tăng ba phần trăm trong quý trước.",
+    "pos": "noun"
+  },
+  {
+    "word": "churn rate",
+    "phonetic": "/ˈtʃɜrn ˌreɪt/",
+    "translation": "tỉ lệ khách hàng ngừng sử dụng",
+    "exampleSentence": "The churn rate went down after we fixed the billing page.",
+    "exampleTranslation": "Tỉ lệ khách hàng ngừng sử dụng giảm xuống sau khi bọn mình sửa trang thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "conversion rate",
+    "phonetic": "/kənˈvɜrʒən ˌreɪt/",
+    "translation": "tỉ lệ người dùng làm hành động mong muốn",
+    "exampleSentence": "The new signup form improved our conversion rate by almost ten percent.",
+    "exampleTranslation": "Form đăng ký mới đã tăng tỉ lệ người dùng thực hiện hành động mong muốn gần mười phần trăm.",
+    "pos": "noun"
+  },
+  {
+    "word": "revenue stream",
+    "phonetic": "/ˈrɛvənu ˌstrim/",
+    "translation": "nguồn doanh thu",
+    "exampleSentence": "Paid plugins could become a new revenue stream for the platform.",
+    "exampleTranslation": "Các plugin trả phí có thể trở thành một nguồn doanh thu mới cho nền tảng.",
+    "pos": "noun"
+  },
+  {
+    "word": "pricing model",
+    "phonetic": "/ˈpraɪsɪŋ ˌmɑdəl/",
+    "translation": "mô hình định giá",
+    "exampleSentence": "Moving to a usage-based pricing model will affect how we track billing data.",
+    "exampleTranslation": "Chuyển sang mô hình định giá theo mức dùng sẽ ảnh hưởng cách bọn mình theo dõi dữ liệu thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "customer segment",
+    "phonetic": "/ˈkʌstəmɚ ˌsɛɡmənt/",
+    "translation": "nhóm khách hàng có đặc điểm chung",
+    "exampleSentence": "Small agencies are our fastest-growing customer segment this year.",
+    "exampleTranslation": "Các agency nhỏ là nhóm khách hàng có đặc điểm chung tăng nhanh nhất của bọn mình năm nay.",
+    "pos": "noun"
+  },
+  {
+    "word": "user feedback",
+    "phonetic": "/ˈjuzɚ ˌfidbæk/",
+    "translation": "ý kiến phản hồi của người dùng",
+    "exampleSentence": "Most of the user feedback mentions that the export button is hard to find.",
+    "exampleTranslation": "Phần lớn ý kiến phản hồi của người dùng nói rằng nút export khó tìm.",
+    "pos": "noun"
+  },
+  {
+    "word": "success metric",
+    "phonetic": "/səkˈsɛs ˈmɛtrɪk/",
+    "translation": "chỉ số đo mức độ thành công",
+    "exampleSentence": "What's the success metric for this feature, and who will track it?",
+    "exampleTranslation": "Chỉ số đo mức độ thành công của tính năng này là gì, và ai sẽ theo dõi nó?",
+    "pos": "noun"
+  },
+  {
+    "word": "launch date",
+    "phonetic": "/ˈlɔntʃ ˌdeɪt/",
+    "translation": "ngày ra mắt sản phẩm",
+    "exampleSentence": "Sales has already promised a launch date to the customer, which is risky.",
+    "exampleTranslation": "Bên sales đã hứa ngày ra mắt sản phẩm với khách hàng, và điều đó khá rủi ro.",
+    "pos": "noun"
+  },
+  {
+    "word": "customer journey",
+    "phonetic": "/ˈkʌstəmɚ ˌdʒɜrni/",
+    "translation": "hành trình trải nghiệm của khách hàng",
+    "exampleSentence": "We mapped the whole customer journey and found three steps where people give up.",
+    "exampleTranslation": "Bọn mình vẽ toàn bộ hành trình trải nghiệm của khách hàng và thấy ba bước người ta bỏ cuộc.",
+    "pos": "noun"
+  },
+  {
+    "word": "profit margin",
+    "phonetic": "/ˈprɑfɪt ˌmɑrdʒɪn/",
+    "translation": "biên lợi nhuận",
+    "exampleSentence": "Cloud costs are shrinking our profit margin on the free plan.",
+    "exampleTranslation": "Chi phí cloud đang làm giảm biên lợi nhuận của gói miễn phí.",
+    "pos": "noun"
+  },
+  {
+    "word": "support contract",
+    "phonetic": "/səˈpɔrt ˌkɑntrækt/",
+    "translation": "hợp đồng hỗ trợ kỹ thuật",
+    "exampleSentence": "Enterprise customers with a support contract get a reply within one hour.",
+    "exampleTranslation": "Khách doanh nghiệp có hợp đồng hỗ trợ kỹ thuật sẽ được trả lời trong vòng một giờ.",
+    "pos": "noun"
+  },
+  {
+    "word": "sales pipeline",
+    "phonetic": "/ˈseɪlz ˌpaɪpˌlaɪn/",
+    "translation": "danh sách các thương vụ đang theo đuổi",
+    "exampleSentence": "The sales pipeline looks healthy, but few deals are close to signing.",
+    "exampleTranslation": "Danh sách các thương vụ đang theo đuổi trông ổn, nhưng ít thương vụ sắp ký.",
+    "pos": "noun"
+  },
+  {
+    "word": "feature request",
+    "phonetic": "/ˈfitʃɚ rɪˌkwɛst/",
+    "translation": "yêu cầu thêm tính năng từ người dùng",
+    "exampleSentence": "Dark mode is the most upvoted feature request on our public board.",
+    "exampleTranslation": "Chế độ tối là yêu cầu thêm tính năng được bình chọn nhiều nhất trên bảng công khai của bọn mình.",
+    "pos": "noun"
+  },
+  {
+    "word": "product owner",
+    "phonetic": "/ˈprɑdəkt ˌoʊnɚ/",
+    "translation": "người quyết định ưu tiên của sản phẩm",
+    "exampleSentence": "Ask the product owner which ticket matters more before you start.",
+    "exampleTranslation": "Hãy hỏi người quyết định ưu tiên của sản phẩm xem ticket nào quan trọng hơn trước khi bắt đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "scrum master",
+    "phonetic": "/ˈskrʌm ˌmæstɚ/",
+    "translation": "người hỗ trợ nhóm theo quy trình scrum",
+    "exampleSentence": "Our scrum master noticed that the stand-ups were getting too long.",
+    "exampleTranslation": "Người hỗ trợ nhóm theo quy trình scrum nhận thấy các buổi stand-up đang quá dài.",
+    "pos": "noun"
+  },
+  {
+    "word": "tech lead",
+    "phonetic": "/ˈtɛk ˌlid/",
+    "translation": "trưởng nhóm phụ trách quyết định kỹ thuật",
+    "exampleSentence": "The tech lead approved the new folder structure after a short discussion.",
+    "exampleTranslation": "Trưởng nhóm phụ trách quyết định kỹ thuật đã duyệt cấu trúc thư mục mới sau cuộc thảo luận ngắn.",
+    "pos": "noun"
+  },
+  {
+    "word": "engineering manager",
+    "phonetic": "/ˌɛndʒəˈnɪrɪŋ ˌmænɪdʒɚ/",
+    "translation": "quản lý con người của nhóm kỹ sư",
+    "exampleSentence": "My engineering manager set up a one-on-one to discuss my career goals.",
+    "exampleTranslation": "Quản lý phụ trách con người của nhóm kỹ sư xếp một buổi một-một để nói về mục tiêu nghề nghiệp của mình.",
+    "pos": "noun"
+  },
+  {
+    "word": "project manager",
+    "phonetic": "/ˈprɑdʒɛkt ˌmænɪdʒɚ/",
+    "translation": "quản lý dự án",
+    "exampleSentence": "The project manager is updating the timeline because the vendor is late.",
+    "exampleTranslation": "Quản lý dự án đang cập nhật lại tiến độ vì bên nhà cung cấp trễ hẹn.",
+    "pos": "noun"
+  },
+  {
+    "word": "business analyst",
+    "phonetic": "/ˈbɪznɪs ˌænəlɪst/",
+    "translation": "người phân tích yêu cầu nghiệp vụ",
+    "exampleSentence": "Our business analyst wrote down every rule of the refund process.",
+    "exampleTranslation": "Người phân tích yêu cầu nghiệp vụ của bọn mình đã ghi lại mọi quy tắc của quy trình hoàn tiền.",
+    "pos": "noun"
+  },
+  {
+    "word": "bus factor",
+    "phonetic": "/ˈbʌs ˌfæktɚ/",
+    "translation": "số người nghỉ thì dự án đổ vỡ",
+    "exampleSentence": "Our bus factor is one, because only one person understands the billing code.",
+    "exampleTranslation": "Bus factor của bọn mình là một vì chỉ có một người hiểu code thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "core team",
+    "phonetic": "/ˈkɔr ˌtim/",
+    "translation": "nhóm nòng cốt",
+    "exampleSentence": "Only the core team has access to the production database.",
+    "exampleTranslation": "Chỉ nhóm nòng cốt mới có quyền truy cập database production.",
+    "pos": "noun"
+  },
+  {
+    "word": "support engineer",
+    "phonetic": "/səˈpɔrt ˌɛndʒəˈnɪr/",
+    "translation": "kỹ sư xử lý hỗ trợ khách",
+    "exampleSentence": "A support engineer reproduced the bug and attached the logs to the ticket.",
+    "exampleTranslation": "Một kỹ sư xử lý yêu cầu hỗ trợ khách đã tái hiện lỗi và đính kèm log vào ticket.",
+    "pos": "noun"
+  },
+  {
+    "word": "backend developer",
+    "phonetic": "/ˈbækɛnd dɪˌvɛləpɚ/",
+    "translation": "lập trình viên làm phần máy chủ",
+    "exampleSentence": "We're hiring a backend developer with experience in payment systems.",
+    "exampleTranslation": "Bọn mình đang tuyển một lập trình viên làm phần máy chủ có kinh nghiệm về hệ thống thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "frontend developer",
+    "phonetic": "/ˈfrʌntɛnd dɪˌvɛləpɚ/",
+    "translation": "lập trình viên làm phần giao diện web",
+    "exampleSentence": "The frontend developer is waiting for the final designs before starting.",
+    "exampleTranslation": "Lập trình viên làm phần giao diện web đang chờ bản thiết kế cuối cùng rồi mới bắt đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "UX designer",
+    "phonetic": "/ˌju ˈɛks dɪˌzaɪnɚ/",
+    "translation": "nhà thiết kế trải nghiệm người dùng",
+    "exampleSentence": "The UX designer ran five interviews before drawing the new flow.",
+    "exampleTranslation": "Nhà thiết kế trải nghiệm người dùng đã phỏng vấn năm người trước khi vẽ luồng mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "knowledge transfer",
+    "phonetic": "/ˈnɑlɪdʒ ˌtrænsfɝ/",
+    "translation": "buổi bàn giao kiến thức khi đổi người",
+    "exampleSentence": "We scheduled a knowledge transfer before our senior moves to the other team.",
+    "exampleTranslation": "Bọn mình đã xếp lịch bàn giao kiến thức trước khi anh senior chuyển sang nhóm khác.",
+    "pos": "noun"
+  },
+  {
+    "word": "hiring manager",
+    "phonetic": "/ˈhaɪrɪŋ ˌmænɪdʒɚ/",
+    "translation": "quản lý có vị trí tuyển dụng",
+    "exampleSentence": "The hiring manager wants two more interviews before making an offer.",
+    "exampleTranslation": "Quản lý có vị trí tuyển dụng muốn thêm hai buổi phỏng vấn nữa trước khi gửi offer.",
+    "pos": "noun"
+  },
+  {
+    "word": "skill gap",
+    "phonetic": "/ˈskɪl ˌɡæp/",
+    "translation": "khoảng trống về kỹ năng trong nhóm",
+    "exampleSentence": "We have a skill gap in security, so we're planning some training.",
+    "exampleTranslation": "Nhóm có khoảng trống về kỹ năng bảo mật nên bọn mình đang lên kế hoạch đào tạo.",
+    "pos": "noun"
+  },
+  {
+    "word": "team capacity",
+    "phonetic": "/ˈtim kəˌpæsɪti/",
+    "translation": "tổng thời gian làm việc của nhóm",
+    "exampleSentence": "Team capacity is low this sprint because two people are on leave.",
+    "exampleTranslation": "Tổng thời gian làm việc có sẵn của nhóm sprint này thấp vì hai người đang nghỉ phép.",
+    "pos": "noun"
+  },
+  {
+    "word": "pair programming",
+    "phonetic": "/ˈpɛr ˌproʊɡræmɪŋ/",
+    "translation": "hai người cùng viết code trên một máy",
+    "exampleSentence": "Pair programming helped the new hire understand our codebase in a week.",
+    "exampleTranslation": "Hai người cùng viết code trên một máy đã giúp bạn mới hiểu codebase của bọn mình trong một tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "onboarding buddy",
+    "phonetic": "/ˈɑnˌbɔrdɪŋ ˌbʌdi/",
+    "translation": "người kèm cặp nhân viên mới",
+    "exampleSentence": "I'll be your onboarding buddy, so ask me anything during your first month.",
+    "exampleTranslation": "Mình sẽ là người kèm cặp nhân viên mới của bạn, nên cứ hỏi mình bất cứ gì trong tháng đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "career ladder",
+    "phonetic": "/kəˈrɪr ˌlædɚ/",
+    "translation": "các cấp bậc thăng tiến trong nghề",
+    "exampleSentence": "The career ladder describes what a senior engineer is expected to do.",
+    "exampleTranslation": "Các cấp bậc thăng tiến trong nghề mô tả một kỹ sư senior được kỳ vọng làm gì.",
+    "pos": "noun"
+  },
+  {
+    "word": "performance review",
+    "phonetic": "/pɚˈfɔrməns rɪˌvju/",
+    "translation": "buổi đánh giá hiệu suất nhân viên",
+    "exampleSentence": "Your manager will share feedback during the performance review next Tuesday.",
+    "exampleTranslation": "Quản lý của bạn sẽ chia sẻ nhận xét trong buổi đánh giá hiệu suất nhân viên vào thứ Ba tuần sau.",
+    "pos": "noun"
+  },
+  {
+    "word": "root cause",
+    "phonetic": "/ˈrut ˌkɔz/",
+    "translation": "nguyên nhân gốc",
+    "exampleSentence": "We found the root cause after reading the logs for an hour.",
+    "exampleTranslation": "Bọn mình tìm ra nguyên nhân gốc sau khi đọc log một tiếng.",
+    "pos": "noun"
+  },
+  {
+    "word": "error budget",
+    "phonetic": "/ˈɛrɚ ˌbʌdʒɪt/",
+    "translation": "ngân sách lỗi cho phép",
+    "exampleSentence": "We've burned half our error budget this month.",
+    "exampleTranslation": "Tháng này bọn mình đã dùng hết nửa ngân sách lỗi.",
+    "pos": "noun"
+  },
+  {
+    "word": "edge case",
+    "phonetic": "/ˈɛdʒ ˌkeɪs/",
+    "translation": "trường hợp biên hiếm gặp",
+    "exampleSentence": "The date parser breaks on one edge case: dates in the year 2038.",
+    "exampleTranslation": "Bộ phân tích ngày bị lỗi ở một trường hợp biên: ngày trong năm 2038.",
+    "pos": "noun"
+  },
+  {
+    "word": "tech debt",
+    "phonetic": "/ˈtɛk ˌdɛt/",
+    "translation": "nợ kỹ thuật",
+    "exampleSentence": "We keep postponing the cleanup, and the tech debt is slowing every release.",
+    "exampleTranslation": "Bọn mình cứ hoãn việc dọn dẹp, và nợ kỹ thuật đang làm chậm mọi lần phát hành.",
+    "pos": "noun"
+  },
+  {
+    "word": "post mortem",
+    "phonetic": "/ˈpoʊst ˌmɔrtəm/",
+    "translation": "bản phân tích sau sự cố",
+    "exampleSentence": "Please write the post mortem while everyone still remembers what happened.",
+    "exampleTranslation": "Hãy viết bản phân tích sau sự cố khi mọi người còn nhớ chuyện gì đã xảy ra.",
+    "pos": "noun"
+  },
+  {
+    "word": "incident report",
+    "phonetic": "/ˈɪnsɪdənt rɪˌpɔrt/",
+    "translation": "báo cáo chính thức về sự cố",
+    "exampleSentence": "The incident report must reach the customer within twenty-four hours.",
+    "exampleTranslation": "Báo cáo chính thức về sự cố phải đến tay khách hàng trong vòng hai mươi bốn giờ.",
+    "pos": "noun"
+  },
+  {
+    "word": "incident commander",
+    "phonetic": "/ˈɪnsɪdənt kəˌmændɚ/",
+    "translation": "người điều phối xử lý sự cố",
+    "exampleSentence": "The incident commander asked everyone to move to the war room channel.",
+    "exampleTranslation": "Người điều phối xử lý sự cố yêu cầu mọi người chuyển sang kênh xử lý khẩn cấp.",
+    "pos": "noun"
+  },
+  {
+    "word": "status page",
+    "phonetic": "/ˈsteɪtəs ˌpeɪdʒ/",
+    "translation": "trang công khai báo tình trạng dịch vụ",
+    "exampleSentence": "I updated the status page so customers know we're investigating.",
+    "exampleTranslation": "Mình đã cập nhật trang công khai báo tình trạng dịch vụ để khách biết bọn mình đang điều tra.",
+    "pos": "noun"
+  },
+  {
+    "word": "on-call rotation",
+    "phonetic": "/ˌɑn ˈkɔl roʊˌteɪʃən/",
+    "translation": "lịch trực luân phiên",
+    "exampleSentence": "I'm joining the on-call rotation next week, so I'm a bit nervous.",
+    "exampleTranslation": "Tuần sau mình vào lịch trực luân phiên nên hơi lo.",
+    "pos": "noun"
+  },
+  {
+    "word": "bug report",
+    "phonetic": "/ˈbʌɡ rɪˌpɔrt/",
+    "translation": "báo cáo mô tả một lỗi",
+    "exampleSentence": "A good bug report includes steps to reproduce and the expected result.",
+    "exampleTranslation": "Một báo cáo mô tả lỗi tốt có các bước tái hiện và kết quả mong đợi.",
+    "pos": "noun"
+  },
+  {
+    "word": "alert fatigue",
+    "phonetic": "/əˈlɝt fəˌtiɡ/",
+    "translation": "mệt mỏi vì quá nhiều cảnh báo",
+    "exampleSentence": "Too many noisy alerts cause alert fatigue, and then people ignore the real ones.",
+    "exampleTranslation": "Quá nhiều cảnh báo nhiễu gây mệt mỏi vì quá nhiều cảnh báo, rồi người ta bỏ qua cảnh báo thật.",
+    "pos": "noun"
+  },
+  {
+    "word": "error rate",
+    "phonetic": "/ˈɛrɚ ˌreɪt/",
+    "translation": "tỉ lệ request bị lỗi",
+    "exampleSentence": "The error rate jumped to five percent right after the deployment.",
+    "exampleTranslation": "Tỉ lệ request bị lỗi nhảy lên năm phần trăm ngay sau lần triển khai.",
+    "pos": "noun"
+  },
+  {
+    "word": "recovery time",
+    "phonetic": "/rɪˈkʌvɚi ˌtaɪm/",
+    "translation": "thời gian khôi phục sau sự cố",
+    "exampleSentence": "Our target recovery time is thirty minutes for any critical outage.",
+    "exampleTranslation": "Thời gian khôi phục sau sự cố mục tiêu của bọn mình là ba mươi phút cho mọi sự cố nghiêm trọng.",
+    "pos": "noun"
+  },
+  {
+    "word": "blast radius",
+    "phonetic": "/ˈblæst ˌreɪdiəs/",
+    "translation": "phạm vi bị ảnh hưởng khi có lỗi",
+    "exampleSentence": "Rolling out to one region first keeps the blast radius small if something breaks.",
+    "exampleTranslation": "Triển khai ở một vùng trước giúp phạm vi bị ảnh hưởng nhỏ nếu có gì hỏng.",
+    "pos": "noun"
+  },
+  {
+    "word": "support ticket",
+    "phonetic": "/səˈpɔrt ˌtɪkɪt/",
+    "translation": "ticket khách hàng gửi nhờ hỗ trợ",
+    "exampleSentence": "We received twenty support tickets about the same login error this morning.",
+    "exampleTranslation": "Sáng nay bọn mình nhận hai mươi ticket khách gửi nhờ hỗ trợ về cùng một lỗi đăng nhập.",
+    "pos": "noun"
+  },
+  {
+    "word": "escalation path",
+    "phonetic": "/ˌɛskəˈleɪʃən ˌpæθ/",
+    "translation": "thứ tự báo lên cấp cao hơn",
+    "exampleSentence": "If nobody answers, follow the escalation path and call the engineering manager.",
+    "exampleTranslation": "Nếu không ai trả lời, hãy theo thứ tự báo lên cấp cao hơn và gọi quản lý kỹ sư.",
+    "pos": "noun"
+  },
+  {
+    "word": "bug fix",
+    "phonetic": "/ˈbʌɡ ˌfɪks/",
+    "translation": "bản sửa cho một lỗi",
+    "exampleSentence": "This release contains only a bug fix and no new features.",
+    "exampleTranslation": "Bản phát hành này chỉ có một bản sửa cho một lỗi và không có tính năng mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "war room",
+    "phonetic": "/ˈwɔr ˌrum/",
+    "translation": "phòng họp xử lý sự cố khẩn",
+    "exampleSentence": "We set up a war room for the launch day.",
+    "exampleTranslation": "Bọn mình lập một phòng họp xử lý khẩn cho ngày ra mắt.",
+    "pos": "noun"
+  },
+  {
+    "word": "recovery plan",
+    "phonetic": "/rɪˈkʌvəri ˌplæn/",
+    "translation": "kế hoạch khôi phục sau sự cố",
+    "exampleSentence": "Every critical system needs a tested recovery plan.",
+    "exampleTranslation": "Mọi hệ thống quan trọng đều cần một kế hoạch khôi phục đã được thử.",
+    "pos": "noun"
+  },
+  {
+    "word": "service outage",
+    "phonetic": "/ˈsɝvɪs ˌaʊtɪdʒ/",
+    "translation": "việc dịch vụ ngừng hoạt động",
+    "exampleSentence": "A service outage of ten minutes cost us several orders.",
+    "exampleTranslation": "Dịch vụ ngừng hoạt động mười phút làm bọn mình mất vài đơn hàng.",
+    "pos": "noun"
+  },
+  {
+    "word": "design doc",
+    "phonetic": "/dɪˈzaɪn ˌdɑk/",
+    "translation": "tài liệu thiết kế kỹ thuật",
+    "exampleSentence": "Please read the design doc before the meeting and leave your comments.",
+    "exampleTranslation": "Hãy đọc tài liệu thiết kế kỹ thuật trước cuộc họp và để lại nhận xét.",
+    "pos": "noun"
+  },
+  {
+    "word": "meeting notes",
+    "phonetic": "/ˈmitɪŋ ˌnoʊts/",
+    "translation": "biên bản ghi chú cuộc họp",
+    "exampleSentence": "I'll post the meeting notes in the channel right after the call.",
+    "exampleTranslation": "Mình sẽ đăng biên bản ghi chú cuộc họp lên kênh ngay sau cuộc gọi.",
+    "pos": "noun"
+  },
+  {
+    "word": "action item",
+    "phonetic": "/ˈækʃən ˌaɪtəm/",
+    "translation": "việc phải làm sau cuộc họp",
+    "exampleSentence": "Each action item needs an owner and a due date.",
+    "exampleTranslation": "Mỗi việc phải làm sau cuộc họp cần có người phụ trách và hạn chót.",
+    "pos": "noun"
+  },
+  {
+    "word": "status update",
+    "phonetic": "/ˈsteɪtəs ˌʌpdeɪt/",
+    "translation": "cập nhật nhanh tình hình công việc",
+    "exampleSentence": "Could you send a short status update before the end of the day?",
+    "exampleTranslation": "Bạn gửi cập nhật nhanh tình hình công việc trước cuối ngày được không?",
+    "pos": "noun"
+  },
+  {
+    "word": "release notes",
+    "phonetic": "/rɪˈlis ˌnoʊts/",
+    "translation": "ghi chú thay đổi của bản phát hành",
+    "exampleSentence": "The release notes mention that the old export format is deprecated.",
+    "exampleTranslation": "Ghi chú về những thay đổi của bản phát hành có nói định dạng export cũ sắp bị loại bỏ.",
+    "pos": "noun"
+  },
+  {
+    "word": "README file",
+    "phonetic": "/ˈridmi ˌfaɪl/",
+    "translation": "file giới thiệu và hướng dẫn dự án",
+    "exampleSentence": "Add the setup steps to the README file so newcomers don't get stuck.",
+    "exampleTranslation": "Hãy thêm các bước cài đặt vào file giới thiệu dự án để người mới không bị kẹt.",
+    "pos": "noun"
+  },
+  {
+    "word": "code comment",
+    "phonetic": "/ˈkoʊd ˌkɑmɛnt/",
+    "translation": "chú thích viết trong mã nguồn",
+    "exampleSentence": "I added a code comment to explain why we skip this validation.",
+    "exampleTranslation": "Mình thêm một chú thích viết trong mã nguồn để giải thích vì sao bỏ qua bước kiểm tra này.",
+    "pos": "noun"
+  },
+  {
+    "word": "email thread",
+    "phonetic": "/ˈimeɪl ˌθrɛd/",
+    "translation": "chuỗi email trả lời qua lại",
+    "exampleSentence": "I'm forwarding the whole email thread so you can see the earlier discussion.",
+    "exampleTranslation": "Mình chuyển tiếp cả chuỗi email trả lời qua lại để bạn xem phần thảo luận trước đó.",
+    "pos": "noun"
+  },
+  {
+    "word": "chat channel",
+    "phonetic": "/ˈtʃæt ˌtʃænəl/",
+    "translation": "kênh trò chuyện nhóm",
+    "exampleSentence": "Let's create a separate chat channel for this migration to keep things organized.",
+    "exampleTranslation": "Mình tạo một kênh trò chuyện nhóm riêng cho đợt migration này để mọi thứ gọn gàng.",
+    "pos": "noun"
+  },
+  {
+    "word": "meeting agenda",
+    "phonetic": "/ˈmitɪŋ əˌdʒɛndə/",
+    "translation": "danh sách nội dung cần bàn trong họp",
+    "exampleSentence": "I'll send the meeting agenda tonight, so please add your topics before then.",
+    "exampleTranslation": "Tối nay mình sẽ gửi danh sách nội dung cần bàn trong họp, nên hãy thêm chủ đề của bạn trước đó.",
+    "pos": "noun"
+  },
+  {
+    "word": "knowledge base",
+    "phonetic": "/ˈnɑlɪdʒ ˌbeɪs/",
+    "translation": "kho tài liệu nội bộ để tra cứu",
+    "exampleSentence": "Most of these questions are already answered in our knowledge base.",
+    "exampleTranslation": "Hầu hết các câu hỏi này đã có câu trả lời trong kho tài liệu nội bộ để tra cứu.",
+    "pos": "noun"
+  },
+  {
+    "word": "style guide",
+    "phonetic": "/ˈstaɪl ˌɡaɪd/",
+    "translation": "quy ước về cách viết code",
+    "exampleSentence": "According to the style guide, we use camel case for variable names.",
+    "exampleTranslation": "Theo quy ước về cách viết code, bọn mình dùng camel case cho tên biến.",
+    "pos": "noun"
+  },
+  {
+    "word": "user guide",
+    "phonetic": "/ˈjuzɚ ˌɡaɪd/",
+    "translation": "hướng dẫn sử dụng cho người dùng cuối",
+    "exampleSentence": "The new user guide has screenshots for every step of the setup.",
+    "exampleTranslation": "Hướng dẫn sử dụng mới có ảnh chụp màn hình cho từng bước cài đặt.",
+    "pos": "noun"
+  },
+  {
+    "word": "requirements document",
+    "phonetic": "/rɪˈkwaɪɚmənts ˌdɑkjəmənt/",
+    "translation": "tài liệu mô tả yêu cầu dự án",
+    "exampleSentence": "The client has signed the requirements document, so the scope is now fixed.",
+    "exampleTranslation": "Khách hàng đã ký tài liệu mô tả yêu cầu của dự án, nên phạm vi giờ đã cố định.",
+    "pos": "noun"
+  },
+  {
+    "word": "follow-up email",
+    "phonetic": "/ˈfɑloʊˌʌp ˈimeɪl/",
+    "translation": "email gửi sau họp để nhắc lại",
+    "exampleSentence": "I'll send a follow-up email to summarize what we agreed today.",
+    "exampleTranslation": "Mình sẽ gửi một email nhắc lại để tóm tắt những gì bọn mình đã thống nhất hôm nay.",
+    "pos": "noun"
+  },
+  {
+    "word": "sync meeting",
+    "phonetic": "/ˈsɪŋk ˌmitɪŋ/",
+    "translation": "buổi họp ngắn để đồng bộ thông tin",
+    "exampleSentence": "Let's have a quick sync meeting so both teams share the same understanding.",
+    "exampleTranslation": "Mình họp đồng bộ thông tin ngắn một chút để hai nhóm cùng hiểu giống nhau.",
+    "pos": "noun"
+  },
+  {
+    "word": "decision log",
+    "phonetic": "/dɪˈsɪʒən ˌlɔɡ/",
+    "translation": "nhật ký ghi lại các quyết định",
+    "exampleSentence": "We recorded the choice in the decision log so nobody reopens the debate.",
+    "exampleTranslation": "Bọn mình ghi lựa chọn vào nhật ký ghi lại các quyết định để không ai mở lại tranh luận.",
+    "pos": "noun"
+  },
+  {
+    "word": "onboarding doc",
+    "phonetic": "/ˈɑnbɔrdɪŋ ˌdɑk/",
+    "translation": "tài liệu hướng dẫn cho người mới",
+    "exampleSentence": "The onboarding doc lists every account a new hire needs on the first day.",
+    "exampleTranslation": "Tài liệu hướng dẫn cho người mới liệt kê mọi tài khoản cần có trong ngày đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "feedback loop",
+    "phonetic": "/ˈfidbæk ˌlup/",
+    "translation": "vòng phản hồi",
+    "exampleSentence": "A short feedback loop lets us fix mistakes before they become expensive.",
+    "exampleTranslation": "Một vòng phản hồi ngắn giúp bọn mình sửa sai trước khi nó trở nên tốn kém.",
+    "pos": "noun"
+  },
+  {
+    "word": "wiki page",
+    "phonetic": "/ˈwɪki ˌpeɪdʒ/",
+    "translation": "trang tài liệu trên wiki nội bộ",
+    "exampleSentence": "I added the setup steps to a new wiki page for the team.",
+    "exampleTranslation": "Mình thêm các bước cài đặt vào một trang wiki mới cho cả nhóm.",
+    "pos": "noun"
+  },
+  {
+    "word": "user interface",
+    "phonetic": "/ˈjuzɚ ˈɪntɚˌfeɪs/",
+    "translation": "giao diện người dùng",
+    "exampleSentence": "The new user interface is much cleaner than the old admin panel.",
+    "exampleTranslation": "Giao diện người dùng mới gọn gàng hơn nhiều so với trang quản trị cũ.",
+    "pos": "noun"
+  },
+  {
+    "word": "landing page",
+    "phonetic": "/ˈlændɪŋ ˌpeɪdʒ/",
+    "translation": "trang đích của chiến dịch",
+    "exampleSentence": "Marketing wants a landing page ready before the campaign starts on Monday.",
+    "exampleTranslation": "Bên marketing muốn có trang đích của chiến dịch sẵn sàng trước khi chiến dịch bắt đầu vào thứ Hai.",
+    "pos": "noun"
+  },
+  {
+    "word": "navigation bar",
+    "phonetic": "/ˌnævəˈɡeɪʃən ˌbɑr/",
+    "translation": "thanh điều hướng",
+    "exampleSentence": "On small screens, the navigation bar collapses into a hamburger icon.",
+    "exampleTranslation": "Trên màn hình nhỏ, thanh điều hướng thu gọn thành biểu tượng hamburger.",
+    "pos": "noun"
+  },
+  {
+    "word": "dropdown menu",
+    "phonetic": "/ˈdrɑpˌdaʊn ˌmɛnju/",
+    "translation": "menu xổ xuống để chọn",
+    "exampleSentence": "Users can pick their country from a dropdown menu in the signup form.",
+    "exampleTranslation": "Người dùng có thể chọn quốc gia từ menu xổ xuống trong form đăng ký.",
+    "pos": "noun"
+  },
+  {
+    "word": "loading spinner",
+    "phonetic": "/ˈloʊdɪŋ ˌspɪnɚ/",
+    "translation": "biểu tượng xoay khi đang tải",
+    "exampleSentence": "Show a loading spinner while the data is being fetched.",
+    "exampleTranslation": "Hãy hiện biểu tượng xoay khi đang tải trong lúc dữ liệu được lấy về.",
+    "pos": "noun"
+  },
+  {
+    "word": "form field",
+    "phonetic": "/ˈfɔrm ˌfild/",
+    "translation": "ô nhập liệu trong biểu mẫu",
+    "exampleSentence": "Each required form field should show a red border when it's empty.",
+    "exampleTranslation": "Mỗi ô nhập liệu bắt buộc trong biểu mẫu nên hiện viền đỏ khi để trống.",
+    "pos": "noun"
+  },
+  {
+    "word": "color palette",
+    "phonetic": "/ˈkʌlɚ ˌpælɪt/",
+    "translation": "bảng màu của sản phẩm",
+    "exampleSentence": "The designer updated the color palette to meet accessibility contrast rules.",
+    "exampleTranslation": "Designer đã cập nhật bảng màu của sản phẩm để đạt quy tắc tương phản khả năng tiếp cận.",
+    "pos": "noun"
+  },
+  {
+    "word": "design system",
+    "phonetic": "/dɪˈzaɪn ˌsɪstəm/",
+    "translation": "bộ quy chuẩn thiết kế dùng chung",
+    "exampleSentence": "Our design system defines spacing, fonts, and every button style.",
+    "exampleTranslation": "Bộ quy chuẩn thiết kế dùng chung của bọn mình định nghĩa khoảng cách, font và mọi kiểu nút.",
+    "pos": "noun"
+  },
+  {
+    "word": "component library",
+    "phonetic": "/kəmˈpoʊnənt ˈlaɪˌbrɛri/",
+    "translation": "bộ component giao diện dùng lại",
+    "exampleSentence": "We built the dashboard quickly by reusing our internal component library.",
+    "exampleTranslation": "Bọn mình dựng dashboard nhanh nhờ dùng lại bộ component giao diện nội bộ.",
+    "pos": "noun"
+  },
+  {
+    "word": "screen reader",
+    "phonetic": "/ˈskrin ˌridɚ/",
+    "translation": "phần mềm đọc nội dung màn hình",
+    "exampleSentence": "Please test the form with a screen reader before we release it.",
+    "exampleTranslation": "Hãy thử form bằng phần mềm đọc nội dung màn hình trước khi phát hành.",
+    "pos": "noun"
+  },
+  {
+    "word": "grid layout",
+    "phonetic": "/ˈɡrɪd ˌleɪaʊt/",
+    "translation": "bố cục chia theo lưới",
+    "exampleSentence": "I switched the product list to a grid layout to fit more items.",
+    "exampleTranslation": "Mình đã đổi danh sách sản phẩm sang bố cục chia theo lưới để chứa nhiều mục hơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "event handler",
+    "phonetic": "/ɪˈvɛnt ˌhændlɚ/",
+    "translation": "hàm xử lý khi có sự kiện",
+    "exampleSentence": "The event handler runs twice because we attached it in two places.",
+    "exampleTranslation": "Hàm xử lý khi có sự kiện chạy hai lần vì bọn mình gắn nó ở hai chỗ.",
+    "pos": "noun"
+  },
+  {
+    "word": "click event",
+    "phonetic": "/ˈklɪk ɪˌvɛnt/",
+    "translation": "sự kiện xảy ra khi người dùng bấm",
+    "exampleSentence": "The tracking script sends data on every click event of the buy button.",
+    "exampleTranslation": "Script theo dõi gửi dữ liệu ở mỗi lần người dùng bấm vào nút mua.",
+    "pos": "noun"
+  },
+  {
+    "word": "state management",
+    "phonetic": "/ˈsteɪt ˌmænɪdʒmənt/",
+    "translation": "cách quản lý trạng thái giao diện",
+    "exampleSentence": "Our state management became messy as the app grew bigger.",
+    "exampleTranslation": "Cách quản lý dữ liệu trạng thái của giao diện trở nên lộn xộn khi ứng dụng lớn dần.",
+    "pos": "noun"
+  },
+  {
+    "word": "browser tab",
+    "phonetic": "/ˈbraʊzɚ ˌtæb/",
+    "translation": "thẻ trang trong trình duyệt",
+    "exampleSentence": "The app keeps session data even if the user closes the browser tab.",
+    "exampleTranslation": "Ứng dụng giữ dữ liệu phiên dù người dùng đóng thẻ trang trong trình duyệt.",
+    "pos": "noun"
+  },
+  {
+    "word": "dark mode",
+    "phonetic": "/ˈdɑrk ˌmoʊd/",
+    "translation": "chế độ giao diện nền tối",
+    "exampleSentence": "Several users asked for dark mode because the white screen hurts their eyes at night.",
+    "exampleTranslation": "Vài người dùng đã xin chế độ giao diện nền tối vì màn hình trắng làm mỏi mắt ban đêm.",
+    "pos": "noun"
+  },
+  {
+    "word": "modal window",
+    "phonetic": "/ˈmoʊdəl ˌwɪndoʊ/",
+    "translation": "cửa sổ nhỏ hiện đè lên trang",
+    "exampleSentence": "The modal window blocks the page until the user confirms the deletion.",
+    "exampleTranslation": "Cửa sổ nhỏ hiện đè lên trang chặn trang cho đến khi người dùng xác nhận xóa.",
+    "pos": "noun"
+  },
+  {
+    "word": "progress bar",
+    "phonetic": "/ˈprɑɡrɛs ˌbɑr/",
+    "translation": "thanh hiển thị tiến độ",
+    "exampleSentence": "The progress bar shows how much of the file has been uploaded.",
+    "exampleTranslation": "Thanh hiển thị tiến độ cho biết file đã được tải lên bao nhiêu phần.",
+    "pos": "noun"
+  },
+  {
+    "word": "search box",
+    "phonetic": "/ˈsɜrtʃ ˌbɑks/",
+    "translation": "ô nhập từ khóa tìm kiếm",
+    "exampleSentence": "Put the search box at the top of the page where people expect it.",
+    "exampleTranslation": "Hãy đặt ô nhập từ khóa tìm kiếm ở đầu trang, nơi mọi người mong đợi nó.",
+    "pos": "noun"
+  },
+  {
+    "word": "empty state",
+    "phonetic": "/ˈɛmpti ˌsteɪt/",
+    "translation": "màn hình hiện khi chưa có dữ liệu",
+    "exampleSentence": "Design a friendly empty state for new users with no projects.",
+    "exampleTranslation": "Hãy thiết kế một màn hình trống thân thiện cho người dùng mới chưa có dự án.",
+    "pos": "noun"
+  }
+]

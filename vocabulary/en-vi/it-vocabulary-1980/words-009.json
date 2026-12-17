@@ -1,0 +1,466 @@
+[
+  {
+    "word": "first and foremost",
+    "phonetic": "/ˈfɜrst ənd ˈfɔrˌmoʊst/",
+    "translation": "trước hết và quan trọng nhất",
+    "exampleSentence": "First and foremost, thank you all for working late this week.",
+    "exampleTranslation": "Trước hết, cảm ơn mọi người đã làm việc muộn tuần này.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "ins and outs",
+    "phonetic": "/ˈɪnz ənd ˈaʊts/",
+    "translation": "mọi chi tiết cặn kẽ",
+    "exampleSentence": "Our lead knows the ins and outs of the payment system.",
+    "exampleTranslation": "Trưởng nhóm của chúng tôi nắm mọi chi tiết cặn kẽ của hệ thống thanh toán.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "by and large",
+    "phonetic": "/ˈbaɪ ənd ˈlɑrdʒ/",
+    "translation": "nhìn chung, phần lớn",
+    "exampleSentence": "By and large, the release went smoothly, with only two small bugs.",
+    "exampleTranslation": "Nhìn chung, bản phát hành suôn sẻ, chỉ có hai lỗi nhỏ.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "odds and ends",
+    "phonetic": "/ˈɑdz ənd ˈɛndz/",
+    "translation": "những thứ linh tinh còn sót lại",
+    "exampleSentence": "I will finish the odds and ends on my list tomorrow.",
+    "exampleTranslation": "Ngày mai tôi sẽ làm nốt các việc linh tinh còn lại trong danh sách.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "sick and tired",
+    "phonetic": "/ˈsɪk ənd ˈtaɪərd/",
+    "translation": "chán ngấy, mệt mỏi vì lặp lại",
+    "exampleSentence": "I am sick and tired of fixing the same flaky test.",
+    "exampleTranslation": "Tôi chán ngấy việc sửa mãi một bài test chập chờn.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "neat and tidy",
+    "phonetic": "/ˈnit ənd ˈtaɪdi/",
+    "translation": "gọn gàng, ngăn nắp",
+    "exampleSentence": "Please keep the repository neat and tidy and delete old branches.",
+    "exampleTranslation": "Hãy giữ repository gọn gàng và xoá các nhánh cũ.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "time and again",
+    "phonetic": "/ˈtaɪm ənd əˈɡɛn/",
+    "translation": "hết lần này đến lần khác",
+    "exampleSentence": "We have warned the team time and again about missing backups.",
+    "exampleTranslation": "Chúng tôi đã cảnh báo nhóm hết lần này đến lần khác về việc thiếu bản sao lưu.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "rules and regulations",
+    "phonetic": "/ˈrulz ənd ˌrɛɡjəˈleɪʃənz/",
+    "translation": "nội quy và quy định",
+    "exampleSentence": "Read the rules and regulations before you access the client's data.",
+    "exampleTranslation": "Hãy đọc nội quy và quy định trước khi truy cập dữ liệu của khách hàng.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "terms and conditions",
+    "phonetic": "/ˈtɜrmz ənd kənˈdɪʃənz/",
+    "translation": "điều khoản và điều kiện",
+    "exampleSentence": "Legal needs to check the terms and conditions before we launch.",
+    "exampleTranslation": "Bộ phận pháp lý cần kiểm tra điều khoản và điều kiện trước khi ra mắt.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "now and then",
+    "phonetic": "/ˈnaʊ ənd ˈðɛn/",
+    "translation": "thỉnh thoảng",
+    "exampleSentence": "The build fails now and then, and nobody knows why.",
+    "exampleTranslation": "Bản build thỉnh thoảng bị lỗi và không ai biết lý do.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "over and over",
+    "phonetic": "/ˈoʊvər ənd ˈoʊvər/",
+    "translation": "lặp đi lặp lại",
+    "exampleSentence": "We keep answering the same question over and over in the channel.",
+    "exampleTranslation": "Chúng tôi cứ trả lời cùng một câu hỏi lặp đi lặp lại trong kênh.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "here and there",
+    "phonetic": "/ˈhɪr ənd ˈðɛr/",
+    "translation": "chỗ này chỗ kia",
+    "exampleSentence": "I fixed a few typos here and there in the docs.",
+    "exampleTranslation": "Tôi sửa vài lỗi chính tả chỗ này chỗ kia trong tài liệu.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "above and beyond",
+    "phonetic": "/əˈbʌv ənd biˈɑnd/",
+    "translation": "vượt xa mong đợi",
+    "exampleSentence": "Thanks for going above and beyond to fix the outage at midnight.",
+    "exampleTranslation": "Cảm ơn bạn đã làm vượt xa mong đợi để sửa sự cố lúc nửa đêm.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "nuts and bolts",
+    "phonetic": "/ˈnʌts ənd ˈboʊlts/",
+    "translation": "những chi tiết thực tế cơ bản",
+    "exampleSentence": "Let's skip the theory and talk about the nuts and bolts.",
+    "exampleTranslation": "Hãy bỏ qua lý thuyết và nói về các chi tiết thực tế.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "peace and quiet",
+    "phonetic": "/ˈpis ənd ˈkwaɪət/",
+    "translation": "sự yên tĩnh để tập trung",
+    "exampleSentence": "I need some peace and quiet to finish this design document.",
+    "exampleTranslation": "Tôi cần sự yên tĩnh để hoàn thành tài liệu thiết kế này.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "once and for all",
+    "phonetic": "/ˈwʌns ənd fɔr ˈɔl/",
+    "translation": "dứt điểm một lần cho xong",
+    "exampleSentence": "Let's fix this memory leak once and for all.",
+    "exampleTranslation": "Hãy sửa lỗi rò rỉ bộ nhớ này dứt điểm một lần cho xong.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "tried and tested",
+    "phonetic": "/ˈtraɪd ənd ˈtɛstɪd/",
+    "translation": "đã được dùng và kiểm chứng",
+    "exampleSentence": "We chose a tried and tested framework for this critical system.",
+    "exampleTranslation": "Chúng tôi chọn một framework đã được kiểm chứng cho hệ thống quan trọng này.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "fair and square",
+    "phonetic": "/ˈfɛr ənd ˈskwɛr/",
+    "translation": "công bằng, đúng luật",
+    "exampleSentence": "Our team won the hackathon fair and square, with no shortcuts.",
+    "exampleTranslation": "Nhóm chúng tôi thắng hackathon một cách công bằng, không đi đường tắt.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "pure and simple",
+    "phonetic": "/ˈpjʊr ənd ˈsɪmpəl/",
+    "translation": "đơn giản chỉ là vậy",
+    "exampleSentence": "It is a configuration mistake, pure and simple, not a code bug.",
+    "exampleTranslation": "Đó chỉ là lỗi cấu hình, đơn giản vậy thôi, không phải lỗi code.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "wait and see",
+    "phonetic": "/ˈweɪt ənd ˈsi/",
+    "translation": "chờ xem diễn biến",
+    "exampleSentence": "Let's take a wait and see approach until we have more data.",
+    "exampleTranslation": "Hãy chờ xem diễn biến cho đến khi có thêm dữ liệu.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "trial and error",
+    "phonetic": "/ˈtraɪəl ənd ˈɛrər/",
+    "translation": "thử đi thử lại cho đến khi đúng",
+    "exampleSentence": "I fixed the config by trial and error, not by reading the docs.",
+    "exampleTranslation": "Tôi sửa cấu hình bằng cách thử đi thử lại, chứ không đọc tài liệu.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "back and forth",
+    "phonetic": "/ˈbæk ənd ˈfɔrθ/",
+    "translation": "qua lại nhiều lần",
+    "exampleSentence": "After a lot of back and forth, we agreed on the API design.",
+    "exampleTranslation": "Sau nhiều lần trao đổi qua lại, chúng tôi chốt thiết kế API.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "up and running",
+    "phonetic": "/ˈʌp ənd ˈrʌnɪŋ/",
+    "translation": "đã hoạt động bình thường",
+    "exampleSentence": "The new server should be up and running by noon.",
+    "exampleTranslation": "Máy chủ mới sẽ hoạt động bình thường trước buổi trưa.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "more or less",
+    "phonetic": "/ˈmɔr ɔr ˈlɛs/",
+    "translation": "gần như, khoảng chừng",
+    "exampleSentence": "The migration is more or less done, only the tests remain.",
+    "exampleTranslation": "Việc migrate gần như xong, chỉ còn phần test.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "sooner or later",
+    "phonetic": "/ˈsunər ɔr ˈleɪtər/",
+    "translation": "sớm hay muộn cũng xảy ra",
+    "exampleSentence": "Sooner or later, this old library will cause a security problem.",
+    "exampleTranslation": "Sớm hay muộn, thư viện cũ này cũng gây ra vấn đề bảo mật.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "give and take",
+    "phonetic": "/ˈɡɪv ənd ˈteɪk/",
+    "translation": "sự nhường nhịn qua lại",
+    "exampleSentence": "Working in a team needs some give and take on design choices.",
+    "exampleTranslation": "Làm việc nhóm cần sự nhường nhịn qua lại trong các lựa chọn thiết kế.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "bits and pieces",
+    "phonetic": "/ˈbɪts ənd ˈpisɪz/",
+    "translation": "các mẩu nhỏ rời rạc",
+    "exampleSentence": "I collected bits and pieces of information from old tickets.",
+    "exampleTranslation": "Tôi gom các mẩu thông tin rời rạc từ những ticket cũ.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "ups and downs",
+    "phonetic": "/ˈʌps ənd ˈdaʊnz/",
+    "translation": "lúc thăng lúc trầm",
+    "exampleSentence": "The project had its ups and downs, but we shipped on time.",
+    "exampleTranslation": "Dự án có lúc thăng lúc trầm, nhưng chúng tôi vẫn phát hành đúng hạn.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "rise and fall",
+    "phonetic": "/ˈraɪz ənd ˈfɔl/",
+    "translation": "sự thăng trầm lên xuống",
+    "exampleSentence": "The article describes the rise and fall of that startup.",
+    "exampleTranslation": "Bài viết kể về sự lên xuống của công ty khởi nghiệp đó.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "safe and sound",
+    "phonetic": "/ˈseɪf ənd ˈsaʊnd/",
+    "translation": "an toàn, nguyên vẹn",
+    "exampleSentence": "Don't worry, your data is safe and sound in the backup.",
+    "exampleTranslation": "Đừng lo, dữ liệu của bạn vẫn an toàn nguyên vẹn trong bản sao lưu.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "loud and clear",
+    "phonetic": "/ˈlaʊd ənd ˈklɪr/",
+    "translation": "nghe rất rõ, hiểu rõ",
+    "exampleSentence": "I got your message loud and clear, and I will prioritize it.",
+    "exampleTranslation": "Tôi hiểu rất rõ tin nhắn của bạn và sẽ ưu tiên nó.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "pick and choose",
+    "phonetic": "/ˈpɪk ənd ˈtʃuz/",
+    "translation": "chọn lựa kỹ từng thứ",
+    "exampleSentence": "You cannot pick and choose which rules the whole team follows.",
+    "exampleTranslation": "Bạn không thể chọn lựa quy tắc nào cả nhóm tuân theo.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "touch and go",
+    "phonetic": "/ˈtʌtʃ ənd ˈɡoʊ/",
+    "translation": "mong manh, chưa biết kết quả",
+    "exampleSentence": "It was touch and go for a while, but the deploy succeeded.",
+    "exampleTranslation": "Có lúc rất mong manh, nhưng cuối cùng lần deploy đã thành công.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "short and sweet",
+    "phonetic": "/ˈʃɔrt ənd ˈswit/",
+    "translation": "ngắn gọn, vào thẳng vấn đề",
+    "exampleSentence": "Keep your status update short and sweet in the stand-up.",
+    "exampleTranslation": "Hãy giữ báo cáo tiến độ ngắn gọn trong buổi stand-up.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "wear and tear",
+    "phonetic": "/ˈwɛr ənd ˈtɛr/",
+    "translation": "hao mòn do dùng lâu",
+    "exampleSentence": "The old servers show a lot of wear and tear after five years.",
+    "exampleTranslation": "Các máy chủ cũ bị hao mòn nhiều sau năm năm sử dụng.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "dos and don'ts",
+    "phonetic": "/ˈduz ənd ˈdoʊnts/",
+    "translation": "những điều nên và không nên làm",
+    "exampleSentence": "New hires should read the dos and don'ts of code review.",
+    "exampleTranslation": "Nhân viên mới nên đọc những điều nên và không nên làm khi review code.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "sink or swim",
+    "phonetic": "/ˈsɪŋk ɔr ˈswɪm/",
+    "translation": "tự xoay xở, không ai giúp",
+    "exampleSentence": "Our first week was sink or swim, with no real onboarding.",
+    "exampleTranslation": "Tuần đầu của chúng tôi là tự xoay xở, không có hướng dẫn thực sự.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "make or break",
+    "phonetic": "/ˈmeɪk ɔr ˈbreɪk/",
+    "translation": "quyết định thành bại",
+    "exampleSentence": "This demo is make or break for the whole contract.",
+    "exampleTranslation": "Bản demo này quyết định thành bại của cả hợp đồng.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "part and parcel",
+    "phonetic": "/ˈpɑrt ənd ˈpɑrsəl/",
+    "translation": "phần không thể tách rời",
+    "exampleSentence": "Late-night alerts are part and parcel of being on call.",
+    "exampleTranslation": "Cảnh báo lúc nửa đêm là phần không thể tách rời của việc trực.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "plug and play",
+    "phonetic": "/ˈplʌɡ ənd ˈpleɪ/",
+    "translation": "cắm vào là dùng được ngay",
+    "exampleSentence": "The new library is plug and play, with no setup needed.",
+    "exampleTranslation": "Thư viện mới cắm vào là dùng được ngay, không cần cài đặt gì.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "copy and paste",
+    "phonetic": "/ˈkɑpi ənd ˈpeɪst/",
+    "translation": "sao chép rồi dán",
+    "exampleSentence": "Please don't copy and paste code from the internet without checking it.",
+    "exampleTranslation": "Đừng sao chép rồi dán code từ internet mà không kiểm tra.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "read and write",
+    "phonetic": "/ˈrid ənd ˈraɪt/",
+    "translation": "đọc và ghi",
+    "exampleSentence": "This service needs read and write access to the shared bucket.",
+    "exampleTranslation": "Dịch vụ này cần quyền đọc và ghi vào bucket dùng chung.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "start and stop",
+    "phonetic": "/ˈstɑrt ənd ˈstɑp/",
+    "translation": "khởi động và dừng",
+    "exampleSentence": "You can start and stop the worker from the admin panel.",
+    "exampleTranslation": "Bạn có thể khởi động và dừng worker từ trang quản trị.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "add and remove",
+    "phonetic": "/ˈæd ənd rɪˈmuv/",
+    "translation": "thêm và xoá",
+    "exampleSentence": "Users can add and remove items from their cart at any time.",
+    "exampleTranslation": "Người dùng có thể thêm và xoá món khỏi giỏ hàng bất cứ lúc nào.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "input and output",
+    "phonetic": "/ˈɪnˌpʊt ənd ˈaʊtˌpʊt/",
+    "translation": "dữ liệu vào và dữ liệu ra",
+    "exampleSentence": "Please document the input and output of each function clearly.",
+    "exampleTranslation": "Hãy ghi rõ dữ liệu vào và dữ liệu ra của từng hàm.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "hit or miss",
+    "phonetic": "/ˈhɪt ɔr ˈmɪs/",
+    "translation": "lúc được lúc không, thiếu ổn định",
+    "exampleSentence": "The wifi in the office is hit or miss during video calls.",
+    "exampleTranslation": "Wifi ở văn phòng lúc được lúc không khi gọi video.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "all or nothing",
+    "phonetic": "/ˈɔl ɔr ˈnʌθɪŋ/",
+    "translation": "được cả hoặc mất cả",
+    "exampleSentence": "A database transaction is all or nothing, so partial updates never remain.",
+    "exampleTranslation": "Một transaction database là được cả hoặc mất cả, nên không còn cập nhật dở dang.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "true or false",
+    "phonetic": "/ˈtru ɔr ˈfɔls/",
+    "translation": "đúng hoặc sai",
+    "exampleSentence": "The flag is a simple true or false value stored in the config.",
+    "exampleTranslation": "Cờ này chỉ là một giá trị đúng hoặc sai lưu trong cấu hình.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "on and off",
+    "phonetic": "/ˈɑn ənd ˈɔf/",
+    "translation": "bật và tắt",
+    "exampleSentence": "You can switch notifications on and off in the settings page.",
+    "exampleTranslation": "Bạn có thể bật và tắt thông báo ở trang cài đặt.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "yes or no",
+    "phonetic": "/ˈjɛs ɔr ˈnoʊ/",
+    "translation": "có hoặc không",
+    "exampleSentence": "Please answer yes or no: is the build ready for release?",
+    "exampleTranslation": "Xin trả lời có hoặc không: bản build đã sẵn sàng phát hành chưa?",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "pass or fail",
+    "phonetic": "/ˈpæs ɔr ˈfeɪl/",
+    "translation": "đạt hoặc không đạt",
+    "exampleSentence": "Each test case ends as pass or fail, with no gray area.",
+    "exampleTranslation": "Mỗi test case kết thúc là đạt hoặc không đạt, không có vùng xám.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "build or buy",
+    "phonetic": "/ˈbɪld ɔr ˈbaɪ/",
+    "translation": "tự xây hay mua sẵn",
+    "exampleSentence": "We are discussing build or buy for the new monitoring tool.",
+    "exampleTranslation": "Chúng tôi đang bàn xem tự xây hay mua sẵn công cụ giám sát mới.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "request and response",
+    "phonetic": "/rɪˈkwɛst ənd rɪˈspɑns/",
+    "translation": "yêu cầu và phản hồi",
+    "exampleSentence": "Log the request and response to debug the failing integration.",
+    "exampleTranslation": "Hãy ghi log yêu cầu và phản hồi để gỡ lỗi phần tích hợp đang hỏng.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "upload and download",
+    "phonetic": "/ˈʌpˌloʊd ənd ˈdaʊnˌloʊd/",
+    "translation": "tải lên và tải xuống",
+    "exampleSentence": "The upload and download speeds are slow on the office network.",
+    "exampleTranslation": "Tốc độ tải lên và tải xuống rất chậm trên mạng văn phòng.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "send and receive",
+    "phonetic": "/ˈsɛnd ənd rɪˈsiv/",
+    "translation": "gửi và nhận",
+    "exampleSentence": "The mail server can send and receive messages again after the fix.",
+    "exampleTranslation": "Máy chủ mail đã gửi và nhận được thư trở lại sau bản sửa.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "end to end",
+    "phonetic": "/ˈɛnd tə ˈɛnd/",
+    "translation": "từ đầu đến cuối toàn bộ luồng",
+    "exampleSentence": "We need a test that covers the flow end to end.",
+    "exampleTranslation": "Chúng ta cần một bài test bao phủ toàn bộ luồng từ đầu đến cuối.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "drag and drop",
+    "phonetic": "/ˈdræɡ ənd ˈdrɑp/",
+    "translation": "kéo rồi thả",
+    "exampleSentence": "Users can reorder the tasks with drag and drop.",
+    "exampleTranslation": "Người dùng có thể sắp xếp lại công việc bằng cách kéo rồi thả.",
+    "pos": "fixed expression"
+  },
+  {
+    "word": "left to right",
+    "phonetic": "/ˈlɛft tə ˈraɪt/",
+    "translation": "từ trái sang phải",
+    "exampleSentence": "The parser reads the expression left to right and builds a tree.",
+    "exampleTranslation": "Bộ phân tích đọc biểu thức từ trái sang phải rồi dựng thành cây.",
+    "pos": "fixed expression"
+  }
+]

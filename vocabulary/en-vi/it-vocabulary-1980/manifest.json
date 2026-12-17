@@ -1,0 +1,68 @@
+{
+  "id": "it-vocabulary-1980",
+  "type": "vocabulary",
+  "title": "1980 IT workplace phrases",
+  "description": "1980 phrases software teams use at work, with Vietnamese meanings and examples: collocations, phrasal verbs, compound nouns, workplace words, compound adjectives, abbreviations, jargon and fixed pairs.",
+  "category": "it-vocabulary",
+  "level": "mixed",
+  "order": 14,
+  "sourceLang": "en",
+  "targetLang": "vi",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "source": "Written by the Alavo team. Phrases chosen by hand for software work; translations and examples are original.",
+  "relatedPacks": [
+    {
+      "type": "vocabulary",
+      "id": "it-sentences-1998"
+    }
+  ],
+  "wordCount": 1980,
+  "files": [
+    {
+      "path": "words-001.json",
+      "count": 496,
+      "sha256": "8053d3031a9f5e78824c1523dd2bbf33d65a82bf23ce6367ffb9b4762e38cb98"
+    },
+    {
+      "path": "words-002.json",
+      "count": 400,
+      "sha256": "a1e1c82d3269f232ae171be1e5c66b528b3c44ae2cd6e1f8eb5d153e982d0573"
+    },
+    {
+      "path": "words-003.json",
+      "count": 300,
+      "sha256": "e70068294552a41672357768196e7fe07cc4213179f9b1679efd9ee13895cc44"
+    },
+    {
+      "path": "words-004.json",
+      "count": 271,
+      "sha256": "70b6a044f2a7a4df6e18a8f818abdd2246b026519bd789667fbed92ea0115185"
+    },
+    {
+      "path": "words-005.json",
+      "count": 180,
+      "sha256": "adff9cc5be95238ccd843b06150e56be44692e0b631705df3370811f13c88392"
+    },
+    {
+      "path": "words-006.json",
+      "count": 180,
+      "sha256": "64e665e924162491d8660a508bf8f3b16f48fc314f31a585a5ace42e9e91ebba"
+    },
+    {
+      "path": "words-007.json",
+      "count": 40,
+      "sha256": "a8db5410f4031efd0a4788360daf41aedfd902ef0f17a8239ae23f8ee1db439b"
+    },
+    {
+      "path": "words-008.json",
+      "count": 55,
+      "sha256": "caeba38f463fe965d6d68a002408233e86302568bdb7e4d83706d63154e37c5b"
+    },
+    {
+      "path": "words-009.json",
+      "count": 58,
+      "sha256": "47da6fa78501defa0178b9dc0e2ed20f35c5540b7787ae76c3ef06aaace20c6b"
+    }
+  ]
+}

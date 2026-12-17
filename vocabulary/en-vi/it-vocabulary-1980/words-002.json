@@ -1,0 +1,3210 @@
+[
+  {
+    "word": "kick off",
+    "phonetic": "/ˈkɪk ˈɔf/",
+    "translation": "bắt đầu (cuộc họp, dự án)",
+    "exampleSentence": "We kicked off the migration project with a planning meeting.",
+    "exampleTranslation": "Chúng tôi đã khởi động dự án migration bằng một buổi họp lập kế hoạch.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "start over",
+    "phonetic": "/ˈstɑrt ˈoʊvɚ/",
+    "translation": "làm lại từ đầu",
+    "exampleSentence": "The merge went badly, so I'll have to start over with a clean branch.",
+    "exampleTranslation": "Merge bị hỏng nặng nên mình phải làm lại từ đầu với một nhánh sạch.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "shut down",
+    "phonetic": "/ˈʃʌt ˈdaʊn/",
+    "translation": "ngừng hẳn (dịch vụ, hệ thống)",
+    "exampleSentence": "Ops will shut down the legacy billing service on Friday night.",
+    "exampleTranslation": "Bên vận hành sẽ ngừng hẳn dịch vụ thanh toán cũ vào tối thứ Sáu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wrap up",
+    "phonetic": "/ˈræp ˈʌp/",
+    "translation": "kết thúc, chốt xong",
+    "exampleSentence": "Let's wrap up the sprint review before everyone loses focus.",
+    "exampleTranslation": "Hãy kết thúc buổi sprint review trước khi mọi người mất tập trung.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "call off",
+    "phonetic": "/ˈkɔl ˈɔf/",
+    "translation": "huỷ bỏ (sự kiện, kế hoạch)",
+    "exampleSentence": "The product owner called off the release after the last-minute bug.",
+    "exampleTranslation": "Product owner đã huỷ đợt phát hành sau lỗi xuất hiện vào phút chót.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hold off",
+    "phonetic": "/ˈhoʊld ˈɔf/",
+    "translation": "hoãn lại, chưa làm",
+    "exampleSentence": "Please hold off on merging until the security scan finishes.",
+    "exampleTranslation": "Làm ơn chưa merge cho đến khi quét bảo mật chạy xong.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fire up",
+    "phonetic": "/ˈfaɪɚ ˈʌp/",
+    "translation": "bật lên, mở (công cụ)",
+    "exampleSentence": "I'll fire up the debugger and step through the failing test.",
+    "exampleTranslation": "Mình sẽ mở debugger lên và chạy từng bước qua test đang lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "knock off",
+    "phonetic": "/ˈnɑk ˈɔf/",
+    "translation": "tan ca, nghỉ làm",
+    "exampleSentence": "He knocked off early on Friday because the deploy had finished.",
+    "exampleTranslation": "Anh ấy tan ca sớm vào thứ Sáu vì đợt deploy đã xong.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "carry on",
+    "phonetic": "/ˈkæri ˈɑn/",
+    "translation": "tiếp tục làm, không dừng",
+    "exampleSentence": "If the build is green, carry on with the next ticket.",
+    "exampleTranslation": "Nếu build xanh thì cứ tiếp tục làm ticket tiếp theo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pick up",
+    "phonetic": "/ˈpɪk ˈʌp/",
+    "translation": "tiếp tục phần dở dang",
+    "exampleSentence": "I'll pick up the refactor again tomorrow where I left off.",
+    "exampleTranslation": "Mai mình sẽ làm tiếp phần refactor từ chỗ đang dở.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "phase out",
+    "phonetic": "/ˈfeɪz ˈaʊt/",
+    "translation": "loại bỏ dần",
+    "exampleSentence": "We plan to phase out the old API over six months.",
+    "exampleTranslation": "Chúng tôi dự định loại bỏ dần API cũ trong sáu tháng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "cut off",
+    "phonetic": "/ˈkʌt ˈɔf/",
+    "translation": "ngắt, cắt kết nối",
+    "exampleSentence": "The firewall cut off the database connection during the failover.",
+    "exampleTranslation": "Tường lửa đã ngắt kết nối database trong lúc failover.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "break off",
+    "phonetic": "/ˈbreɪk ˈɔf/",
+    "translation": "dừng đột ngột giữa chừng",
+    "exampleSentence": "The demo froze, so the presenter broke off in the middle of a sentence.",
+    "exampleTranslation": "Bản demo bị treo nên người trình bày dừng lại giữa câu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "gear up",
+    "phonetic": "/ˈɡɪr ˈʌp/",
+    "translation": "chuẩn bị sẵn sàng bắt đầu",
+    "exampleSentence": "The team is gearing up for the holiday traffic spike.",
+    "exampleTranslation": "Cả nhóm đang chuẩn bị cho đợt tăng lưu lượng dịp lễ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "drop out",
+    "phonetic": "/ˈdrɑp ˈaʊt/",
+    "translation": "bỏ giữa chừng (họp, khoá học)",
+    "exampleSentence": "Two reviewers dropped out of the meeting after the first hour.",
+    "exampleTranslation": "Hai người review đã rời cuộc họp sau giờ đầu tiên.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "power down",
+    "phonetic": "/ˈpaʊɚ ˈdaʊn/",
+    "translation": "tắt nguồn (thiết bị)",
+    "exampleSentence": "Please power down the test devices before leaving the lab tonight.",
+    "exampleTranslation": "Làm ơn tắt nguồn các thiết bị test trước khi rời phòng lab tối nay.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "boot up",
+    "phonetic": "/ˈbut ˈʌp/",
+    "translation": "khởi động máy tính, máy chủ",
+    "exampleSentence": "The server takes ten minutes to boot up after a power cut.",
+    "exampleTranslation": "Máy chủ mất mười phút để khởi động lại sau khi mất điện.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "cut out",
+    "phonetic": "/ˈkʌt ˈaʊt/",
+    "translation": "bị ngắt quãng (âm thanh, mạng)",
+    "exampleSentence": "Your audio keeps cutting out, so I'll type my answer in chat.",
+    "exampleTranslation": "Âm thanh của bạn cứ bị ngắt quãng nên mình sẽ gõ câu trả lời vào chat.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wind down",
+    "phonetic": "/ˈwaɪnd ˈdaʊn/",
+    "translation": "giảm dần rồi dừng hẳn",
+    "exampleSentence": "We will wind down support for version one by the end of June.",
+    "exampleTranslation": "Chúng tôi sẽ giảm dần rồi dừng hỗ trợ phiên bản một vào cuối tháng Sáu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sign off",
+    "phonetic": "/ˈsaɪn ˈɔf/",
+    "translation": "ký duyệt, chấp thuận chính thức",
+    "exampleSentence": "The tech lead signed off on the design after two rounds of review.",
+    "exampleTranslation": "Tech lead đã duyệt bản thiết kế sau hai vòng review.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "look into",
+    "phonetic": "/ˈlʊk ˈɪntu/",
+    "translation": "điều tra, xem xét kỹ",
+    "exampleSentence": "I'll look into the memory leak and report back this afternoon.",
+    "exampleTranslation": "Mình sẽ điều tra vụ memory leak và báo lại vào chiều nay.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "find out",
+    "phonetic": "/ˈfaɪnd ˈaʊt/",
+    "translation": "biết được, phát hiện ra",
+    "exampleSentence": "We need to find out why the nightly job keeps failing.",
+    "exampleTranslation": "Chúng ta cần tìm ra lý do job chạy hằng đêm cứ bị lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "check out",
+    "phonetic": "/ˈtʃɛk ˈaʊt/",
+    "translation": "xem thử, kéo về để xem",
+    "exampleSentence": "Can you check out the new branch and run the tests locally?",
+    "exampleTranslation": "Bạn kéo nhánh mới về rồi chạy test trên máy được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "check in",
+    "phonetic": "/ˈtʃɛk ˈɪn/",
+    "translation": "hỏi thăm tình hình, cập nhật",
+    "exampleSentence": "I'll check in with the QA team about the flaky test.",
+    "exampleTranslation": "Mình sẽ hỏi thăm bên QA về cái test chập chờn đó.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "figure out",
+    "phonetic": "/ˈfɪɡjɚ ˈaʊt/",
+    "translation": "hiểu ra, giải ra được",
+    "exampleSentence": "It took us hours to figure out why the token was expiring.",
+    "exampleTranslation": "Chúng tôi mất hàng giờ mới hiểu ra vì sao token bị hết hạn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "work out",
+    "phonetic": "/ˈwɝk ˈaʊt/",
+    "translation": "diễn ra suôn sẻ, có kết quả tốt",
+    "exampleSentence": "Hopefully the new caching strategy works out better than the last one.",
+    "exampleTranslation": "Hy vọng chiến lược cache mới sẽ hiệu quả hơn cái trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dig into",
+    "phonetic": "/ˈdɪɡ ˈɪntu/",
+    "translation": "đào sâu phân tích",
+    "exampleSentence": "Our SRE will dig into the logs once the incident is over.",
+    "exampleTranslation": "SRE của chúng tôi sẽ đào sâu vào log khi sự cố kết thúc.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "poke around",
+    "phonetic": "/ˈpoʊk əˈraʊnd/",
+    "translation": "mò xem thử, khám phá",
+    "exampleSentence": "I poked around in the admin panel but found nothing unusual.",
+    "exampleTranslation": "Mình đã mò xem trong trang admin nhưng không thấy gì bất thường.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "rule out",
+    "phonetic": "/ˈrul ˈaʊt/",
+    "translation": "loại trừ khả năng",
+    "exampleSentence": "We can rule out the network because the ping times are normal.",
+    "exampleTranslation": "Ta có thể loại trừ mạng vì thời gian ping vẫn bình thường.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "narrow down",
+    "phonetic": "/ˈnɛroʊ ˈdaʊn/",
+    "translation": "thu hẹp phạm vi",
+    "exampleSentence": "Try to narrow down the commit that introduced the regression.",
+    "exampleTranslation": "Hãy thu hẹp xem commit nào gây ra lỗi hồi quy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "track down",
+    "phonetic": "/ˈtræk ˈdaʊn/",
+    "translation": "truy ra (nguồn lỗi)",
+    "exampleSentence": "It took me two days to track down that race condition.",
+    "exampleTranslation": "Mình mất hai ngày để truy ra cái race condition đó.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "go over",
+    "phonetic": "/ˈɡoʊ ˈoʊvɚ/",
+    "translation": "xem lại kỹ từng phần",
+    "exampleSentence": "Let's go over the error handling in this pull request together.",
+    "exampleTranslation": "Hãy cùng xem lại kỹ phần xử lý lỗi trong pull request này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "look up",
+    "phonetic": "/ˈlʊk ˈʌp/",
+    "translation": "tra cứu",
+    "exampleSentence": "I had to look up the exact syntax for that regex.",
+    "exampleTranslation": "Mình phải tra cứu cú pháp chính xác của cái regex đó.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "go through",
+    "phonetic": "/ˈɡoʊ ˈθru/",
+    "translation": "rà soát lần lượt từng mục",
+    "exampleSentence": "She went through every log line to find the failing request.",
+    "exampleTranslation": "Cô ấy rà từng dòng log để tìm request bị lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "read up on",
+    "phonetic": "/ˈrid ˈʌp ˈɑn/",
+    "translation": "tìm đọc để hiểu về",
+    "exampleSentence": "You should read up on how connection pooling works before the interview.",
+    "exampleTranslation": "Bạn nên đọc thêm về cách connection pooling hoạt động trước buổi phỏng vấn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "zero in on",
+    "phonetic": "/ˈziroʊ ˈɪn ˈɑn/",
+    "translation": "tập trung xác định đúng",
+    "exampleSentence": "The profiler helped us zero in on the slowest database query.",
+    "exampleTranslation": "Profiler giúp chúng tôi nhắm đúng câu truy vấn chậm nhất.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pin down",
+    "phonetic": "/ˈpɪn ˈdaʊn/",
+    "translation": "xác định chính xác (nguyên nhân)",
+    "exampleSentence": "I can't pin down the cause because the error is intermittent.",
+    "exampleTranslation": "Mình không xác định được nguyên nhân vì lỗi xảy ra không đều.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "try out",
+    "phonetic": "/ˈtraɪ ˈaʊt/",
+    "translation": "dùng thử, chạy thử",
+    "exampleSentence": "We're going to try out the new linter on one repo first.",
+    "exampleTranslation": "Chúng tôi sẽ dùng thử linter mới trên một repo trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "look over",
+    "phonetic": "/ˈlʊk ˈoʊvɚ/",
+    "translation": "xem lướt qua",
+    "exampleSentence": "Could you look over my ticket description before I submit it?",
+    "exampleTranslation": "Bạn xem lướt qua mô tả ticket của mình trước khi mình gửi được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sift through",
+    "phonetic": "/ˈsɪft ˈθru/",
+    "translation": "lọc tìm trong lượng dữ liệu lớn",
+    "exampleSentence": "He had to sift through thousands of logs to find the culprit.",
+    "exampleTranslation": "Anh ấy phải lọc qua hàng nghìn dòng log để tìm ra thủ phạm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "patch up",
+    "phonetic": "/ˈpætʃ ˈʌp/",
+    "translation": "vá tạm, sửa nhanh",
+    "exampleSentence": "He patched up the login bug with a quick hotfix.",
+    "exampleTranslation": "Anh ấy vá tạm lỗi đăng nhập bằng một bản hotfix nhanh.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "break down",
+    "phonetic": "/ˈbreɪk ˈdaʊn/",
+    "translation": "hỏng, ngừng hoạt động (máy móc)",
+    "exampleSentence": "The build agent broke down halfway through the nightly run.",
+    "exampleTranslation": "Build agent bị hỏng giữa chừng lúc chạy đêm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "go down",
+    "phonetic": "/ˈɡoʊ ˈdaʊn/",
+    "translation": "sập, ngừng phục vụ (dịch vụ)",
+    "exampleSentence": "The payment service went down for twenty minutes last night.",
+    "exampleTranslation": "Dịch vụ thanh toán đã sập hai mươi phút vào tối qua.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "act up",
+    "phonetic": "/ˈækt ˈʌp/",
+    "translation": "chạy chập chờn, trục trặc",
+    "exampleSentence": "The staging server is acting up again, so please restart it.",
+    "exampleTranslation": "Server staging lại chạy chập chờn rồi, bạn khởi động lại giúp nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "freeze up",
+    "phonetic": "/ˈfriz ˈʌp/",
+    "translation": "treo cứng, đứng hình",
+    "exampleSentence": "My laptop froze up right when I started the demo.",
+    "exampleTranslation": "Laptop của mình bị treo cứng đúng lúc mình bắt đầu demo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "blow up",
+    "phonetic": "/ˈbloʊ ˈʌp/",
+    "translation": "bùng nổ, quá tải đột ngột",
+    "exampleSentence": "The queue blew up after the retry logic started looping.",
+    "exampleTranslation": "Hàng đợi bị quá tải đột ngột sau khi logic retry bắt đầu lặp vòng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "mess up",
+    "phonetic": "/ˈmɛs ˈʌp/",
+    "translation": "làm hỏng, làm sai",
+    "exampleSentence": "I messed up the config and overwrote the production settings.",
+    "exampleTranslation": "Mình làm sai cấu hình và ghi đè mất cài đặt production.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slip up",
+    "phonetic": "/ˈslɪp ˈʌp/",
+    "translation": "mắc lỗi sơ suất",
+    "exampleSentence": "We slipped up and forgot to run the database migration.",
+    "exampleTranslation": "Chúng tôi sơ suất và quên chạy database migration.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pop up",
+    "phonetic": "/ˈpɑp ˈʌp/",
+    "translation": "xuất hiện bất ngờ",
+    "exampleSentence": "A strange error keeps popping up in the console.",
+    "exampleTranslation": "Một lỗi lạ cứ xuất hiện bất ngờ trong console.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "clear up",
+    "phonetic": "/ˈklɪr ˈʌp/",
+    "translation": "làm rõ, giải quyết xong (nhầm lẫn)",
+    "exampleSentence": "That update should clear up the confusion about the API limits.",
+    "exampleTranslation": "Bản cập nhật đó sẽ làm rõ sự nhầm lẫn về giới hạn của API.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "iron out",
+    "phonetic": "/ˈaɪɚn ˈaʊt/",
+    "translation": "xử lý dần các lỗi nhỏ",
+    "exampleSentence": "We still need to iron out a few bugs before the launch.",
+    "exampleTranslation": "Chúng ta vẫn cần xử lý nốt vài lỗi nhỏ trước khi ra mắt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "clean up",
+    "phonetic": "/ˈklin ˈʌp/",
+    "translation": "dọn dẹp (code, nhánh thừa)",
+    "exampleSentence": "Please clean up the unused branches before the end of the sprint.",
+    "exampleTranslation": "Làm ơn dọn các nhánh không dùng trước khi sprint kết thúc.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wipe out",
+    "phonetic": "/ˈwaɪp ˈaʊt/",
+    "translation": "xoá sạch, phá huỷ (dữ liệu)",
+    "exampleSentence": "A bad script wiped out the whole test database.",
+    "exampleTranslation": "Một script lỗi đã xoá sạch toàn bộ database test.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "eat up",
+    "phonetic": "/ˈit ˈʌp/",
+    "translation": "ngốn hết (tài nguyên)",
+    "exampleSentence": "This query eats up most of the server's memory.",
+    "exampleTranslation": "Câu truy vấn này ngốn gần hết bộ nhớ của server.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "max out",
+    "phonetic": "/ˈmæks ˈaʊt/",
+    "translation": "chạm mức tối đa",
+    "exampleSentence": "The batch job maxed out the CPU for an hour.",
+    "exampleTranslation": "Batch job đã đẩy CPU lên mức tối đa trong một giờ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "time out",
+    "phonetic": "/ˈtaɪm ˈaʊt/",
+    "translation": "hết thời gian chờ",
+    "exampleSentence": "The API request timed out after thirty seconds of waiting.",
+    "exampleTranslation": "Request tới API bị hết thời gian chờ sau ba mươi giây.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bring down",
+    "phonetic": "/ˈbrɪŋ ˈdaʊn/",
+    "translation": "làm sập (hệ thống)",
+    "exampleSentence": "A single bad query could bring down the entire database.",
+    "exampleTranslation": "Chỉ một câu truy vấn xấu cũng có thể làm sập cả database.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "back up",
+    "phonetic": "/ˈbæk ˈʌp/",
+    "translation": "sao lưu",
+    "exampleSentence": "Always back up the database before you run a migration.",
+    "exampleTranslation": "Luôn sao lưu database trước khi chạy migration.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall apart",
+    "phonetic": "/ˈfɔl əˈpɑrt/",
+    "translation": "vỡ ra từng phần, hỏng dần",
+    "exampleSentence": "The whole deployment script falls apart when the path contains spaces.",
+    "exampleTranslation": "Cả script deploy hỏng hết khi đường dẫn có dấu cách.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "come up",
+    "phonetic": "/ˈkʌm ˈʌp/",
+    "translation": "phát sinh (vấn đề mới)",
+    "exampleSentence": "A new issue came up during the final round of testing.",
+    "exampleTranslation": "Một vấn đề mới đã phát sinh trong vòng test cuối cùng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "spin up",
+    "phonetic": "/ˈspɪn ˈʌp/",
+    "translation": "khởi tạo nhanh (máy chủ, môi trường)",
+    "exampleSentence": "I'll spin up a test environment in five minutes.",
+    "exampleTranslation": "Mình sẽ khởi tạo một môi trường test trong năm phút.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "set up",
+    "phonetic": "/ˈsɛt ˈʌp/",
+    "translation": "cài đặt, thiết lập",
+    "exampleSentence": "She set up the CI pipeline last week.",
+    "exampleTranslation": "Cô ấy đã thiết lập pipeline CI từ tuần trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stand up",
+    "phonetic": "/ˈstænd ˈʌp/",
+    "translation": "dựng lên (dịch vụ, cụm máy)",
+    "exampleSentence": "We need to stand up a new staging cluster by Monday.",
+    "exampleTranslation": "Chúng ta cần dựng một cụm staging mới trước thứ Hai.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hook up",
+    "phonetic": "/ˈhʊk ˈʌp/",
+    "translation": "kết nối (thiết bị, dịch vụ)",
+    "exampleSentence": "He hooked up the app to the monitoring dashboard.",
+    "exampleTranslation": "Anh ấy đã kết nối ứng dụng với dashboard giám sát.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "plug in",
+    "phonetic": "/ˈplʌɡ ˈɪn/",
+    "translation": "gắn thêm module vào hệ thống",
+    "exampleSentence": "You can plug in any payment provider through this adapter.",
+    "exampleTranslation": "Bạn có thể gắn bất kỳ nhà cung cấp thanh toán nào qua adapter này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wire up",
+    "phonetic": "/ˈwaɪɚ ˈʌp/",
+    "translation": "nối các thành phần với nhau",
+    "exampleSentence": "She wired up the form to the validation service yesterday.",
+    "exampleTranslation": "Hôm qua cô ấy đã nối form với dịch vụ kiểm tra dữ liệu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "put together",
+    "phonetic": "/ˈpʊt təˈɡɛðɚ/",
+    "translation": "lắp ráp, soạn thành bộ",
+    "exampleSentence": "Can you put together a quick demo for tomorrow's meeting?",
+    "exampleTranslation": "Bạn soạn nhanh một bản demo cho buổi họp ngày mai được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "throw together",
+    "phonetic": "/ˈθroʊ təˈɡɛðɚ/",
+    "translation": "ghép vội, làm tạm",
+    "exampleSentence": "I threw together a prototype over the weekend.",
+    "exampleTranslation": "Mình đã làm vội một bản prototype trong cuối tuần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "roll out",
+    "phonetic": "/ˈroʊl ˈaʊt/",
+    "translation": "triển khai dần cho người dùng",
+    "exampleSentence": "We'll roll out the new feature to ten percent of users first.",
+    "exampleTranslation": "Chúng tôi sẽ triển khai tính năng mới cho mười phần trăm người dùng trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tear down",
+    "phonetic": "/ˈtɛr ˈdaʊn/",
+    "translation": "gỡ bỏ (môi trường, hạ tầng)",
+    "exampleSentence": "The pipeline will tear down the test environment after every run.",
+    "exampleTranslation": "Pipeline sẽ gỡ môi trường test sau mỗi lần chạy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "build out",
+    "phonetic": "/ˈbɪld ˈaʊt/",
+    "translation": "mở rộng, xây thêm (nền tảng)",
+    "exampleSentence": "The platform team is building out the internal developer portal.",
+    "exampleTranslation": "Nhóm platform đang xây thêm cổng thông tin nội bộ cho lập trình viên.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "mock up",
+    "phonetic": "/ˈmɑk ˈʌp/",
+    "translation": "dựng bản mẫu",
+    "exampleSentence": "The designer mocked up the new dashboard in an hour.",
+    "exampleTranslation": "Nhà thiết kế đã dựng bản mẫu dashboard mới trong một giờ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stub out",
+    "phonetic": "/ˈstʌb ˈaʊt/",
+    "translation": "tạo phần giả (hàm, lời gọi)",
+    "exampleSentence": "I stubbed out the payment calls so we could test offline.",
+    "exampleTranslation": "Mình đã giả lập các lời gọi thanh toán để test ngoại tuyến.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "lay out",
+    "phonetic": "/ˈleɪ ˈaʊt/",
+    "translation": "trình bày, bố trí (thiết kế)",
+    "exampleSentence": "She laid out the architecture in a short design doc.",
+    "exampleTranslation": "Cô ấy trình bày kiến trúc trong một tài liệu thiết kế ngắn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sign up",
+    "phonetic": "/ˈsaɪn ˈʌp/",
+    "translation": "đăng ký (tài khoản)",
+    "exampleSentence": "Please sign up for the staging account before Monday's workshop.",
+    "exampleTranslation": "Làm ơn đăng ký tài khoản staging trước buổi workshop thứ Hai.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "log in",
+    "phonetic": "/ˈlɔɡ ˈɪn/",
+    "translation": "đăng nhập",
+    "exampleSentence": "Users must log in with two-factor authentication to see the admin page.",
+    "exampleTranslation": "Người dùng phải đăng nhập bằng xác thực hai lớp mới xem được trang admin.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull in",
+    "phonetic": "/ˈpʊl ˈɪn/",
+    "translation": "kéo vào (thư viện, dependency)",
+    "exampleSentence": "Be careful not to pull in too many dependencies.",
+    "exampleTranslation": "Cẩn thận đừng kéo vào quá nhiều dependency.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bolt on",
+    "phonetic": "/ˈboʊlt ˈɑn/",
+    "translation": "gắn thêm vào, không tích hợp liền",
+    "exampleSentence": "Don't just bolt on extra features without thinking about the design.",
+    "exampleTranslation": "Đừng chỉ gắn thêm tính năng mà không nghĩ đến thiết kế.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "turn on",
+    "phonetic": "/ˈtɝn ˈɑn/",
+    "translation": "bật (tính năng, tuỳ chọn)",
+    "exampleSentence": "Please turn on verbose logging so we can see the full trace.",
+    "exampleTranslation": "Làm ơn bật log chi tiết để chúng ta thấy toàn bộ trace.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "opt in",
+    "phonetic": "/ˈɑpt ˈɪn/",
+    "translation": "chọn tham gia",
+    "exampleSentence": "Customers can opt in to the beta program from their settings.",
+    "exampleTranslation": "Khách hàng có thể chọn tham gia chương trình beta trong phần cài đặt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "switch over",
+    "phonetic": "/ˈswɪtʃ ˈoʊvɚ/",
+    "translation": "chuyển hẳn sang hệ thống khác",
+    "exampleSentence": "We will switch over to the new database at midnight.",
+    "exampleTranslation": "Chúng tôi sẽ chuyển hẳn sang database mới vào nửa đêm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "swap out",
+    "phonetic": "/ˈswɑp ˈaʊt/",
+    "translation": "thay thế (một thành phần)",
+    "exampleSentence": "We swapped out the old logging library for a faster one.",
+    "exampleTranslation": "Chúng tôi đã thay thư viện ghi log cũ bằng một thư viện nhanh hơn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "roll back",
+    "phonetic": "/ˈroʊl ˈbæk/",
+    "translation": "hoàn nguyên về bản cũ",
+    "exampleSentence": "The deploy failed, so we had to roll back to the previous version.",
+    "exampleTranslation": "Đợt deploy bị lỗi nên chúng tôi phải hoàn nguyên về phiên bản trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "roll over",
+    "phonetic": "/ˈroʊl ˈoʊvɚ/",
+    "translation": "xoay vòng (log, khoá)",
+    "exampleSentence": "The system will roll over the log files every midnight.",
+    "exampleTranslation": "Hệ thống sẽ xoay vòng các file log vào mỗi nửa đêm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "scale up",
+    "phonetic": "/ˈskeɪl ˈʌp/",
+    "translation": "mở rộng quy mô (thêm tài nguyên)",
+    "exampleSentence": "We should scale up the cluster before the marketing campaign starts.",
+    "exampleTranslation": "Ta nên mở rộng cụm máy trước khi chiến dịch marketing bắt đầu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "scale down",
+    "phonetic": "/ˈskeɪl ˈdaʊn/",
+    "translation": "thu nhỏ quy mô (bớt tài nguyên)",
+    "exampleSentence": "The autoscaler will scale down the workers at night.",
+    "exampleTranslation": "Autoscaler sẽ giảm bớt số worker vào ban đêm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bump up",
+    "phonetic": "/ˈbʌmp ˈʌp/",
+    "translation": "nâng lên (phiên bản, giới hạn)",
+    "exampleSentence": "I bumped up the library version to fix the vulnerability.",
+    "exampleTranslation": "Mình đã nâng phiên bản thư viện để vá lỗ hổng bảo mật.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dial back",
+    "phonetic": "/ˈdaɪl ˈbæk/",
+    "translation": "giảm bớt mức độ",
+    "exampleSentence": "Let's dial back the logging level in production.",
+    "exampleTranslation": "Hãy giảm bớt mức độ ghi log trên production.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "speed up",
+    "phonetic": "/ˈspid ˈʌp/",
+    "translation": "tăng tốc",
+    "exampleSentence": "Adding an index should speed up this query a lot.",
+    "exampleTranslation": "Thêm một index sẽ giúp câu truy vấn này nhanh hơn nhiều.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tighten up",
+    "phonetic": "/ˈtaɪtən ˈʌp/",
+    "translation": "siết chặt (quy tắc, kiểm soát)",
+    "exampleSentence": "We need to tighten up access control on the admin routes.",
+    "exampleTranslation": "Chúng ta cần siết chặt kiểm soát truy cập ở các route admin.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "lock down",
+    "phonetic": "/ˈlɑk ˈdaʊn/",
+    "translation": "khoá chặt quyền truy cập",
+    "exampleSentence": "Security wants to lock down the staging environment this week.",
+    "exampleTranslation": "Bên bảo mật muốn khoá chặt môi trường staging trong tuần này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "beef up",
+    "phonetic": "/ˈbif ˈʌp/",
+    "translation": "tăng cường sức mạnh",
+    "exampleSentence": "The team plans to beef up our monitoring after the outage.",
+    "exampleTranslation": "Nhóm dự định tăng cường hệ thống giám sát sau sự cố.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "level up",
+    "phonetic": "/ˈlɛvəl ˈʌp/",
+    "translation": "nâng trình độ, năng lực",
+    "exampleSentence": "Mentoring junior developers is a good way to level up the whole team.",
+    "exampleTranslation": "Kèm cặp lập trình viên junior là cách tốt để nâng trình độ cả nhóm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "flesh out",
+    "phonetic": "/ˈflɛʃ ˈaʊt/",
+    "translation": "bổ sung chi tiết",
+    "exampleSentence": "Could you flesh out the acceptance criteria in this ticket?",
+    "exampleTranslation": "Bạn bổ sung chi tiết cho tiêu chí nghiệm thu trong ticket này được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "boil down",
+    "phonetic": "/ˈbɔɪl ˈdaʊn/",
+    "translation": "rút gọn về ý chính",
+    "exampleSentence": "It all boils down to one missing null check.",
+    "exampleTranslation": "Tóm lại mọi chuyện chỉ do thiếu một lần kiểm tra null.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "carry over",
+    "phonetic": "/ˈkæri ˈoʊvɚ/",
+    "translation": "chuyển tiếp sang kỳ sau",
+    "exampleSentence": "Unfinished tickets will carry over to the next sprint.",
+    "exampleTranslation": "Các ticket chưa xong sẽ chuyển sang sprint tiếp theo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "catch up",
+    "phonetic": "/ˈkætʃ ˈʌp/",
+    "translation": "bắt kịp, đồng bộ lại",
+    "exampleSentence": "The replica needs a few minutes to catch up with the primary.",
+    "exampleTranslation": "Bản replica cần vài phút để bắt kịp bản chính.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "build on",
+    "phonetic": "/ˈbɪld ˈɑn/",
+    "translation": "phát triển tiếp dựa trên",
+    "exampleSentence": "This release will build on the work from last quarter.",
+    "exampleTranslation": "Bản phát hành này sẽ phát triển tiếp dựa trên công việc của quý trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "touch up",
+    "phonetic": "/ˈtʌtʃ ˈʌp/",
+    "translation": "chỉnh sửa nhẹ cho gọn",
+    "exampleSentence": "Please touch up the README before we publish the repo.",
+    "exampleTranslation": "Làm ơn chỉnh lại README cho gọn trước khi chúng ta công khai repo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "phase in",
+    "phonetic": "/ˈfeɪz ˈɪn/",
+    "translation": "đưa vào dần",
+    "exampleSentence": "We'll phase in the new auth flow over two sprints.",
+    "exampleTranslation": "Chúng tôi sẽ đưa luồng xác thực mới vào dần trong hai sprint.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tack on",
+    "phonetic": "/ˈtæk ˈɑn/",
+    "translation": "thêm vào cuối, gắn thêm",
+    "exampleSentence": "Please don't tack on new requirements right before the release.",
+    "exampleTranslation": "Làm ơn đừng thêm yêu cầu mới ngay trước khi phát hành.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "throw in",
+    "phonetic": "/ˈθroʊ ˈɪn/",
+    "translation": "thêm vào luôn cho tiện",
+    "exampleSentence": "Can you throw in a quick unit test with the fix?",
+    "exampleTranslation": "Bạn thêm luôn một unit test nhanh cùng với bản sửa được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fill in",
+    "phonetic": "/ˈfɪl ˈɪn/",
+    "translation": "điền vào chỗ còn thiếu",
+    "exampleSentence": "Please fill in the missing steps in the bug report.",
+    "exampleTranslation": "Làm ơn điền các bước còn thiếu vào báo cáo lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fill out",
+    "phonetic": "/ˈfɪl ˈaʊt/",
+    "translation": "điền đầy đủ (biểu mẫu)",
+    "exampleSentence": "You need to fill out the access request form first.",
+    "exampleTranslation": "Bạn cần điền biểu mẫu xin quyền truy cập trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "type in",
+    "phonetic": "/ˈtaɪp ˈɪn/",
+    "translation": "gõ vào",
+    "exampleSentence": "Just type in your project key and press Enter.",
+    "exampleTranslation": "Bạn chỉ cần gõ mã dự án vào rồi nhấn Enter.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tick off",
+    "phonetic": "/ˈtɪk ˈɔf/",
+    "translation": "đánh dấu đã xong",
+    "exampleSentence": "I ticked off three tasks from my to-do list this morning.",
+    "exampleTranslation": "Sáng nay mình đã đánh dấu xong ba việc trong danh sách cần làm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "cross out",
+    "phonetic": "/ˈkrɔs ˈaʊt/",
+    "translation": "gạch bỏ",
+    "exampleSentence": "She crossed out the old requirements in the shared document.",
+    "exampleTranslation": "Cô ấy đã gạch bỏ các yêu cầu cũ trong tài liệu chung.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "strip out",
+    "phonetic": "/ˈstrɪp ˈaʊt/",
+    "translation": "lược bỏ phần thừa",
+    "exampleSentence": "Let's strip out all the debug code before the release.",
+    "exampleTranslation": "Hãy lược bỏ toàn bộ code debug trước khi phát hành.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "take out",
+    "phonetic": "/ˈteɪk ˈaʊt/",
+    "translation": "lấy ra, bỏ khỏi (đoạn code)",
+    "exampleSentence": "Can you take out the unused import on line twelve?",
+    "exampleTranslation": "Bạn bỏ giúp dòng import không dùng ở dòng mười hai được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "rip out",
+    "phonetic": "/ˈrɪp ˈaʊt/",
+    "translation": "gỡ bỏ hẳn (module cũ)",
+    "exampleSentence": "We decided to rip out the old payment module completely.",
+    "exampleTranslation": "Chúng tôi quyết định gỡ bỏ hẳn module thanh toán cũ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull out",
+    "phonetic": "/ˈpʊl ˈaʊt/",
+    "translation": "rút lui khỏi (dự án)",
+    "exampleSentence": "Our client may pull out of the project if costs keep rising.",
+    "exampleTranslation": "Khách hàng có thể rút khỏi dự án nếu chi phí cứ tăng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "weed out",
+    "phonetic": "/ˈwid ˈaʊt/",
+    "translation": "lọc bỏ phần xấu",
+    "exampleSentence": "The linter helps weed out sloppy code early.",
+    "exampleTranslation": "Linter giúp lọc bỏ code cẩu thả từ sớm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "kick out",
+    "phonetic": "/ˈkɪk ˈaʊt/",
+    "translation": "đẩy ra (người dùng, phiên)",
+    "exampleSentence": "The server will kick out idle users after fifteen minutes.",
+    "exampleTranslation": "Máy chủ sẽ đẩy người dùng không hoạt động ra sau mười lăm phút.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "take down",
+    "phonetic": "/ˈteɪk ˈdaʊn/",
+    "translation": "gỡ xuống (trang, bài đăng)",
+    "exampleSentence": "Please take down the outdated docs page.",
+    "exampleTranslation": "Làm ơn gỡ trang tài liệu đã lỗi thời xuống.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "opt out",
+    "phonetic": "/ˈɑpt ˈaʊt/",
+    "translation": "chọn rút khỏi",
+    "exampleSentence": "Users can opt out of tracking in the privacy settings.",
+    "exampleTranslation": "Người dùng có thể chọn không bị theo dõi trong phần cài đặt riêng tư.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slot in",
+    "phonetic": "/ˈslɑt ˈɪn/",
+    "translation": "chèn vừa vào chỗ trống",
+    "exampleSentence": "The new step will slot in right after authentication.",
+    "exampleTranslation": "Bước mới sẽ được chèn vừa vặn ngay sau bước xác thực.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bring in",
+    "phonetic": "/ˈbrɪŋ ˈɪn/",
+    "translation": "đưa vào (người, công cụ)",
+    "exampleSentence": "We should bring in a security expert for this review.",
+    "exampleTranslation": "Chúng ta nên mời một chuyên gia bảo mật vào buổi review này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "factor in",
+    "phonetic": "/ˈfæktɚ ˈɪn/",
+    "translation": "tính đến, đưa vào cân nhắc",
+    "exampleSentence": "Remember to factor in testing time when you estimate.",
+    "exampleTranslation": "Nhớ tính cả thời gian test khi bạn ước lượng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "carve out",
+    "phonetic": "/ˈkɑrv ˈaʊt/",
+    "translation": "tách riêng (thời gian, phần việc)",
+    "exampleSentence": "She carved out two hours every day for deep work.",
+    "exampleTranslation": "Cô ấy dành riêng hai giờ mỗi ngày để làm việc tập trung.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "build in",
+    "phonetic": "/ˈbɪld ˈɪn/",
+    "translation": "tích hợp sẵn",
+    "exampleSentence": "We built in retry logic from the start.",
+    "exampleTranslation": "Chúng tôi đã tích hợp sẵn logic retry ngay từ đầu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "send over",
+    "phonetic": "/ˈsɛnd ˈoʊvɚ/",
+    "translation": "gửi sang cho ai",
+    "exampleSentence": "Could you send over the error logs when you get a chance?",
+    "exampleTranslation": "Khi rảnh bạn gửi sang cho mình các log lỗi được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "send out",
+    "phonetic": "/ˈsɛnd ˈaʊt/",
+    "translation": "gửi đồng loạt",
+    "exampleSentence": "We send out the release notes to all customers every Friday.",
+    "exampleTranslation": "Chúng tôi gửi ghi chú phát hành cho mọi khách hàng vào mỗi thứ Sáu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "send back",
+    "phonetic": "/ˈsɛnd ˈbæk/",
+    "translation": "gửi trả lại",
+    "exampleSentence": "The reviewer sent back my pull request with three comments.",
+    "exampleTranslation": "Người review đã trả lại pull request của mình kèm ba bình luận.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "send along",
+    "phonetic": "/ˈsɛnd əˈlɔŋ/",
+    "translation": "gửi kèm theo",
+    "exampleSentence": "I'll send along the screenshots with the bug report.",
+    "exampleTranslation": "Mình sẽ gửi kèm ảnh chụp màn hình cùng báo cáo lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fire off",
+    "phonetic": "/ˈfaɪɚ ˈɔf/",
+    "translation": "gửi vội (email, tin nhắn)",
+    "exampleSentence": "I fired off a quick email to the vendor.",
+    "exampleTranslation": "Mình đã gửi vội một email ngắn cho nhà cung cấp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "shoot over",
+    "phonetic": "/ˈʃut ˈoʊvɚ/",
+    "translation": "gửi nhanh qua (link, file)",
+    "exampleSentence": "Just shoot over the link and I'll take a look.",
+    "exampleTranslation": "Cứ gửi nhanh cái link qua đây rồi mình sẽ xem.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pass on",
+    "phonetic": "/ˈpæs ˈɑn/",
+    "translation": "chuyển lời, chuyển tiếp",
+    "exampleSentence": "Please pass on my thanks to the whole team.",
+    "exampleTranslation": "Làm ơn chuyển lời cảm ơn của mình đến cả nhóm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pass around",
+    "phonetic": "/ˈpæs əˈraʊnd/",
+    "translation": "chuyền tay cho nhiều người",
+    "exampleSentence": "She passed around the incident summary before the meeting.",
+    "exampleTranslation": "Cô ấy đã chuyền bản tóm tắt sự cố cho mọi người trước buổi họp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hand over",
+    "phonetic": "/ˈhænd ˈoʊvɚ/",
+    "translation": "bàn giao (quyền, tài khoản)",
+    "exampleSentence": "He will hand over the admin credentials to the new engineer.",
+    "exampleTranslation": "Anh ấy sẽ bàn giao thông tin tài khoản admin cho kỹ sư mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hand off",
+    "phonetic": "/ˈhænd ˈɔf/",
+    "translation": "chuyển giao việc đang làm",
+    "exampleSentence": "I'll hand off the on-call duty to the night shift at six.",
+    "exampleTranslation": "Mình sẽ chuyển ca trực on-call cho ca đêm lúc sáu giờ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "loop in",
+    "phonetic": "/ˈlup ˈɪn/",
+    "translation": "thêm ai vào cuộc trao đổi",
+    "exampleSentence": "Please loop in the product owner on this thread.",
+    "exampleTranslation": "Làm ơn thêm product owner vào luồng trao đổi này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "copy in",
+    "phonetic": "/ˈkɑpi ˈɪn/",
+    "translation": "cc ai vào email",
+    "exampleSentence": "Please copy in your manager on the email about the delay.",
+    "exampleTranslation": "Làm ơn cc quản lý của bạn vào email về việc chậm trễ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "reach out",
+    "phonetic": "/ˈritʃ ˈaʊt/",
+    "translation": "chủ động liên hệ",
+    "exampleSentence": "Feel free to reach out if you get stuck.",
+    "exampleTranslation": "Cứ chủ động liên hệ mình nếu bạn bị kẹt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "write back",
+    "phonetic": "/ˈraɪt ˈbæk/",
+    "translation": "trả lời lại bằng thư",
+    "exampleSentence": "The vendor still hasn't written back about our support ticket.",
+    "exampleTranslation": "Nhà cung cấp vẫn chưa trả lời ticket hỗ trợ của chúng tôi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "report back",
+    "phonetic": "/rɪˈpɔrt ˈbæk/",
+    "translation": "báo lại kết quả",
+    "exampleSentence": "I'll report back after I talk to the database team.",
+    "exampleTranslation": "Mình sẽ báo lại kết quả sau khi nói chuyện với nhóm database.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "push out",
+    "phonetic": "/ˈpʊʃ ˈaʊt/",
+    "translation": "đẩy bản phát hành ra",
+    "exampleSentence": "We push out a new build to testers every evening.",
+    "exampleTranslation": "Chúng tôi đẩy một bản build mới cho tester vào mỗi buổi tối.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "turn in",
+    "phonetic": "/ˈtɝn ˈɪn/",
+    "translation": "nộp (báo cáo, bài)",
+    "exampleSentence": "Please turn in your timesheets by Friday noon.",
+    "exampleTranslation": "Làm ơn nộp bảng chấm công trước trưa thứ Sáu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "write up",
+    "phonetic": "/ˈraɪt ˈʌp/",
+    "translation": "viết thành tài liệu",
+    "exampleSentence": "She wrote up the postmortem and shared it with the team.",
+    "exampleTranslation": "Cô ấy đã viết bản postmortem và chia sẻ cho cả nhóm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "put up",
+    "phonetic": "/ˈpʊt ˈʌp/",
+    "translation": "đăng lên (thông báo)",
+    "exampleSentence": "He put up a notice in the channel about the downtime.",
+    "exampleTranslation": "Anh ấy đã đăng thông báo trong kênh về thời gian ngừng hoạt động.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bounce back",
+    "phonetic": "/ˈbaʊns ˈbæk/",
+    "translation": "bị trả lại (email)",
+    "exampleSentence": "My email bounced back because the address was wrong.",
+    "exampleTranslation": "Email của mình bị trả lại vì địa chỉ bị sai.",
+    "pos": "phrasal verb",
+    "meanings": [
+      {
+        "pos": "phrasal verb",
+        "translation": "hồi phục lại sau sự cố hoặc khó khăn",
+        "exampleSentence": "The service bounced back within ten minutes of the restart.",
+        "exampleTranslation": "Dịch vụ hồi phục lại trong vòng mười phút sau khi khởi động lại."
+      }
+    ]
+  },
+  {
+    "word": "bring up",
+    "phonetic": "/ˈbrɪŋ ˈʌp/",
+    "translation": "nêu ra (vấn đề)",
+    "exampleSentence": "She brought up the performance issue during the stand-up.",
+    "exampleTranslation": "Cô ấy đã nêu vấn đề hiệu năng trong buổi stand-up.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "walk through",
+    "phonetic": "/ˈwɔk ˈθru/",
+    "translation": "hướng dẫn từng bước một",
+    "exampleSentence": "Can you walk through the deployment steps for me?",
+    "exampleTranslation": "Bạn hướng dẫn mình từng bước của quy trình deploy được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "talk over",
+    "phonetic": "/ˈtɔk ˈoʊvɚ/",
+    "translation": "bàn bạc kỹ trước khi chọn",
+    "exampleSentence": "Let's talk over the options before we pick one.",
+    "exampleTranslation": "Hãy bàn kỹ các lựa chọn trước khi chọn một cái.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hash out",
+    "phonetic": "/ˈhæʃ ˈaʊt/",
+    "translation": "thảo luận cho đến khi chốt được",
+    "exampleSentence": "The two teams hashed out the API contract in one long meeting.",
+    "exampleTranslation": "Hai nhóm đã thảo luận xong hợp đồng API trong một buổi họp dài.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sync up",
+    "phonetic": "/ˈsɪŋk ˈʌp/",
+    "translation": "họp ngắn để đồng bộ thông tin",
+    "exampleSentence": "We should sync up for ten minutes before the demo.",
+    "exampleTranslation": "Chúng ta nên họp nhanh mười phút để đồng bộ trước buổi demo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "weigh in",
+    "phonetic": "/ˈweɪ ˈɪn/",
+    "translation": "góp ý kiến vào cuộc thảo luận",
+    "exampleSentence": "Several developers weighed in on the naming discussion.",
+    "exampleTranslation": "Nhiều lập trình viên đã góp ý trong cuộc bàn về cách đặt tên.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "speak up",
+    "phonetic": "/ˈspik ˈʌp/",
+    "translation": "lên tiếng, nói to rõ",
+    "exampleSentence": "If something is unclear, please speak up during the meeting.",
+    "exampleTranslation": "Nếu có gì chưa rõ, hãy lên tiếng ngay trong buổi họp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "cut in",
+    "phonetic": "/ˈkʌt ˈɪn/",
+    "translation": "ngắt lời",
+    "exampleSentence": "Sorry to cut in, but the client just joined the call.",
+    "exampleTranslation": "Xin lỗi vì ngắt lời, nhưng khách hàng vừa vào cuộc gọi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "push back",
+    "phonetic": "/ˈpʊʃ ˈbæk/",
+    "translation": "phản đối, không chấp nhận ngay",
+    "exampleSentence": "I had to push back on the unrealistic deadline.",
+    "exampleTranslation": "Mình phải phản đối cái deadline phi thực tế đó.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "call out",
+    "phonetic": "/ˈkɔl ˈaʊt/",
+    "translation": "chỉ ra công khai (vấn đề)",
+    "exampleSentence": "The reviewer called out a security risk in my pull request.",
+    "exampleTranslation": "Người review đã chỉ ra một rủi ro bảo mật trong pull request của mình.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "point out",
+    "phonetic": "/ˈpɔɪnt ˈaʊt/",
+    "translation": "chỉ ra, lưu ý",
+    "exampleSentence": "Thanks for pointing out the typo in the docs.",
+    "exampleTranslation": "Cảm ơn bạn đã chỉ ra lỗi chính tả trong tài liệu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "kick around",
+    "phonetic": "/ˈkɪk əˈraʊnd/",
+    "translation": "bàn thử ý tưởng thoải mái",
+    "exampleSentence": "We kicked around a few ideas for the new onboarding flow.",
+    "exampleTranslation": "Chúng tôi đã bàn thử vài ý tưởng cho luồng onboarding mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "touch on",
+    "phonetic": "/ˈtʌtʃ ˈɑn/",
+    "translation": "đề cập sơ qua",
+    "exampleSentence": "We only touched on the security topic in the meeting.",
+    "exampleTranslation": "Chúng tôi chỉ đề cập sơ qua chủ đề bảo mật trong buổi họp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sum up",
+    "phonetic": "/ˈsʌm ˈʌp/",
+    "translation": "tóm tắt",
+    "exampleSentence": "Let me sum up the main decisions from today.",
+    "exampleTranslation": "Để mình tóm tắt các quyết định chính của hôm nay.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "drill down",
+    "phonetic": "/ˈdrɪl ˈdaʊn/",
+    "translation": "đào sâu vào chi tiết",
+    "exampleSentence": "We need to drill down into the numbers before we decide.",
+    "exampleTranslation": "Chúng ta cần đào sâu vào các con số trước khi quyết định.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "circle back",
+    "phonetic": "/ˈsɝkəl ˈbæk/",
+    "translation": "quay lại bàn sau",
+    "exampleSentence": "Let's circle back to this topic after lunch.",
+    "exampleTranslation": "Hãy quay lại chủ đề này sau bữa trưa.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "follow up",
+    "phonetic": "/ˈfɑloʊ ˈʌp/",
+    "translation": "theo dõi tiếp, liên hệ lại",
+    "exampleSentence": "I'll follow up with an email summarizing our call.",
+    "exampleTranslation": "Mình sẽ gửi một email tóm tắt cuộc gọi của chúng ta.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "spell out",
+    "phonetic": "/ˈspɛl ˈaʊt/",
+    "translation": "nói rõ ràng từng điều",
+    "exampleSentence": "Please spell out the acronyms for the new team members.",
+    "exampleTranslation": "Làm ơn giải thích rõ các từ viết tắt cho thành viên mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hop on",
+    "phonetic": "/ˈhɑp ˈɑn/",
+    "translation": "vào (cuộc gọi) nhanh",
+    "exampleSentence": "Can you hop on a quick call with me?",
+    "exampleTranslation": "Bạn vào một cuộc gọi nhanh với mình được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dial in",
+    "phonetic": "/ˈdaɪl ˈɪn/",
+    "translation": "tham gia họp từ xa",
+    "exampleSentence": "Remote engineers can dial in using the meeting link.",
+    "exampleTranslation": "Các kỹ sư làm từ xa có thể tham gia họp bằng link cuộc họp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "settle on",
+    "phonetic": "/ˈsɛtəl ˈɑn/",
+    "translation": "chốt chọn sau khi cân nhắc",
+    "exampleSentence": "After a long debate, we settled on a relational database.",
+    "exampleTranslation": "Sau cuộc tranh luận dài, chúng tôi đã chốt chọn một database quan hệ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "opt for",
+    "phonetic": "/ˈɑpt ˈfɔr/",
+    "translation": "lựa chọn (thay vì cái khác)",
+    "exampleSentence": "Most teams opt for a managed database instead of hosting their own.",
+    "exampleTranslation": "Hầu hết các nhóm chọn database được quản lý thay vì tự vận hành.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "go with",
+    "phonetic": "/ˈɡoʊ ˈwɪθ/",
+    "translation": "chọn dùng (giải pháp, công cụ)",
+    "exampleSentence": "I think we should go with the simpler solution.",
+    "exampleTranslation": "Mình nghĩ chúng ta nên chọn giải pháp đơn giản hơn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "buy into",
+    "phonetic": "/ˈbaɪ ˈɪntu/",
+    "translation": "tin tưởng và chấp nhận",
+    "exampleSentence": "It's hard to get the team to buy into a big rewrite.",
+    "exampleTranslation": "Rất khó để cả nhóm chấp nhận một đợt viết lại lớn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "come around",
+    "phonetic": "/ˈkʌm əˈraʊnd/",
+    "translation": "đổi ý và đồng tình",
+    "exampleSentence": "He didn't like the plan at first, but he came around.",
+    "exampleTranslation": "Lúc đầu anh ấy không thích kế hoạch, nhưng sau đó đã đổi ý.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "side with",
+    "phonetic": "/ˈsaɪd ˈwɪθ/",
+    "translation": "đứng về phía",
+    "exampleSentence": "Most of the team sided with the proposal to delay the release.",
+    "exampleTranslation": "Phần lớn cả nhóm đứng về phía đề xuất hoãn phát hành.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stick with",
+    "phonetic": "/ˈstɪk ˈwɪθ/",
+    "translation": "tiếp tục dùng, không đổi",
+    "exampleSentence": "Let's stick with the current framework for this project.",
+    "exampleTranslation": "Hãy tiếp tục dùng framework hiện tại cho dự án này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall back on",
+    "phonetic": "/ˈfɔl ˈbæk ˈɑn/",
+    "translation": "dùng phương án dự phòng",
+    "exampleSentence": "If the new tool fails, we can fall back on the old script.",
+    "exampleTranslation": "Nếu công cụ mới hỏng, ta có thể dùng lại script cũ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "go along with",
+    "phonetic": "/ˈɡoʊ əˈlɔŋ ˈwɪθ/",
+    "translation": "đồng ý làm theo",
+    "exampleSentence": "I'll go along with the plan if we add monitoring.",
+    "exampleTranslation": "Mình sẽ làm theo kế hoạch nếu chúng ta thêm phần giám sát.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "give in",
+    "phonetic": "/ˈɡɪv ˈɪn/",
+    "translation": "nhượng bộ",
+    "exampleSentence": "We shouldn't give in to every last-minute request.",
+    "exampleTranslation": "Chúng ta không nên nhượng bộ mọi yêu cầu vào phút chót.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "back down",
+    "phonetic": "/ˈbæk ˈdaʊn/",
+    "translation": "thôi phản đối, rút ý kiến",
+    "exampleSentence": "The client finally backed down and accepted the later deadline.",
+    "exampleTranslation": "Cuối cùng khách hàng đã thôi phản đối và chấp nhận deadline muộn hơn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "back out",
+    "phonetic": "/ˈbæk ˈaʊt/",
+    "translation": "rút khỏi cam kết",
+    "exampleSentence": "The vendor backed out of the deal at the last minute.",
+    "exampleTranslation": "Nhà cung cấp đã rút khỏi thoả thuận vào phút chót.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "think over",
+    "phonetic": "/ˈθɪŋk ˈoʊvɚ/",
+    "translation": "suy nghĩ kỹ",
+    "exampleSentence": "I need to think over your proposal before I answer.",
+    "exampleTranslation": "Mình cần suy nghĩ kỹ về đề xuất của bạn trước khi trả lời.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "weigh up",
+    "phonetic": "/ˈweɪ ˈʌp/",
+    "translation": "cân nhắc ưu nhược điểm",
+    "exampleSentence": "We have to weigh up the cost against the benefits.",
+    "exampleTranslation": "Chúng ta phải cân nhắc chi phí so với lợi ích.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sleep on",
+    "phonetic": "/ˈslip ˈɑn/",
+    "translation": "để qua đêm rồi quyết",
+    "exampleSentence": "Let me sleep on it and give you an answer tomorrow.",
+    "exampleTranslation": "Để mình suy nghĩ qua đêm rồi mai trả lời bạn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "put forward",
+    "phonetic": "/ˈpʊt ˈfɔrwɚd/",
+    "translation": "đề xuất",
+    "exampleSentence": "She put forward a proposal to adopt trunk-based development.",
+    "exampleTranslation": "Cô ấy đã đề xuất áp dụng trunk-based development.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "agree on",
+    "phonetic": "/əˈɡri ˈɑn/",
+    "translation": "thống nhất về",
+    "exampleSentence": "We couldn't agree on a naming convention.",
+    "exampleTranslation": "Chúng tôi không thống nhất được quy ước đặt tên.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "settle for",
+    "phonetic": "/ˈsɛtəl ˈfɔr/",
+    "translation": "chấp nhận phương án kém hơn",
+    "exampleSentence": "We had to settle for a quick fix because time was short.",
+    "exampleTranslation": "Chúng tôi phải chấp nhận một bản sửa nhanh vì thiếu thời gian.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "shoot down",
+    "phonetic": "/ˈʃut ˈdaʊn/",
+    "translation": "bác bỏ thẳng thừng (ý tưởng)",
+    "exampleSentence": "The architect shot down my idea in about thirty seconds.",
+    "exampleTranslation": "Kiến trúc sư đã bác bỏ ý tưởng của mình chỉ trong khoảng ba mươi giây.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "turn down",
+    "phonetic": "/ˈtɝn ˈdaʊn/",
+    "translation": "từ chối (đề nghị)",
+    "exampleSentence": "The manager turned down our request for extra budget.",
+    "exampleTranslation": "Quản lý đã từ chối yêu cầu thêm ngân sách của chúng tôi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "line up",
+    "phonetic": "/ˈlaɪn ˈʌp/",
+    "translation": "sắp xếp sẵn (người, việc)",
+    "exampleSentence": "I've lined up two reviewers for the pull request.",
+    "exampleTranslation": "Mình đã sắp xếp sẵn hai người review cho pull request.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "map out",
+    "phonetic": "/ˈmæp ˈaʊt/",
+    "translation": "vạch ra kế hoạch từng bước",
+    "exampleSentence": "Let's map out the migration steps on the whiteboard.",
+    "exampleTranslation": "Hãy vạch ra các bước migration trên bảng trắng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "block off",
+    "phonetic": "/ˈblɑk ˈɔf/",
+    "translation": "chặn lịch, giữ chỗ trống",
+    "exampleSentence": "She blocked off Friday afternoon for focused coding.",
+    "exampleTranslation": "Cô ấy đã chặn chiều thứ Sáu để tập trung viết code.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "set aside",
+    "phonetic": "/ˈsɛt əˈsaɪd/",
+    "translation": "dành riêng (thời gian, nguồn lực)",
+    "exampleSentence": "We set aside one day each sprint for technical debt.",
+    "exampleTranslation": "Mỗi sprint chúng tôi dành riêng một ngày để xử lý nợ kỹ thuật.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pencil in",
+    "phonetic": "/ˈpɛnsəl ˈɪn/",
+    "translation": "hẹn tạm, ghi lịch tạm",
+    "exampleSentence": "I'll pencil in the demo for Thursday morning.",
+    "exampleTranslation": "Mình sẽ ghi tạm buổi demo vào sáng thứ Năm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "squeeze in",
+    "phonetic": "/ˈskwiz ˈɪn/",
+    "translation": "nhét thêm vào lịch kín",
+    "exampleSentence": "Can we squeeze in a quick review before lunch?",
+    "exampleTranslation": "Chúng ta nhét thêm một buổi review nhanh trước bữa trưa được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "put off",
+    "phonetic": "/ˈpʊt ˈɔf/",
+    "translation": "trì hoãn",
+    "exampleSentence": "We can't put off the security upgrade any longer.",
+    "exampleTranslation": "Chúng ta không thể trì hoãn việc nâng cấp bảo mật thêm nữa.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "move up",
+    "phonetic": "/ˈmuv ˈʌp/",
+    "translation": "dời sớm lên",
+    "exampleSentence": "Management wants to move up the launch by two weeks.",
+    "exampleTranslation": "Ban quản lý muốn dời ngày ra mắt sớm lên hai tuần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "free up",
+    "phonetic": "/ˈfri ˈʌp/",
+    "translation": "giải phóng (thời gian, tài nguyên)",
+    "exampleSentence": "Automating tests will free up time for the whole team.",
+    "exampleTranslation": "Tự động hoá test sẽ giải phóng thời gian cho cả nhóm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tee up",
+    "phonetic": "/ˈti ˈʌp/",
+    "translation": "chuẩn bị sẵn (họp, quyết định)",
+    "exampleSentence": "I'll tee up the decision for tomorrow's planning meeting.",
+    "exampleTranslation": "Mình sẽ chuẩn bị sẵn quyết định này cho buổi họp lập kế hoạch ngày mai.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "scope out",
+    "phonetic": "/ˈskoʊp ˈaʊt/",
+    "translation": "khảo sát phạm vi công việc",
+    "exampleSentence": "The tech lead will scope out the effort for the new feature.",
+    "exampleTranslation": "Tech lead sẽ khảo sát khối lượng công việc cho tính năng mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sketch out",
+    "phonetic": "/ˈskɛtʃ ˈaʊt/",
+    "translation": "phác thảo sơ bộ",
+    "exampleSentence": "Could you sketch out a rough plan for the migration?",
+    "exampleTranslation": "Bạn phác thảo sơ bộ một kế hoạch cho đợt migration được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run over",
+    "phonetic": "/ˈrʌn ˈoʊvɚ/",
+    "translation": "kéo dài quá giờ",
+    "exampleSentence": "The meeting ran over by half an hour again.",
+    "exampleTranslation": "Buổi họp lại kéo dài quá giờ nửa tiếng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "drag on",
+    "phonetic": "/ˈdræɡ ˈɑn/",
+    "translation": "kéo dài lê thê",
+    "exampleSentence": "The planning session dragged on until almost seven.",
+    "exampleTranslation": "Buổi lập kế hoạch kéo dài lê thê đến gần bảy giờ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall through",
+    "phonetic": "/ˈfɔl ˈθru/",
+    "translation": "không thành, đổ bể",
+    "exampleSentence": "The release plan fell through when the vendor missed the deadline.",
+    "exampleTranslation": "Kế hoạch phát hành đổ bể khi nhà cung cấp trễ hạn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hold up",
+    "phonetic": "/ˈhoʊld ˈʌp/",
+    "translation": "làm chậm trễ",
+    "exampleSentence": "The missing API keys held up the whole rollout.",
+    "exampleTranslation": "Việc thiếu API key đã làm chậm cả đợt triển khai.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tie up",
+    "phonetic": "/ˈtaɪ ˈʌp/",
+    "translation": "chiếm dụng (người, tài nguyên)",
+    "exampleSentence": "That migration will tie up two engineers for a month.",
+    "exampleTranslation": "Đợt migration đó sẽ chiếm dụng hai kỹ sư trong một tháng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "ramp up",
+    "phonetic": "/ˈræmp ˈʌp/",
+    "translation": "tăng dần khối lượng, nhịp độ",
+    "exampleSentence": "We'll ramp up testing as the release date gets closer.",
+    "exampleTranslation": "Chúng tôi sẽ tăng dần việc test khi ngày phát hành đến gần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "check back",
+    "phonetic": "/ˈtʃɛk ˈbæk/",
+    "translation": "quay lại kiểm tra sau",
+    "exampleSentence": "I'll check back on Monday to see if the build is stable.",
+    "exampleTranslation": "Thứ Hai mình sẽ quay lại xem build đã ổn định chưa.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "book up",
+    "phonetic": "/ˈbʊk ˈʌp/",
+    "translation": "kín lịch, hết chỗ trống",
+    "exampleSentence": "Our team calendar is booked up until the end of the month.",
+    "exampleTranslation": "Lịch của nhóm chúng tôi đã kín đến cuối tháng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "work on",
+    "phonetic": "/ˈwɝk ˈɑn/",
+    "translation": "đang làm, xử lý một việc",
+    "exampleSentence": "I'm working on the login bug right now.",
+    "exampleTranslation": "Mình đang xử lý lỗi đăng nhập ngay bây giờ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "buckle down",
+    "phonetic": "/ˈbʌkəl ˈdaʊn/",
+    "translation": "tập trung làm nghiêm túc",
+    "exampleSentence": "We need to buckle down if we want to ship by Friday.",
+    "exampleTranslation": "Nếu muốn giao hàng vào thứ Sáu thì chúng ta phải tập trung làm nghiêm túc.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "power through",
+    "phonetic": "/ˈpaʊɚ ˈθru/",
+    "translation": "cố làm xong dù mệt",
+    "exampleSentence": "The team powered through the weekend to fix the outage.",
+    "exampleTranslation": "Cả nhóm cố làm suốt cuối tuần để khắc phục sự cố.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slog through",
+    "phonetic": "/ˈslɑɡ ˈθru/",
+    "translation": "vất vả làm hết việc nhàm chán",
+    "exampleSentence": "He had to slog through hundreds of old tickets.",
+    "exampleTranslation": "Anh ấy phải vất vả đọc hết hàng trăm ticket cũ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "plug away",
+    "phonetic": "/ˈplʌɡ əˈweɪ/",
+    "translation": "kiên trì làm đều đặn",
+    "exampleSentence": "She kept plugging away at the migration all quarter.",
+    "exampleTranslation": "Cô ấy kiên trì làm đều phần migration suốt cả quý.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "crank out",
+    "phonetic": "/ˈkræŋk ˈaʊt/",
+    "translation": "làm ra nhanh hàng loạt",
+    "exampleSentence": "Our interns can crank out ten test cases a day.",
+    "exampleTranslation": "Các bạn thực tập của chúng tôi làm ra được mười test case mỗi ngày.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "knock out",
+    "phonetic": "/ˈnɑk ˈaʊt/",
+    "translation": "làm xong nhanh gọn",
+    "exampleSentence": "I'll knock out these small fixes before lunch.",
+    "exampleTranslation": "Mình sẽ làm nhanh gọn mấy bản sửa nhỏ này trước bữa trưa.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pitch in",
+    "phonetic": "/ˈpɪtʃ ˈɪn/",
+    "translation": "xúm vào giúp làm chung",
+    "exampleSentence": "Everyone pitched in to clear the review backlog.",
+    "exampleTranslation": "Ai cũng xúm vào giúp dọn hết đống review tồn đọng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "chip in",
+    "phonetic": "/ˈtʃɪp ˈɪn/",
+    "translation": "góp một phần thời gian hoặc tiền",
+    "exampleSentence": "Could you chip in a few hours on the docs?",
+    "exampleTranslation": "Bạn góp vài tiếng cho phần tài liệu được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "step up",
+    "phonetic": "/ˈstɛp ˈʌp/",
+    "translation": "đứng ra nhận thêm trách nhiệm",
+    "exampleSentence": "When our lead left, a junior dev stepped up to run the sprint.",
+    "exampleTranslation": "Khi trưởng nhóm nghỉ, một dev junior đã đứng ra dẫn dắt sprint.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "finish off",
+    "phonetic": "/ˈfɪnɪʃ ˈɔf/",
+    "translation": "làm nốt phần cuối",
+    "exampleSentence": "I just need an hour to finish off the unit tests.",
+    "exampleTranslation": "Mình chỉ cần một tiếng để làm nốt phần unit test.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "polish off",
+    "phonetic": "/ˈpɑlɪʃ ˈɔf/",
+    "translation": "làm nốt gọn phần việc còn lại",
+    "exampleSentence": "She polished off the last three tickets in one afternoon.",
+    "exampleTranslation": "Cô ấy làm nốt gọn ba ticket cuối cùng chỉ trong một buổi chiều.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "get through",
+    "phonetic": "/ˈɡɛt ˈθru/",
+    "translation": "làm hết cả khối lượng việc",
+    "exampleSentence": "I hope we can get through the whole agenda today.",
+    "exampleTranslation": "Hy vọng hôm nay chúng ta làm hết được toàn bộ nội dung họp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tidy up",
+    "phonetic": "/ˈtaɪdi ˈʌp/",
+    "translation": "dọn gọn lại (code, ticket)",
+    "exampleSentence": "Please tidy up your branch before opening the pull request.",
+    "exampleTranslation": "Hãy dọn gọn branch của bạn trước khi mở pull request.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sweat over",
+    "phonetic": "/ˈswɛt ˈoʊvɚ/",
+    "translation": "mất công lo chi tiết nhỏ",
+    "exampleSentence": "Don't sweat over the variable names in a first draft.",
+    "exampleTranslation": "Đừng quá lo lắng về tên biến trong bản nháp đầu tiên.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "burn out",
+    "phonetic": "/ˈbɝn ˈaʊt/",
+    "translation": "kiệt sức vì làm quá nhiều",
+    "exampleSentence": "Several engineers burned out during the long release crunch.",
+    "exampleTranslation": "Nhiều kỹ sư đã kiệt sức trong đợt gấp rút phát hành kéo dài.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slack off",
+    "phonetic": "/ˈslæk ˈɔf/",
+    "translation": "lơ là, làm việc cầm chừng",
+    "exampleSentence": "Nobody can slack off while the deadline is this close.",
+    "exampleTranslation": "Không ai được lơ là khi hạn chót đã gần thế này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "mess around",
+    "phonetic": "/ˈmɛs əˈraʊnd/",
+    "translation": "nghịch thử, thử lung tung",
+    "exampleSentence": "I was just messing around with the config, not fixing anything.",
+    "exampleTranslation": "Mình chỉ nghịch thử với file cấu hình, chứ chưa sửa gì cả.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dive into",
+    "phonetic": "/ˈdaɪv ˈɪntu/",
+    "translation": "bắt tay vào tìm hiểu sâu",
+    "exampleSentence": "Let's dive into the logs and see what actually happened.",
+    "exampleTranslation": "Mình cùng đi sâu vào log xem thực sự đã xảy ra chuyện gì.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "grind out",
+    "phonetic": "/ˈɡraɪnd ˈaʊt/",
+    "translation": "cày bền bỉ cho ra kết quả",
+    "exampleSentence": "We ground out a working prototype over the weekend.",
+    "exampleTranslation": "Bọn mình cày bền bỉ ra một bản mẫu chạy được suốt cuối tuần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall over",
+    "phonetic": "/ˈfɔl ˈoʊvɚ/",
+    "translation": "sập khi quá tải",
+    "exampleSentence": "Our login service falls over whenever traffic doubles.",
+    "exampleTranslation": "Dịch vụ đăng nhập của chúng tôi sập mỗi khi lượng truy cập tăng gấp đôi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "trip up",
+    "phonetic": "/ˈtrɪp ˈʌp/",
+    "translation": "làm vấp, gây lỗi bất ngờ",
+    "exampleSentence": "Timezone differences often trip up new developers on our team.",
+    "exampleTranslation": "Chênh lệch múi giờ thường làm các dev mới trong nhóm vấp lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run into",
+    "phonetic": "/ˈrʌn ˈɪntu/",
+    "translation": "gặp phải (vấn đề)",
+    "exampleSentence": "We ran into a permissions issue during the install.",
+    "exampleTranslation": "Chúng tôi gặp một vấn đề về quyền trong lúc cài đặt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "come across",
+    "phonetic": "/ˈkʌm əˈkrɔs/",
+    "translation": "tình cờ gặp thấy",
+    "exampleSentence": "I came across a strange error while reading the logs.",
+    "exampleTranslation": "Mình tình cờ gặp một lỗi lạ khi đọc log.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "crop up",
+    "phonetic": "/ˈkrɑp ˈʌp/",
+    "translation": "bỗng nảy sinh (vấn đề mới)",
+    "exampleSentence": "New bugs keep cropping up every time we merge.",
+    "exampleTranslation": "Lỗi mới cứ nảy sinh mỗi lần chúng ta merge.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "turn out",
+    "phonetic": "/ˈtɝn ˈaʊt/",
+    "translation": "hoá ra là",
+    "exampleSentence": "The slow page turned out to be a missing index.",
+    "exampleTranslation": "Trang chạy chậm hoá ra là do thiếu index.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bubble up",
+    "phonetic": "/ˈbʌbəl ˈʌp/",
+    "translation": "lỗi nổi lên từ tầng dưới",
+    "exampleSentence": "Database errors bubble up to the user as blank pages.",
+    "exampleTranslation": "Lỗi cơ sở dữ liệu nổi lên tới người dùng dưới dạng trang trắng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "back off",
+    "phonetic": "/ˈbæk ˈɔf/",
+    "translation": "lùi lại, giãn cách trước khi thử lại",
+    "exampleSentence": "The client should back off for a few seconds after a 429 error.",
+    "exampleTranslation": "Client nên lùi lại vài giây rồi mới thử lại sau lỗi 429.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "end up",
+    "phonetic": "/ˈɛnd ˈʌp/",
+    "translation": "rốt cuộc rơi vào tình trạng nào đó",
+    "exampleSentence": "We ended up rewriting the whole parser from scratch.",
+    "exampleTranslation": "Rốt cuộc bọn mình phải viết lại cả bộ phân tích từ đầu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "conk out",
+    "phonetic": "/ˈkɑŋk ˈaʊt/",
+    "translation": "hỏng, ngừng chạy đột ngột",
+    "exampleSentence": "The old build server conked out again last night.",
+    "exampleTranslation": "Máy chủ build cũ lại hỏng đột ngột đêm qua.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "lock up",
+    "phonetic": "/ˈlɑk ˈʌp/",
+    "translation": "treo cứng, không phản hồi",
+    "exampleSentence": "The app locks up whenever I upload a large file.",
+    "exampleTranslation": "Ứng dụng treo cứng mỗi khi mình tải lên file lớn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fail over",
+    "phonetic": "/ˈfeɪl ˈoʊvɚ/",
+    "translation": "tự chuyển sang hệ thống dự phòng",
+    "exampleSentence": "The database failed over to the replica within seconds.",
+    "exampleTranslation": "Database tự chuyển sang bản sao dự phòng trong vài giây.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "spill over",
+    "phonetic": "/ˈspɪl ˈoʊvɚ/",
+    "translation": "lan sang chỗ khác",
+    "exampleSentence": "The outage spilled over into the payment service.",
+    "exampleTranslation": "Sự cố lan sang cả dịch vụ thanh toán.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wear out",
+    "phonetic": "/ˈwɛr ˈaʊt/",
+    "translation": "hao mòn hết tuổi thọ",
+    "exampleSentence": "The SSDs wore out faster than we expected.",
+    "exampleTranslation": "Các ổ SSD hao mòn nhanh hơn bọn mình dự tính.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "drag down",
+    "phonetic": "/ˈdræɡ ˈdaʊn/",
+    "translation": "kéo tụt hiệu năng",
+    "exampleSentence": "One slow query is dragging down the whole page.",
+    "exampleTranslation": "Chỉ một truy vấn chậm đang kéo tụt cả trang.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run out",
+    "phonetic": "/ˈrʌn ˈaʊt/",
+    "translation": "cạn kiệt",
+    "exampleSentence": "The server ran out of memory around midnight.",
+    "exampleTranslation": "Máy chủ cạn bộ nhớ vào khoảng nửa đêm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "flare up",
+    "phonetic": "/ˈflɛr ˈʌp/",
+    "translation": "bùng lên lại",
+    "exampleSentence": "The old bug flared up after the library upgrade.",
+    "exampleTranslation": "Lỗi cũ bùng lên lại sau khi nâng cấp thư viện.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "cave in",
+    "phonetic": "/ˈkeɪv ˈɪn/",
+    "translation": "sụp đổ dưới tải",
+    "exampleSentence": "The cache layer caved in under the sudden traffic.",
+    "exampleTranslation": "Tầng cache sụp đổ dưới lượng truy cập tăng đột ngột.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall short",
+    "phonetic": "/ˈfɔl ˈʃɔrt/",
+    "translation": "không đạt mức cần thiết",
+    "exampleSentence": "Our tests fell short of covering the edge cases.",
+    "exampleTranslation": "Bộ test của bọn mình chưa đủ để phủ các trường hợp biên.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "kick in",
+    "phonetic": "/ˈkɪk ˈɪn/",
+    "translation": "bắt đầu có tác dụng",
+    "exampleSentence": "The autoscaler kicked in a minute too late.",
+    "exampleTranslation": "Bộ tự mở rộng bắt đầu chạy muộn mất một phút.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "check with",
+    "phonetic": "/ˈtʃɛk ˈwɪð/",
+    "translation": "hỏi lại để xác nhận",
+    "exampleSentence": "I'll check with the product owner before changing the flow.",
+    "exampleTranslation": "Mình sẽ hỏi lại product owner trước khi đổi luồng này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "call on",
+    "phonetic": "/ˈkɔl ˈɑn/",
+    "translation": "mời ai trả lời hoặc phát biểu",
+    "exampleSentence": "The tech lead called on me to explain the schema.",
+    "exampleTranslation": "Tech lead mời mình giải thích schema.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "count on",
+    "phonetic": "/ˈkaʊnt ˈɑn/",
+    "translation": "tin chắc ai sẽ giúp",
+    "exampleSentence": "You can count on me to review it today.",
+    "exampleTranslation": "Bạn cứ tin mình sẽ review nó trong hôm nay.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "lean on",
+    "phonetic": "/ˈlin ˈɑn/",
+    "translation": "nhờ cậy, dựa vào ai",
+    "exampleSentence": "I lean on my teammates a lot when I'm learning Kubernetes.",
+    "exampleTranslation": "Mình nhờ cậy đồng đội rất nhiều khi học Kubernetes.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "turn to",
+    "phonetic": "/ˈtɝn tu/",
+    "translation": "tìm đến ai để nhờ giúp",
+    "exampleSentence": "Whenever I'm stuck, I turn to our senior engineer first.",
+    "exampleTranslation": "Mỗi khi bị kẹt, mình tìm đến kỹ sư senior của nhóm trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "ask around",
+    "phonetic": "/ˈæsk əˈraʊnd/",
+    "translation": "hỏi thăm nhiều người",
+    "exampleSentence": "I'll ask around to see who owns this service.",
+    "exampleTranslation": "Mình sẽ hỏi quanh xem ai phụ trách dịch vụ này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "chime in",
+    "phonetic": "/ˈtʃaɪm ˈɪn/",
+    "translation": "chen vào góp ý",
+    "exampleSentence": "Feel free to chime in on the thread if you disagree.",
+    "exampleTranslation": "Cứ chen vào góp ý trong thread nếu bạn không đồng ý.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "jump in",
+    "phonetic": "/ˈdʒʌmp ˈɪn/",
+    "translation": "nhảy vào hỗ trợ ngay",
+    "exampleSentence": "Our on-call engineer jumped in as soon as I posted.",
+    "exampleTranslation": "Kỹ sư trực đã nhảy vào hỗ trợ ngay khi mình đăng bài.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "swing by",
+    "phonetic": "/ˈswɪŋ ˈbaɪ/",
+    "translation": "ghé qua chỗ ai hỏi nhanh",
+    "exampleSentence": "Feel free to swing by my desk if you have questions.",
+    "exampleTranslation": "Cứ ghé qua bàn mình nếu bạn có câu hỏi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pair up",
+    "phonetic": "/ˈpɛr ˈʌp/",
+    "translation": "ghép cặp làm chung",
+    "exampleSentence": "Newcomers usually pair up with a senior for the first week.",
+    "exampleTranslation": "Người mới thường ghép cặp với một senior trong tuần đầu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "team up",
+    "phonetic": "/ˈtim ˈʌp/",
+    "translation": "hợp sức với nhóm khác",
+    "exampleSentence": "Frontend and backend teamed up to track down the slow request.",
+    "exampleTranslation": "Frontend và backend hợp sức để lần ra request chậm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "help out",
+    "phonetic": "/ˈhɛlp ˈaʊt/",
+    "translation": "giúp một tay",
+    "exampleSentence": "Thanks for helping out with the release last night.",
+    "exampleTranslation": "Cảm ơn bạn đã giúp một tay trong đợt phát hành tối qua.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hit up",
+    "phonetic": "/ˈhɪt ˈʌp/",
+    "translation": "nhắn nhờ ai (thân mật)",
+    "exampleSentence": "Just hit up the platform team on Slack for access.",
+    "exampleTranslation": "Cứ nhắn nhóm platform trên Slack để xin quyền truy cập.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "call up",
+    "phonetic": "/ˈkɔl ˈʌp/",
+    "translation": "gọi điện cho ai",
+    "exampleSentence": "I called up the vendor to ask about the outage.",
+    "exampleTranslation": "Mình gọi điện cho nhà cung cấp để hỏi về sự cố.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "check in with",
+    "phonetic": "/ˈtʃɛk ˈɪn wɪð/",
+    "translation": "hỏi thăm tình hình ai",
+    "exampleSentence": "I'll check in with the QA team after lunch.",
+    "exampleTranslation": "Sau bữa trưa mình sẽ hỏi thăm tình hình bên QA.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bounce ideas off",
+    "phonetic": "/ˈbaʊns aɪˈdiəz ˈɔf/",
+    "translation": "trao đổi thử ý tưởng với ai",
+    "exampleSentence": "Can I bounce ideas off you before the demo?",
+    "exampleTranslation": "Mình trao đổi thử vài ý tưởng với bạn trước buổi demo được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tap into",
+    "phonetic": "/ˈtæp ˈɪntu/",
+    "translation": "tận dụng kiến thức của ai",
+    "exampleSentence": "You should tap into the team's experience with payments.",
+    "exampleTranslation": "Bạn nên tận dụng kinh nghiệm của nhóm về thanh toán.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull aside",
+    "phonetic": "/ˈpʊl əˈsaɪd/",
+    "translation": "mời ai ra nói riêng",
+    "exampleSentence": "I asked to pull aside the lead for a quick chat.",
+    "exampleTranslation": "Mình xin mời trưởng nhóm ra nói riêng một lát.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sit down with",
+    "phonetic": "/ˈsɪt ˈdaʊn wɪð/",
+    "translation": "ngồi lại bàn bạc với ai",
+    "exampleSentence": "Let's sit down with the product manager and sort this out.",
+    "exampleTranslation": "Mình ngồi lại với PM để giải quyết chuyện này nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run by",
+    "phonetic": "/ˈrʌn ˈbaɪ/",
+    "translation": "đưa cho ai xem trước",
+    "exampleSentence": "I'd like to run by you my plan for the migration.",
+    "exampleTranslation": "Mình muốn đưa bạn xem trước kế hoạch di chuyển dữ liệu của mình.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run through",
+    "phonetic": "/ˈrʌn ˈθru/",
+    "translation": "điểm nhanh qua một lượt",
+    "exampleSentence": "I'll run through the main changes in two minutes.",
+    "exampleTranslation": "Mình sẽ điểm nhanh các thay đổi chính trong hai phút.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "get across",
+    "phonetic": "/ˈɡɛt əˈkrɔs/",
+    "translation": "truyền đạt cho người ta hiểu",
+    "exampleSentence": "I couldn't get across why the schema had to change.",
+    "exampleTranslation": "Mình không truyền đạt được vì sao schema phải thay đổi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "jot down",
+    "phonetic": "/ˈdʒɑt ˈdaʊn/",
+    "translation": "ghi nhanh",
+    "exampleSentence": "I jotted down a few questions before the call.",
+    "exampleTranslation": "Mình ghi nhanh vài câu hỏi trước cuộc gọi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "gloss over",
+    "phonetic": "/ˈɡlɔs ˈoʊvɚ/",
+    "translation": "nói lướt qua cho xong",
+    "exampleSentence": "Don't gloss over the risks in the demo.",
+    "exampleTranslation": "Đừng nói lướt qua các rủi ro trong buổi demo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dumb down",
+    "phonetic": "/ˈdʌm ˈdaʊn/",
+    "translation": "đơn giản hoá quá mức",
+    "exampleSentence": "I had to dumb down the explanation for the client.",
+    "exampleTranslation": "Mình phải đơn giản hoá quá mức phần giải thích cho khách.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "play down",
+    "phonetic": "/ˈpleɪ ˈdaʊn/",
+    "translation": "hạ thấp mức độ nghiêm trọng",
+    "exampleSentence": "Management tried to play down the outage.",
+    "exampleTranslation": "Ban quản lý cố hạ thấp mức độ nghiêm trọng của sự cố.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "rattle off",
+    "phonetic": "/ˈrætl ˈɔf/",
+    "translation": "đọc làu làu một mạch",
+    "exampleSentence": "He rattled off the whole list of error codes from memory.",
+    "exampleTranslation": "Anh ấy đọc làu làu cả danh sách mã lỗi theo trí nhớ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run down",
+    "phonetic": "/ˈrʌn ˈdaʊn/",
+    "translation": "điểm nhanh qua danh sách",
+    "exampleSentence": "Let me run down the open issues quickly.",
+    "exampleTranslation": "Để mình điểm nhanh qua các vấn đề còn mở.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "walk back",
+    "phonetic": "/ˈwɔk ˈbæk/",
+    "translation": "rút lại phát biểu",
+    "exampleSentence": "She walked back her claim after seeing the data.",
+    "exampleTranslation": "Cô ấy rút lại phát biểu sau khi thấy số liệu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "talk up",
+    "phonetic": "/ˈtɔk ˈʌp/",
+    "translation": "tâng bốc, nói quá lên",
+    "exampleSentence": "Sales talked up a feature that wasn't built yet.",
+    "exampleTranslation": "Bên kinh doanh nói quá lên về một tính năng chưa làm xong.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "work through",
+    "phonetic": "/ˈwɝk ˈθru/",
+    "translation": "làm lần lượt từng bước",
+    "exampleSentence": "Let's work through an example together.",
+    "exampleTranslation": "Mình cùng làm lần lượt qua một ví dụ nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "step through",
+    "phonetic": "/ˈstɛp ˈθru/",
+    "translation": "chạy từng bước qua đoạn code",
+    "exampleSentence": "I stepped through the code line by line.",
+    "exampleTranslation": "Mình chạy từng bước qua code, từng dòng một.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "zoom in",
+    "phonetic": "/ˈzum ˈɪn/",
+    "translation": "đi sâu vào chi tiết",
+    "exampleSentence": "Let's zoom in on the checkout step.",
+    "exampleTranslation": "Mình đi sâu vào bước thanh toán nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "zoom out",
+    "phonetic": "/ˈzum ˈaʊt/",
+    "translation": "nhìn lại bức tranh tổng thể",
+    "exampleSentence": "Let's zoom out and look at the whole architecture.",
+    "exampleTranslation": "Mình nhìn lại toàn bộ kiến trúc nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tease out",
+    "phonetic": "/ˈtiz ˈaʊt/",
+    "translation": "gỡ dần ra, rút ra từng chút",
+    "exampleSentence": "We teased out the real requirements over three calls.",
+    "exampleTranslation": "Bọn mình gỡ dần ra yêu cầu thật sau ba cuộc gọi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull apart",
+    "phonetic": "/ˈpʊl əˈpɑrt/",
+    "translation": "mổ xẻ kỹ lưỡng",
+    "exampleSentence": "The reviewers pulled apart my design doc.",
+    "exampleTranslation": "Những người review mổ xẻ kỹ lưỡng tài liệu thiết kế của mình.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "break apart",
+    "phonetic": "/ˈbreɪk əˈpɑrt/",
+    "translation": "tách nhỏ ra",
+    "exampleSentence": "We should break apart this big task into smaller tickets.",
+    "exampleTranslation": "Bọn mình nên tách việc lớn này thành các ticket nhỏ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "read out",
+    "phonetic": "/ˈrid ˈaʊt/",
+    "translation": "đọc to lên",
+    "exampleSentence": "She read out the error message to the whole team.",
+    "exampleTranslation": "Cô ấy đọc to thông báo lỗi cho cả nhóm nghe.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "read through",
+    "phonetic": "/ˈrid ˈθru/",
+    "translation": "đọc hết từ đầu đến cuối",
+    "exampleSentence": "I read through the whole spec last night.",
+    "exampleTranslation": "Tối qua mình đọc hết bản đặc tả từ đầu đến cuối.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "set out",
+    "phonetic": "/ˈsɛt ˈaʊt/",
+    "translation": "trình bày rõ ràng",
+    "exampleSentence": "The RFC sets out the goals and the non-goals.",
+    "exampleTranslation": "RFC trình bày rõ các mục tiêu và các thứ không làm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull down",
+    "phonetic": "/ˈpʊl ˈdaʊn/",
+    "translation": "tải bản mới về máy",
+    "exampleSentence": "I'll pull down your changes and test them locally.",
+    "exampleTranslation": "Mình sẽ tải thay đổi của bạn về và test trên máy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "filter out",
+    "phonetic": "/ˈfɪltɚ ˈaʊt/",
+    "translation": "lọc bỏ dữ liệu rác",
+    "exampleSentence": "We filter out bot traffic before counting users.",
+    "exampleTranslation": "Chúng tôi lọc bỏ lưu lượng của bot trước khi đếm người dùng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "clear out",
+    "phonetic": "/ˈklɪr ˈaʊt/",
+    "translation": "dọn sạch thứ cũ",
+    "exampleSentence": "I need to clear out the temp folder every week.",
+    "exampleTranslation": "Mình cần dọn sạch thư mục tạm mỗi tuần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fill up",
+    "phonetic": "/ˈfɪl ˈʌp/",
+    "translation": "đầy dần (ổ đĩa)",
+    "exampleSentence": "The disk filled up because logging was set to debug.",
+    "exampleTranslation": "Ổ đĩa bị đầy vì logging bị đặt ở mức debug.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pile up",
+    "phonetic": "/ˈpaɪl ˈʌp/",
+    "translation": "tích tụ dồn lại",
+    "exampleSentence": "Messages piled up in the queue during the outage.",
+    "exampleTranslation": "Tin nhắn dồn đống trong hàng đợi suốt sự cố.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "copy over",
+    "phonetic": "/ˈkɑpi ˈoʊvɚ/",
+    "translation": "chép sang nơi khác",
+    "exampleSentence": "I'll copy over the config files to the new server.",
+    "exampleTranslation": "Mình sẽ chép các file cấu hình sang máy chủ mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "zip up",
+    "phonetic": "/ˈzɪp ˈʌp/",
+    "translation": "nén thành file zip",
+    "exampleSentence": "Zip up the logs and attach them to the ticket.",
+    "exampleTranslation": "Nén log lại rồi đính kèm vào ticket.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "spit out",
+    "phonetic": "/ˈspɪt ˈaʊt/",
+    "translation": "xuất ra (kết quả, log)",
+    "exampleSentence": "The script spits out a CSV file at the end.",
+    "exampleTranslation": "Script xuất ra một file CSV ở cuối.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "blow away",
+    "phonetic": "/ˈbloʊ əˈweɪ/",
+    "translation": "xoá sạch hẳn (cache)",
+    "exampleSentence": "Just blow away the cache folder and rebuild everything.",
+    "exampleTranslation": "Cứ xoá sạch thư mục cache rồi build lại tất cả.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hang on to",
+    "phonetic": "/ˈhæŋ ˈɑn tu/",
+    "translation": "giữ lại, không xoá",
+    "exampleSentence": "Let's hang on to the raw data for ninety days.",
+    "exampleTranslation": "Mình giữ lại dữ liệu thô trong chín mươi ngày.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "split up",
+    "phonetic": "/ˈsplɪt ˈʌp/",
+    "translation": "tách thành nhiều phần",
+    "exampleSentence": "We should split up this huge file into smaller chunks.",
+    "exampleTranslation": "Ta nên tách file khổng lồ này thành các phần nhỏ hơn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dump out",
+    "phonetic": "/ˈdʌmp ˈaʊt/",
+    "translation": "xuất toàn bộ dữ liệu ra",
+    "exampleSentence": "The script dumps out every table to a CSV file.",
+    "exampleTranslation": "Script xuất toàn bộ các bảng ra file CSV.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull up",
+    "phonetic": "/ˈpʊl ˈʌp/",
+    "translation": "mở ra để xem",
+    "exampleSentence": "Can you pull up the dashboard on your screen?",
+    "exampleTranslation": "Bạn mở bảng theo dõi ra màn hình được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sort out",
+    "phonetic": "/ˈsɔrt ˈaʊt/",
+    "translation": "sắp xếp và giải quyết cho ổn",
+    "exampleSentence": "I need to sort out these duplicate records.",
+    "exampleTranslation": "Mình cần xử lý cho ổn các bản ghi trùng này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pick out",
+    "phonetic": "/ˈpɪk ˈaʊt/",
+    "translation": "chọn riêng ra",
+    "exampleSentence": "The script picks out the failed rows and retries them.",
+    "exampleTranslation": "Script chọn riêng các dòng thất bại và thử lại.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "key in",
+    "phonetic": "/ˈki ˈɪn/",
+    "translation": "gõ dữ liệu vào",
+    "exampleSentence": "Just key in the order number and press Enter.",
+    "exampleTranslation": "Bạn chỉ cần gõ số đơn hàng vào rồi bấm Enter.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "load up",
+    "phonetic": "/ˈloʊd ˈʌp/",
+    "translation": "nạp dữ liệu vào",
+    "exampleSentence": "We loaded up the test database with sample data.",
+    "exampleTranslation": "Bọn mình nạp dữ liệu mẫu vào database test.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "clean out",
+    "phonetic": "/ˈklin ˈaʊt/",
+    "translation": "dọn sạch hết",
+    "exampleSentence": "I cleaned out the old logs to free some disk space.",
+    "exampleTranslation": "Mình dọn sạch log cũ để lấy lại chút dung lượng ổ đĩa.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slice up",
+    "phonetic": "/ˈslaɪs ˈʌp/",
+    "translation": "chia nhỏ dữ liệu",
+    "exampleSentence": "We sliced up the dataset by region.",
+    "exampleTranslation": "Bọn mình chia nhỏ tập dữ liệu theo khu vực.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "merge in",
+    "phonetic": "/ˈmɝdʒ ˈɪn/",
+    "translation": "gộp thêm vào",
+    "exampleSentence": "Please merge in the latest changes from main.",
+    "exampleTranslation": "Bạn gộp thêm các thay đổi mới nhất từ nhánh main vào nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "take on",
+    "phonetic": "/ˈteɪk ˈɑn/",
+    "translation": "tuyển thêm, nhận vào làm",
+    "exampleSentence": "The startup took on three backend developers this spring.",
+    "exampleTranslation": "Startup đã nhận thêm ba lập trình viên backend vào mùa xuân này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "let go",
+    "phonetic": "/ˈlɛt ˈɡoʊ/",
+    "translation": "cho nghỉ việc",
+    "exampleSentence": "They had to let go a few contractors after the budget cut.",
+    "exampleTranslation": "Họ phải cho vài nhân viên hợp đồng nghỉ việc sau đợt cắt ngân sách.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "step down",
+    "phonetic": "/ˈstɛp ˈdaʊn/",
+    "translation": "từ chức",
+    "exampleSentence": "Our CTO stepped down last month after five years at the company.",
+    "exampleTranslation": "CTO của chúng tôi đã từ chức tháng trước sau năm năm làm ở công ty.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "come on board",
+    "phonetic": "/ˈkʌm ˈɑn ˈbɔrd/",
+    "translation": "gia nhập nhóm",
+    "exampleSentence": "Two new testers will come on board next Monday.",
+    "exampleTranslation": "Hai tester mới sẽ gia nhập nhóm vào thứ Hai tới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "get along",
+    "phonetic": "/ˈɡɛt əˈlɔŋ/",
+    "translation": "hòa thuận với nhau",
+    "exampleSentence": "The designers and developers get along really well here.",
+    "exampleTranslation": "Designer và developer ở đây hòa thuận với nhau rất tốt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall out",
+    "phonetic": "/ˈfɔl ˈaʊt/",
+    "translation": "bất hoà, cãi nhau",
+    "exampleSentence": "The two leads fell out over the choice of framework.",
+    "exampleTranslation": "Hai trưởng nhóm bất hoà vì việc chọn framework.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "look up to",
+    "phonetic": "/ˈlʊk ˈʌp tu/",
+    "translation": "ngưỡng mộ",
+    "exampleSentence": "Junior devs really look up to our principal engineer.",
+    "exampleTranslation": "Các dev junior rất ngưỡng mộ principal engineer của chúng tôi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "look after",
+    "phonetic": "/ˈlʊk ˈæftɚ/",
+    "translation": "chăm lo, phụ trách",
+    "exampleSentence": "Who looks after the build servers these days?",
+    "exampleTranslation": "Dạo này ai phụ trách các máy chủ build vậy?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "check in on",
+    "phonetic": "/ˈtʃɛk ˈɪn ˈɑn/",
+    "translation": "hỏi thăm tình hình ai",
+    "exampleSentence": "I'll check in on the new hire after lunch.",
+    "exampleTranslation": "Mình sẽ hỏi thăm bạn mới sau bữa trưa.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull together",
+    "phonetic": "/ˈpʊl təˈɡɛðɚ/",
+    "translation": "đồng lòng cùng làm",
+    "exampleSentence": "The whole team pulled together to hit the launch date.",
+    "exampleTranslation": "Cả nhóm đồng lòng để kịp ngày ra mắt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "brush up on",
+    "phonetic": "/ˈbrʌʃ ˈʌp ɑn/",
+    "translation": "ôn lại kiến thức",
+    "exampleSentence": "I need to brush up on my SQL before the interview.",
+    "exampleTranslation": "Mình cần ôn lại SQL trước buổi phỏng vấn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "settle in",
+    "phonetic": "/ˈsɛtəl ˈɪn/",
+    "translation": "làm quen và ổn định chỗ mới",
+    "exampleSentence": "It took the new hire two weeks to settle in on the team.",
+    "exampleTranslation": "Bạn mới mất hai tuần để làm quen và ổn định trong nhóm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "open up",
+    "phonetic": "/ˈoʊpən ˈʌp/",
+    "translation": "cởi mở chia sẻ",
+    "exampleSentence": "Engineers open up more in small one-on-one meetings.",
+    "exampleTranslation": "Các kỹ sư cởi mở chia sẻ hơn trong buổi họp một-một nhỏ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "single out",
+    "phonetic": "/ˈsɪŋɡəl ˈaʊt/",
+    "translation": "nêu riêng một người ra",
+    "exampleSentence": "A good lead never singles out one person in a code review.",
+    "exampleTranslation": "Một lead giỏi không bao giờ nêu riêng một người trong code review.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "put up with",
+    "phonetic": "/ˈpʊt ˈʌp wɪð/",
+    "translation": "chịu đựng",
+    "exampleSentence": "I can't put up with constant interruptions during deep work.",
+    "exampleTranslation": "Mình không chịu nổi việc bị ngắt quãng liên tục khi đang tập trung.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fit in",
+    "phonetic": "/ˈfɪt ˈɪn/",
+    "translation": "hòa nhập",
+    "exampleSentence": "She fit in quickly because the team was so welcoming.",
+    "exampleTranslation": "Cô ấy hòa nhập nhanh vì cả nhóm rất thân thiện.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stand out",
+    "phonetic": "/ˈstænd ˈaʊt/",
+    "translation": "nổi bật",
+    "exampleSentence": "Her clear commit messages really stand out in the repo.",
+    "exampleTranslation": "Các commit message rõ ràng của cô ấy rất nổi bật trong repo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stick around",
+    "phonetic": "/ˈstɪk əˈraʊnd/",
+    "translation": "ở lại gắn bó lâu",
+    "exampleSentence": "Most of our engineers stick around for years.",
+    "exampleTranslation": "Hầu hết kỹ sư của chúng tôi ở lại gắn bó nhiều năm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bring on",
+    "phonetic": "/ˈbrɪŋ ˈɑn/",
+    "translation": "đưa người mới vào làm",
+    "exampleSentence": "We brought on two contractors for the migration.",
+    "exampleTranslation": "Bọn mình đưa thêm hai người làm hợp đồng vào đợt di chuyển dữ liệu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sign on",
+    "phonetic": "/ˈsaɪn ˈɑn/",
+    "translation": "đồng ý tham gia làm việc",
+    "exampleSentence": "She signed on as the tech lead last month.",
+    "exampleTranslation": "Cô ấy nhận làm trưởng nhóm kỹ thuật từ tháng trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slow down",
+    "phonetic": "/ˈsloʊ ˈdaʊn/",
+    "translation": "chậm lại",
+    "exampleSentence": "Page loads slow down when the table has millions of rows.",
+    "exampleTranslation": "Trang tải chậm lại khi bảng có hàng triệu dòng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall behind",
+    "phonetic": "/ˈfɔl bɪˈhaɪnd/",
+    "translation": "chậm so với kế hoạch",
+    "exampleSentence": "We fell behind because the requirements kept changing.",
+    "exampleTranslation": "Chúng tôi bị chậm tiến độ vì yêu cầu cứ thay đổi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "keep up",
+    "phonetic": "/ˈkip ˈʌp/",
+    "translation": "theo kịp",
+    "exampleSentence": "It's hard to keep up with so many new frameworks.",
+    "exampleTranslation": "Khó mà theo kịp quá nhiều framework mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hurry up",
+    "phonetic": "/ˈhɝi ˈʌp/",
+    "translation": "làm gấp lên",
+    "exampleSentence": "Can you hurry up the review? We deploy at five.",
+    "exampleTranslation": "Bạn review gấp lên được không? Năm giờ chúng ta triển khai.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "rush through",
+    "phonetic": "/ˈrʌʃ ˈθru/",
+    "translation": "làm vội cho xong",
+    "exampleSentence": "Please don't rush through the migration scripts on a Friday evening.",
+    "exampleTranslation": "Đừng làm vội các script migration vào chiều thứ Sáu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "lag behind",
+    "phonetic": "/ˈlæɡ bɪˈhaɪnd/",
+    "translation": "tụt lại so với người khác",
+    "exampleSentence": "The mobile team is lagging behind the web team.",
+    "exampleTranslation": "Nhóm mobile đang tụt lại so với nhóm web.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hang back",
+    "phonetic": "/ˈhæŋ ˈbæk/",
+    "translation": "đứng lại phía sau chờ",
+    "exampleSentence": "I'll hang back until the tests finish.",
+    "exampleTranslation": "Mình đứng chờ cho tới khi test chạy xong.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wind up",
+    "phonetic": "/ˈwaɪnd ˈʌp/",
+    "translation": "kết thúc ở một tình trạng nào đó",
+    "exampleSentence": "We wound up shipping a week late.",
+    "exampleTranslation": "Cuối cùng bọn mình phát hành trễ một tuần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "tick over",
+    "phonetic": "/ˈtɪk ˈoʊvɚ/",
+    "translation": "chạy đều ở mức thấp",
+    "exampleSentence": "The service just ticks over at night.",
+    "exampleTranslation": "Dịch vụ chỉ chạy đều ở mức thấp vào ban đêm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "press on",
+    "phonetic": "/ˈprɛs ˈɑn/",
+    "translation": "kiên trì tiếp tục",
+    "exampleSentence": "Let's press on with the migration.",
+    "exampleTranslation": "Mình kiên trì làm tiếp việc di chuyển dữ liệu nhé.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hurry along",
+    "phonetic": "/ˈhɝi əˈlɔŋ/",
+    "translation": "thúc cho nhanh hơn",
+    "exampleSentence": "Can you hurry along the approval process?",
+    "exampleTranslation": "Bạn thúc quy trình phê duyệt nhanh hơn được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "ease off",
+    "phonetic": "/ˈiz ˈɔf/",
+    "translation": "dịu bớt đi",
+    "exampleSentence": "Traffic eased off after the campaign ended.",
+    "exampleTranslation": "Lượng truy cập dịu bớt sau khi chiến dịch kết thúc.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "cut back",
+    "phonetic": "/ˈkʌt ˈbæk/",
+    "translation": "cắt giảm bớt",
+    "exampleSentence": "We cut back on meetings to save time.",
+    "exampleTranslation": "Bọn mình cắt giảm bớt họp hành để tiết kiệm thời gian.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pull ahead",
+    "phonetic": "/ˈpʊl əˈhɛd/",
+    "translation": "vượt lên dẫn trước",
+    "exampleSentence": "Our competitor pulled ahead with faster releases.",
+    "exampleTranslation": "Đối thủ vượt lên dẫn trước nhờ phát hành nhanh hơn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "slip behind",
+    "phonetic": "/ˈslɪp bɪˈhaɪnd/",
+    "translation": "bị chậm so với kế hoạch",
+    "exampleSentence": "We slipped behind after two people got sick.",
+    "exampleTranslation": "Bọn mình bị chậm so với kế hoạch khi hai người ốm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "race ahead",
+    "phonetic": "/ˈreɪs əˈhɛd/",
+    "translation": "lao lên phía trước vội vàng",
+    "exampleSentence": "Don't race ahead before the design is approved.",
+    "exampleTranslation": "Đừng lao lên làm vội trước khi thiết kế được duyệt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "push ahead",
+    "phonetic": "/ˈpʊʃ əˈhɛd/",
+    "translation": "quyết tâm tiến tới",
+    "exampleSentence": "Leadership wants to push ahead with the launch.",
+    "exampleTranslation": "Ban lãnh đạo muốn quyết tâm tiến tới việc ra mắt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run behind",
+    "phonetic": "/ˈrʌn bɪˈhaɪnd/",
+    "translation": "chạy trễ lịch",
+    "exampleSentence": "The nightly report job is running behind again.",
+    "exampleTranslation": "Job báo cáo hằng đêm lại đang chạy trễ lịch.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "go on",
+    "phonetic": "/ˈɡoʊ ˈɑn/",
+    "translation": "kéo dài tiếp diễn",
+    "exampleSentence": "The call went on for two hours.",
+    "exampleTranslation": "Cuộc gọi kéo dài tới hai tiếng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stall out",
+    "phonetic": "/ˈstɔl ˈaʊt/",
+    "translation": "đứng khựng, không tiến thêm",
+    "exampleSentence": "The project stalled out waiting for budget approval.",
+    "exampleTranslation": "Dự án đứng khựng vì chờ duyệt ngân sách.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hold on",
+    "phonetic": "/ˈhoʊld ˈɑn/",
+    "translation": "đợi một chút",
+    "exampleSentence": "Hold on, I'm still waiting for the build to finish.",
+    "exampleTranslation": "Khoan đã, mình vẫn đang chờ build chạy xong.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wait around",
+    "phonetic": "/ˈweɪt əˈraʊnd/",
+    "translation": "ngồi chờ vô ích",
+    "exampleSentence": "I don't want to wait around while the build runs.",
+    "exampleTranslation": "Mình không muốn ngồi chờ vô ích trong lúc build chạy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sit on",
+    "phonetic": "/ˈsɪt ˈɑn/",
+    "translation": "để đó không xử lý",
+    "exampleSentence": "Someone has been sitting on my pull request for a week.",
+    "exampleTranslation": "Có người để pull request của mình nằm đó cả tuần rồi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wait out",
+    "phonetic": "/ˈweɪt ˈaʊt/",
+    "translation": "chờ cho qua đi",
+    "exampleSentence": "We decided to wait out the traffic spike instead of scaling.",
+    "exampleTranslation": "Chúng tôi quyết định chờ đợt tăng lưu lượng qua đi thay vì mở rộng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hear back",
+    "phonetic": "/ˈhɪr ˈbæk/",
+    "translation": "nhận được phản hồi",
+    "exampleSentence": "I haven't heard back from the vendor yet.",
+    "exampleTranslation": "Mình vẫn chưa nhận được phản hồi từ nhà cung cấp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "get back to",
+    "phonetic": "/ˈɡɛt ˈbæk tu/",
+    "translation": "phản hồi lại sau",
+    "exampleSentence": "I'll get back to you after I check the logs.",
+    "exampleTranslation": "Mình sẽ phản hồi lại bạn sau khi xem log.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "look forward to",
+    "phonetic": "/ˈlʊk ˈfɔrwɚd tu/",
+    "translation": "mong chờ",
+    "exampleSentence": "We look forward to your feedback on the draft.",
+    "exampleTranslation": "Chúng tôi mong chờ phản hồi của bạn về bản nháp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "queue up",
+    "phonetic": "/ˈkju ˈʌp/",
+    "translation": "xếp hàng chờ xử lý",
+    "exampleSentence": "Jobs queue up when the workers are all busy.",
+    "exampleTranslation": "Các job xếp hàng chờ khi mọi worker đều bận.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "bog down",
+    "phonetic": "/ˈbɑɡ ˈdaʊn/",
+    "translation": "làm sa lầy và chậm lại",
+    "exampleSentence": "Endless debates about naming bogged down the design review.",
+    "exampleTranslation": "Những cuộc tranh luận về đặt tên bất tận làm buổi review thiết kế sa lầy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "drag out",
+    "phonetic": "/ˈdræɡ ˈaʊt/",
+    "translation": "cố kéo dài ra",
+    "exampleSentence": "Don't drag out the discussion if we already agree.",
+    "exampleTranslation": "Đừng kéo dài cuộc thảo luận nếu chúng ta đã đồng ý.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hold back",
+    "phonetic": "/ˈhoʊld ˈbæk/",
+    "translation": "giữ lại chưa phát hành",
+    "exampleSentence": "We decided to hold back the feature until QA approves it.",
+    "exampleTranslation": "Chúng tôi quyết định giữ tính năng lại cho đến khi QA đồng ý.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stand by",
+    "phonetic": "/ˈstænd ˈbaɪ/",
+    "translation": "chờ sẵn để hỗ trợ",
+    "exampleSentence": "Engineers will stand by during the database cutover.",
+    "exampleTranslation": "Các kỹ sư sẽ chờ sẵn để hỗ trợ trong lúc chuyển đổi cơ sở dữ liệu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "wait on",
+    "phonetic": "/ˈweɪt ˈɑn/",
+    "translation": "chờ ai hay việc khác xong",
+    "exampleSentence": "We're waiting on the security review before we ship.",
+    "exampleTranslation": "Chúng tôi đang chờ bản review bảo mật xong rồi mới giao.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hang around",
+    "phonetic": "/ˈhæŋ əˈraʊnd/",
+    "translation": "nán lại chờ",
+    "exampleSentence": "Can you hang around until the deploy finishes?",
+    "exampleTranslation": "Bạn nán lại chờ tới khi triển khai xong được không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stay put",
+    "phonetic": "/ˈsteɪ ˈpʊt/",
+    "translation": "giữ nguyên tại chỗ",
+    "exampleSentence": "Everyone should stay put until we get the all-clear.",
+    "exampleTranslation": "Mọi người giữ nguyên tại chỗ cho tới khi có thông báo an toàn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hold out",
+    "phonetic": "/ˈhoʊld ˈaʊt/",
+    "translation": "cầm cự chờ thêm",
+    "exampleSentence": "We can hold out until Monday for the vendor's fix.",
+    "exampleTranslation": "Bọn mình cầm cự được tới thứ Hai để chờ bản sửa của nhà cung cấp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sit tight",
+    "phonetic": "/ˈsɪt ˈtaɪt/",
+    "translation": "kiên nhẫn chờ, đừng làm gì",
+    "exampleSentence": "Please sit tight while we investigate.",
+    "exampleTranslation": "Bạn vui lòng chờ thêm trong lúc bọn mình điều tra.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sit back",
+    "phonetic": "/ˈsɪt ˈbæk/",
+    "translation": "ngồi yên không làm gì",
+    "exampleSentence": "We can't just sit back and wait for customers to complain.",
+    "exampleTranslation": "Bọn mình không thể ngồi yên chờ khách hàng phàn nàn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stand down",
+    "phonetic": "/ˈstænd ˈdaʊn/",
+    "translation": "rút khỏi trạng thái sẵn sàng",
+    "exampleSentence": "The on-call team can stand down now.",
+    "exampleTranslation": "Nhóm trực có thể rút khỏi trạng thái sẵn sàng rồi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hang in there",
+    "phonetic": "/ˈhæŋ ɪn ðɛr/",
+    "translation": "cố gắng chịu đựng thêm",
+    "exampleSentence": "Hang in there, the fix is almost ready.",
+    "exampleTranslation": "Cố chịu thêm chút nữa, bản sửa sắp xong rồi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "take over",
+    "phonetic": "/ˈteɪk ˈoʊvɚ/",
+    "translation": "tiếp quản",
+    "exampleSentence": "Starting Monday, I'll take over the payments service.",
+    "exampleTranslation": "Từ thứ Hai, mình sẽ tiếp quản dịch vụ thanh toán.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "step in",
+    "phonetic": "/ˈstɛp ˈɪn/",
+    "translation": "can thiệp kịp thời",
+    "exampleSentence": "The manager had to step in when the two teams disagreed.",
+    "exampleTranslation": "Quản lý phải can thiệp khi hai nhóm bất đồng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stand in for",
+    "phonetic": "/ˈstænd ˈɪn fɔr/",
+    "translation": "làm thay tạm thời",
+    "exampleSentence": "I'll stand in for our tech lead at the meeting.",
+    "exampleTranslation": "Mình sẽ làm thay tech lead của chúng ta trong cuộc họp.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sign off on",
+    "phonetic": "/ˈsaɪn ˈɔf ɑn/",
+    "translation": "chính thức duyệt",
+    "exampleSentence": "The CTO must sign off on any change to production access.",
+    "exampleTranslation": "CTO phải chính thức duyệt mọi thay đổi về quyền truy cập production.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "divvy up",
+    "phonetic": "/ˈdɪvi ˈʌp/",
+    "translation": "chia nhau công việc",
+    "exampleSentence": "Let's divvy up the tickets so nothing gets missed.",
+    "exampleTranslation": "Mình chia nhau các ticket để không sót cái nào.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "farm out",
+    "phonetic": "/ˈfɑrm ˈaʊt/",
+    "translation": "giao thầu ngoài",
+    "exampleSentence": "We farmed out the mobile app to an outside agency.",
+    "exampleTranslation": "Chúng tôi giao thầu ứng dụng di động cho một agency bên ngoài.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "report to",
+    "phonetic": "/rɪˈpɔrt tu/",
+    "translation": "báo cáo lên, trực thuộc",
+    "exampleSentence": "Our SRE team reports to the head of infrastructure.",
+    "exampleTranslation": "Nhóm SRE của chúng tôi trực thuộc trưởng bộ phận hạ tầng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "scale back",
+    "phonetic": "/ˈskeɪl ˈbæk/",
+    "translation": "cắt bớt phạm vi công việc",
+    "exampleSentence": "We had to scale back the release to meet the deadline.",
+    "exampleTranslation": "Chúng tôi phải cắt bớt phạm vi bản phát hành để kịp hạn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "carry out",
+    "phonetic": "/ˈkæri ˈaʊt/",
+    "translation": "thực hiện",
+    "exampleSentence": "Our team carried out a full security audit last quarter.",
+    "exampleTranslation": "Nhóm chúng tôi đã thực hiện một đợt kiểm toán bảo mật toàn diện quý trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "follow through",
+    "phonetic": "/ˈfɑloʊ ˈθru/",
+    "translation": "làm đến cùng",
+    "exampleSentence": "Good engineers follow through on the action items they own.",
+    "exampleTranslation": "Kỹ sư giỏi làm đến cùng các action item mà họ phụ trách.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "draw up",
+    "phonetic": "/ˈdrɔ ˈʌp/",
+    "translation": "soạn thảo",
+    "exampleSentence": "Legal will draw up the data processing agreement this week.",
+    "exampleTranslation": "Bộ phận pháp chế sẽ soạn thảo thoả thuận xử lý dữ liệu trong tuần này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "head up",
+    "phonetic": "/ˈhɛd ˈʌp/",
+    "translation": "đứng đầu, dẫn dắt",
+    "exampleSentence": "She will head up the new platform team in January.",
+    "exampleTranslation": "Cô ấy sẽ đứng đầu nhóm nền tảng mới từ tháng Một.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "rope in",
+    "phonetic": "/ˈroʊp ˈɪn/",
+    "translation": "lôi ai vào giúp",
+    "exampleSentence": "They roped in two designers to finish the demo.",
+    "exampleTranslation": "Họ lôi hai designer vào để kịp hoàn thành bản demo.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sign over",
+    "phonetic": "/ˈsaɪn ˈoʊvɚ/",
+    "translation": "chuyển quyền sở hữu chính thức",
+    "exampleSentence": "She signed over the repo to the platform team.",
+    "exampleTranslation": "Cô ấy chuyển quyền sở hữu repo cho nhóm nền tảng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hand down",
+    "phonetic": "/ˈhænd ˈdaʊn/",
+    "translation": "ban xuống từ cấp trên",
+    "exampleSentence": "Leadership handed down a new on-call policy.",
+    "exampleTranslation": "Ban lãnh đạo ban xuống một chính sách trực mới.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pass along",
+    "phonetic": "/ˈpæs əˈlɔŋ/",
+    "translation": "chuyển tiếp cho người khác",
+    "exampleSentence": "I'll pass along your feedback to the team.",
+    "exampleTranslation": "Mình sẽ chuyển tiếp góp ý của bạn cho cả nhóm.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "step aside",
+    "phonetic": "/ˈstɛp əˈsaɪd/",
+    "translation": "nhường vị trí cho người khác",
+    "exampleSentence": "He stepped aside so the new lead could take charge.",
+    "exampleTranslation": "Anh ấy nhường vị trí để trưởng nhóm mới đảm nhận.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "run with",
+    "phonetic": "/ˈrʌn wɪð/",
+    "translation": "nhận việc và tự dẫn dắt",
+    "exampleSentence": "Give her the project and let her run with it.",
+    "exampleTranslation": "Cứ giao dự án cho cô ấy và để cô ấy tự dẫn dắt.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "take up",
+    "phonetic": "/ˈteɪk ˈʌp/",
+    "translation": "nhận lấy một việc",
+    "exampleSentence": "Who can take up the on-call rotation next week?",
+    "exampleTranslation": "Ai nhận lượt trực tuần sau được?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "fall under",
+    "phonetic": "/ˈfɔl ˈʌndɚ/",
+    "translation": "thuộc quyền quản lý của",
+    "exampleSentence": "This service falls under the platform team.",
+    "exampleTranslation": "Dịch vụ này thuộc quyền quản lý của nhóm nền tảng.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "think through",
+    "phonetic": "/ˈθɪŋk ˈθru/",
+    "translation": "nghĩ kỹ mọi hệ quả",
+    "exampleSentence": "We should think through what happens when the queue is full.",
+    "exampleTranslation": "Ta nên nghĩ kỹ chuyện gì xảy ra khi hàng đợi đầy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "mull over",
+    "phonetic": "/ˈmʌl ˈoʊvɚ/",
+    "translation": "ngẫm nghĩ lâu",
+    "exampleSentence": "I've been mulling over your caching idea all day.",
+    "exampleTranslation": "Cả ngày nay mình ngẫm nghĩ về ý tưởng cache của bạn.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "come up with",
+    "phonetic": "/ˈkʌm ˈʌp wɪð/",
+    "translation": "nghĩ ra (ý tưởng, tên)",
+    "exampleSentence": "Could you come up with a better name for this function?",
+    "exampleTranslation": "Bạn nghĩ ra được tên hay hơn cho hàm này không?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dig up",
+    "phonetic": "/ˈdɪɡ ˈʌp/",
+    "translation": "lục ra thông tin cũ",
+    "exampleSentence": "I dug up an old wiki page about the legacy billing code.",
+    "exampleTranslation": "Mình lục ra một trang wiki cũ về code thanh toán cũ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pick up on",
+    "phonetic": "/ˈpɪk ˈʌp ɑn/",
+    "translation": "nhận ra chi tiết nhỏ",
+    "exampleSentence": "Good reviewers pick up on small details that others miss.",
+    "exampleTranslation": "Reviewer giỏi nhận ra những chi tiết nhỏ mà người khác bỏ sót.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "catch on",
+    "phonetic": "/ˈkætʃ ˈɑn/",
+    "translation": "hiểu ra, nắm được",
+    "exampleSentence": "New hires usually catch on to our workflow within a week.",
+    "exampleTranslation": "Người mới thường nắm được quy trình của chúng tôi trong một tuần.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "dawn on",
+    "phonetic": "/ˈdɔn ˈɑn/",
+    "translation": "chợt nhận ra",
+    "exampleSentence": "It suddenly dawned on me that I never saved the config.",
+    "exampleTranslation": "Mình chợt nhận ra là mình chưa hề lưu file cấu hình.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "trace back",
+    "phonetic": "/ˈtreɪs ˈbæk/",
+    "translation": "bắt nguồn, truy ngược về",
+    "exampleSentence": "The error traces back to a bad config change from last week.",
+    "exampleTranslation": "Lỗi này bắt nguồn từ một thay đổi cấu hình sai tuần trước.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "add up",
+    "phonetic": "/ˈæd ˈʌp/",
+    "translation": "hợp lý, khớp nhau",
+    "exampleSentence": "The numbers in this report don't add up.",
+    "exampleTranslation": "Các con số trong báo cáo này không khớp nhau.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "sink in",
+    "phonetic": "/ˈsɪŋk ˈɪn/",
+    "translation": "dần thấm, hiểu thấu",
+    "exampleSentence": "It took a while for the bug's impact to sink in.",
+    "exampleTranslation": "Phải một lúc sau mọi người mới thấm hết tác động của lỗi.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "read into",
+    "phonetic": "/ˈrid ˈɪntu/",
+    "translation": "suy diễn thêm ý",
+    "exampleSentence": "Don't read into a short Slack message from your manager.",
+    "exampleTranslation": "Đừng suy diễn quá nhiều từ một tin Slack ngắn của quản lý.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "hit on",
+    "phonetic": "/ˈhɪt ˈɑn/",
+    "translation": "tình cờ nghĩ ra giải pháp",
+    "exampleSentence": "We hit on a simple fix while pairing.",
+    "exampleTranslation": "Chúng tôi tình cờ nghĩ ra cách sửa đơn giản khi đang pair.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "puzzle out",
+    "phonetic": "/ˈpʌzəl ˈaʊt/",
+    "translation": "mò mẫm tìm ra lời giải",
+    "exampleSentence": "It took us an hour to puzzle out the bug.",
+    "exampleTranslation": "Bọn mình mất một tiếng mới mò ra lỗi này.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "make out",
+    "phonetic": "/ˈmeɪk ˈaʊt/",
+    "translation": "nhìn ra, hiểu được",
+    "exampleSentence": "I can't make out what this regex does.",
+    "exampleTranslation": "Mình không hiểu nổi regex này làm gì.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "chew over",
+    "phonetic": "/ˈtʃu ˈoʊvɚ/",
+    "translation": "nghiền ngẫm kỹ",
+    "exampleSentence": "Let me chew over your proposal tonight.",
+    "exampleTranslation": "Để mình nghiền ngẫm đề xuất của bạn tối nay.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "stumble on",
+    "phonetic": "/ˈstʌmbəl ˈɑn/",
+    "translation": "tình cờ tìm thấy",
+    "exampleSentence": "I stumbled on a faster approach while reading the docs.",
+    "exampleTranslation": "Mình tình cờ tìm ra cách nhanh hơn khi đọc tài liệu.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "latch onto",
+    "phonetic": "/ˈlætʃ ˈɑntu/",
+    "translation": "bám chặt lấy một ý",
+    "exampleSentence": "Don't latch onto the first explanation you find.",
+    "exampleTranslation": "Đừng bám chặt vào lời giải thích đầu tiên bạn thấy.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "think up",
+    "phonetic": "/ˈθɪŋk ˈʌp/",
+    "translation": "nghĩ ra ý mới",
+    "exampleSentence": "Who thought up this naming scheme?",
+    "exampleTranslation": "Ai nghĩ ra cách đặt tên này vậy?",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "see through",
+    "phonetic": "/ˈsi ˈθru/",
+    "translation": "nhìn thấu bản chất",
+    "exampleSentence": "She could see through the vague status updates.",
+    "exampleTranslation": "Cô ấy nhìn thấu những báo cáo tiến độ mơ hồ.",
+    "pos": "phrasal verb"
+  },
+  {
+    "word": "pan out",
+    "phonetic": "/ˈpæn ˈaʊt/",
+    "translation": "diễn biến ra kết quả",
+    "exampleSentence": "Let's see how the pilot pans out.",
+    "exampleTranslation": "Mình xem bản chạy thử diễn biến ra sao nhé.",
+    "pos": "phrasal verb"
+  }
+]

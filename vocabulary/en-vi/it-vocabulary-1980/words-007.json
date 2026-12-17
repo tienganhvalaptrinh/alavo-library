@@ -1,0 +1,322 @@
+[
+  {
+    "word": "ASAP",
+    "phonetic": "/ˌeɪ ˌɛs ˌeɪ ˈpi/",
+    "translation": "càng sớm càng tốt (as soon as possible)",
+    "exampleSentence": "Can you review my pull request ASAP? It blocks the release.",
+    "exampleTranslation": "Bạn xem pull request của tôi càng sớm càng tốt được không? Nó đang chặn bản phát hành.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "EOD",
+    "phonetic": "/ˌi ˌoʊ ˈdi/",
+    "translation": "hết ngày làm việc (end of day)",
+    "exampleSentence": "I will send you the updated estimate by EOD.",
+    "exampleTranslation": "Tôi sẽ gửi bạn bản ước lượng cập nhật trước khi hết ngày.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "ETA",
+    "phonetic": "/ˌi ˌti ˈeɪ/",
+    "translation": "giờ dự kiến xong",
+    "exampleSentence": "Do you have an ETA for the fix?",
+    "exampleTranslation": "Bạn có giờ dự kiến xong cho bản sửa không?",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "FYI",
+    "phonetic": "/ˌɛf ˌwaɪ ˈaɪ/",
+    "translation": "để bạn biết (for your information)",
+    "exampleSentence": "FYI, the staging server will be down tonight for maintenance.",
+    "exampleTranslation": "Để bạn biết, máy chủ staging sẽ ngừng tối nay để bảo trì.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "TL;DR",
+    "phonetic": "/ˌti ˌɛl ˌdi ˈɑr/",
+    "translation": "tóm tắt ngắn (too long; didn't read)",
+    "exampleSentence": "TL;DR we need two more weeks to finish the migration.",
+    "exampleTranslation": "Tóm lại, chúng ta cần thêm hai tuần để hoàn tất việc migrate.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "WIP",
+    "phonetic": "/ˌdʌbəlju ˌaɪ ˈpi/",
+    "translation": "đang làm dở (work in progress)",
+    "exampleSentence": "This branch is still WIP, so please do not merge it.",
+    "exampleTranslation": "Nhánh này vẫn đang làm dở, nên đừng gộp nó vào.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "LGTM",
+    "phonetic": "/ˌɛl ˌdʒi ˌti ˈɛm/",
+    "translation": "trông ổn rồi, duyệt (looks good to me)",
+    "exampleSentence": "LGTM, go ahead and merge it.",
+    "exampleTranslation": "Trông ổn rồi, cứ gộp đi.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "PTAL",
+    "phonetic": "/ˌpi ˌti ˌeɪ ˈɛl/",
+    "translation": "nhờ xem giúp (please take a look)",
+    "exampleSentence": "I pushed the new changes, PTAL when you have time.",
+    "exampleTranslation": "Tôi đã đẩy thay đổi mới, nhờ bạn xem giúp khi rảnh.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "OOO",
+    "phonetic": "/ˌoʊ ˌoʊ ˈoʊ/",
+    "translation": "không có mặt ở văn phòng (out of office)",
+    "exampleSentence": "I am OOO next Monday, so ask the platform team about deployment.",
+    "exampleTranslation": "Thứ Hai tới tôi không có mặt, nên hãy hỏi nhóm nền tảng về việc triển khai.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "IMO",
+    "phonetic": "/ˌaɪ ˌɛm ˈoʊ/",
+    "translation": "theo ý kiến của tôi (in my opinion)",
+    "exampleSentence": "IMO, we should split this service into two smaller ones.",
+    "exampleTranslation": "Theo ý tôi, ta nên tách dịch vụ này thành hai dịch vụ nhỏ hơn.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "AFAIK",
+    "phonetic": "/ˌeɪ ˌɛf ˌeɪ ˌaɪ ˈkeɪ/",
+    "translation": "theo tôi biết (as far as I know)",
+    "exampleSentence": "AFAIK, the payment API does not support retries yet.",
+    "exampleTranslation": "Theo tôi biết, API thanh toán chưa hỗ trợ thử lại.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "BRB",
+    "phonetic": "/ˌbi ˌɑr ˈbi/",
+    "translation": "tôi quay lại ngay (be right back)",
+    "exampleSentence": "Someone is at my door, BRB in two minutes.",
+    "exampleTranslation": "Có người gõ cửa, hai phút nữa tôi quay lại.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "TBD",
+    "phonetic": "/ˌti ˌbi ˈdi/",
+    "translation": "chưa xác định (to be determined)",
+    "exampleSentence": "The release date is still TBD until QA finishes.",
+    "exampleTranslation": "Ngày phát hành vẫn chưa xác định cho đến khi QA xong.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "TBC",
+    "phonetic": "/ˌti ˌbi ˈsi/",
+    "translation": "chờ xác nhận (to be confirmed)",
+    "exampleSentence": "The meeting room is TBC, I will update you later.",
+    "exampleTranslation": "Phòng họp đang chờ xác nhận, tôi sẽ báo lại sau.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "NP",
+    "phonetic": "/ˌɛn ˈpi/",
+    "translation": "không có gì (no problem)",
+    "exampleSentence": "Thanks for covering my on-call shift yesterday. NP!",
+    "exampleTranslation": "Cảm ơn bạn đã trực thay tôi hôm qua. Không có gì!",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "IIRC",
+    "phonetic": "/ˌaɪ ˌaɪ ˌɑr ˈsi/",
+    "translation": "nếu tôi nhớ đúng (if I remember correctly)",
+    "exampleSentence": "IIRC, we already tried that approach last quarter and it failed.",
+    "exampleTranslation": "Nếu tôi nhớ đúng, quý trước ta đã thử cách đó và nó thất bại.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "FWIW",
+    "phonetic": "/ˌɛf ˌdʌbəlju ˌaɪ ˈdʌbəlju/",
+    "translation": "dù sao thì cũng xin nói (for what it's worth)",
+    "exampleSentence": "FWIW, the old version ran faster on my laptop.",
+    "exampleTranslation": "Dù sao cũng xin nói, bản cũ chạy nhanh hơn trên laptop của tôi.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "OP",
+    "phonetic": "/ˌoʊ ˈpi/",
+    "translation": "người đăng bài gốc (original poster)",
+    "exampleSentence": "The OP never replied, so we closed the issue.",
+    "exampleTranslation": "Người đăng bài gốc không trả lời, nên chúng tôi đã đóng issue.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "WFH",
+    "phonetic": "/ˌdʌbəlju ˌɛf ˈeɪtʃ/",
+    "translation": "làm việc ở nhà (work from home)",
+    "exampleSentence": "I am WFH on Fridays, so I will join the call remotely.",
+    "exampleTranslation": "Tôi làm việc ở nhà vào thứ Sáu, nên sẽ tham gia cuộc gọi từ xa.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "PTO",
+    "phonetic": "/ˌpi ˌti ˈoʊ/",
+    "translation": "ngày nghỉ phép có lương (paid time off)",
+    "exampleSentence": "I will be on PTO from the tenth to the fourteenth.",
+    "exampleTranslation": "Tôi sẽ nghỉ phép có lương từ ngày mười đến ngày mười bốn.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "PR",
+    "phonetic": "/ˌpi ˈɑr/",
+    "translation": "yêu cầu gộp code (pull request)",
+    "exampleSentence": "I opened a PR for the login bug fix.",
+    "exampleTranslation": "Tôi đã mở một yêu cầu gộp code cho bản sửa lỗi đăng nhập.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "SLA",
+    "phonetic": "/ˌɛs ˌɛl ˈeɪ/",
+    "translation": "cam kết mức độ dịch vụ",
+    "exampleSentence": "Our SLA promises ninety-nine point nine percent uptime every month.",
+    "exampleTranslation": "SLA của chúng tôi cam kết thời gian hoạt động 99,9 phần trăm mỗi tháng.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "KPI",
+    "phonetic": "/ˌkeɪ ˌpi ˈaɪ/",
+    "translation": "chỉ số đo hiệu quả",
+    "exampleSentence": "The main KPI for this team is response time.",
+    "exampleTranslation": "Chỉ số đo hiệu quả chính của nhóm này là thời gian phản hồi.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "POC",
+    "phonetic": "/ˌpi ˌoʊ ˈsi/",
+    "translation": "bản thử nghiệm chứng minh ý tưởng",
+    "exampleSentence": "Let's build a quick POC before we commit to this design.",
+    "exampleTranslation": "Hãy làm nhanh một bản thử nghiệm trước khi chốt thiết kế này.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "MVP",
+    "phonetic": "/ˌɛm ˌvi ˈpi/",
+    "translation": "sản phẩm khả dụng tối thiểu",
+    "exampleSentence": "We will launch the MVP first and add features later.",
+    "exampleTranslation": "Chúng ta sẽ ra mắt sản phẩm khả dụng tối thiểu trước, thêm tính năng sau.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "QA",
+    "phonetic": "/ˌkju ˈeɪ/",
+    "translation": "kiểm thử đảm bảo chất lượng",
+    "exampleSentence": "The QA team found three bugs in the checkout flow.",
+    "exampleTranslation": "Nhóm kiểm thử chất lượng đã tìm ra ba lỗi trong luồng thanh toán.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "UAT",
+    "phonetic": "/ˌju ˌeɪ ˈti/",
+    "translation": "kiểm thử chấp nhận của người dùng",
+    "exampleSentence": "The client will start UAT on Monday morning.",
+    "exampleTranslation": "Khách hàng sẽ bắt đầu kiểm thử chấp nhận vào sáng thứ Hai.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "SOP",
+    "phonetic": "/ˌɛs ˌoʊ ˈpi/",
+    "translation": "quy trình thao tác chuẩn",
+    "exampleSentence": "Please follow the SOP when you restart the production database.",
+    "exampleTranslation": "Hãy làm theo quy trình thao tác chuẩn khi khởi động lại database production.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "RFC",
+    "phonetic": "/ˌɑr ˌɛf ˈsi/",
+    "translation": "đề xuất thiết kế để xin góp ý",
+    "exampleSentence": "I wrote an RFC for the new caching layer.",
+    "exampleTranslation": "Tôi đã viết một đề xuất thiết kế cho tầng cache mới.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "ADR",
+    "phonetic": "/ˌeɪ ˌdi ˈɑr/",
+    "translation": "ghi chép quyết định kiến trúc",
+    "exampleSentence": "We documented the database choice in an ADR.",
+    "exampleTranslation": "Chúng tôi đã ghi lại lựa chọn database trong một bản ghi quyết định kiến trúc.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "OKR",
+    "phonetic": "/ˌoʊ ˌkeɪ ˈɑr/",
+    "translation": "mục tiêu và kết quả then chốt",
+    "exampleSentence": "Our OKR this quarter is to cut page load time in half.",
+    "exampleTranslation": "Mục tiêu và kết quả then chốt quý này là giảm một nửa thời gian tải trang.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "ROI",
+    "phonetic": "/ˌɑr ˌoʊ ˈaɪ/",
+    "translation": "lợi tức đầu tư",
+    "exampleSentence": "The ROI of rewriting this module is too low right now.",
+    "exampleTranslation": "Lợi tức đầu tư của việc viết lại module này hiện giờ quá thấp.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "SSO",
+    "phonetic": "/ˌɛs ˌɛs ˈoʊ/",
+    "translation": "đăng nhập một lần cho nhiều ứng dụng",
+    "exampleSentence": "Enterprise customers expect SSO before they sign the contract.",
+    "exampleTranslation": "Khách hàng doanh nghiệp yêu cầu đăng nhập một lần trước khi ký hợp đồng.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "CRUD",
+    "phonetic": "/ˈkrʌd/",
+    "translation": "bốn thao tác tạo, đọc, sửa, xoá",
+    "exampleSentence": "It is just a simple CRUD app with an admin page.",
+    "exampleTranslation": "Đó chỉ là một ứng dụng tạo, đọc, sửa, xoá đơn giản có trang quản trị.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "SDK",
+    "phonetic": "/ˌɛs ˌdi ˈkeɪ/",
+    "translation": "bộ công cụ phát triển phần mềm",
+    "exampleSentence": "We ship a Python SDK so partners can integrate faster.",
+    "exampleTranslation": "Chúng tôi phát hành một bộ công cụ Python để đối tác tích hợp nhanh hơn.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "CLI",
+    "phonetic": "/ˌsi ˌɛl ˈaɪ/",
+    "translation": "giao diện dòng lệnh",
+    "exampleSentence": "You can deploy the service directly from the CLI.",
+    "exampleTranslation": "Bạn có thể triển khai dịch vụ trực tiếp từ giao diện dòng lệnh.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "IDE",
+    "phonetic": "/ˌaɪ ˌdi ˈi/",
+    "translation": "môi trường lập trình tích hợp",
+    "exampleSentence": "My IDE shows a warning on that line.",
+    "exampleTranslation": "Môi trường lập trình của tôi hiện cảnh báo ở dòng đó.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "ORM",
+    "phonetic": "/ˌoʊ ˌɑr ˈɛm/",
+    "translation": "công cụ ánh xạ đối tượng với bảng",
+    "exampleSentence": "The ORM generates a slow query for this report.",
+    "exampleTranslation": "Công cụ ánh xạ đối tượng tạo ra một câu truy vấn chậm cho báo cáo này.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "GUI",
+    "phonetic": "/ˈɡui/",
+    "translation": "giao diện đồ hoạ (đọc như gooey)",
+    "exampleSentence": "Some admins prefer the command line over a GUI.",
+    "exampleTranslation": "Một số quản trị viên thích dòng lệnh hơn giao diện đồ hoạ.",
+    "pos": "abbreviation"
+  },
+  {
+    "word": "CI-CD",
+    "phonetic": "/ˌsi ˌaɪ ˌsi ˈdi/",
+    "translation": "tích hợp và triển khai tự động",
+    "exampleSentence": "Our CI-CD pipeline runs all tests before every deploy.",
+    "exampleTranslation": "Pipeline tích hợp và triển khai tự động chạy mọi test trước mỗi lần deploy.",
+    "pos": "abbreviation"
+  }
+]

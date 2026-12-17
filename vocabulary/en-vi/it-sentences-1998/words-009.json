@@ -1,0 +1,1914 @@
+[
+  {
+    "word": "Is there anything else?",
+    "phonetic": "/ɪz ðɛr ˈɛniˌθɪŋ ˈɛls/",
+    "translation": "Còn gì nữa không?",
+    "exampleSentence": "Is there anything else? If not, we can finish here.",
+    "exampleTranslation": "Còn gì nữa không? Nếu không thì mình kết thúc ở đây.",
+    "pos": "sentence"
+  },
+  {
+    "word": "That's all for now.",
+    "phonetic": "/ðæts ˈɔl fɔr ˈnaʊ/",
+    "translation": "Tạm thời có thế thôi.",
+    "exampleSentence": "That's all for now, I'll send the notes later.",
+    "exampleTranslation": "Tạm thời có thế thôi, lát nữa mình sẽ gửi biên bản.",
+    "pos": "sentence"
+  },
+  {
+    "word": "I think that covers everything.",
+    "phonetic": "/aɪ ˈθɪŋk ðæt ˈkʌvɚz ˈɛvriˌθɪŋ/",
+    "translation": "Mình nghĩ vậy là đủ mọi việc rồi.",
+    "exampleSentence": "I think that covers everything, thanks for your help.",
+    "exampleTranslation": "Mình nghĩ vậy là đủ mọi việc rồi, cảm ơn bạn đã giúp.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Let's stay in touch.",
+    "phonetic": "/ˈlɛts ˈsteɪ ɪn ˈtʌtʃ/",
+    "translation": "Mình giữ liên lạc nhé.",
+    "exampleSentence": "Let's stay in touch and share news about the project.",
+    "exampleTranslation": "Mình giữ liên lạc nhé và chia sẻ tin tức về dự án.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Talk to you later.",
+    "phonetic": "/ˈtɔk tə ju ˈleɪtɚ/",
+    "translation": "Lát nữa nói chuyện nhé.",
+    "exampleSentence": "Talk to you later, I have another call now.",
+    "exampleTranslation": "Lát nữa nói chuyện nhé, giờ mình có cuộc gọi khác.",
+    "pos": "sentence"
+  },
+  {
+    "word": "See you tomorrow.",
+    "phonetic": "/ˈsi ju təˈmɑroʊ/",
+    "translation": "Mai gặp lại nhé.",
+    "exampleSentence": "Good work today, see you tomorrow.",
+    "exampleTranslation": "Hôm nay làm tốt lắm, mai gặp lại nhé.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Have a good one.",
+    "phonetic": "/ˈhæv ə ˈɡʊd ˈwʌn/",
+    "translation": "Chúc bạn một ngày tốt lành nhé.",
+    "exampleSentence": "Thanks for the chat, have a good one.",
+    "exampleTranslation": "Cảm ơn buổi trò chuyện, chúc bạn một ngày tốt lành nhé.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Take care.",
+    "phonetic": "/ˈteɪk ˈkɛr/",
+    "translation": "Giữ gìn sức khoẻ nhé.",
+    "exampleSentence": "Take care, and let me know if you need anything.",
+    "exampleTranslation": "Giữ gìn sức khoẻ nhé, cần gì cứ báo mình.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Enjoy your weekend.",
+    "phonetic": "/ɪnˈdʒɔɪ jɔr ˈwikˌɛnd/",
+    "translation": "Chúc bạn cuối tuần vui vẻ.",
+    "exampleSentence": "The release is done, enjoy your weekend.",
+    "exampleTranslation": "Việc phát hành đã xong, chúc bạn cuối tuần vui vẻ.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Good luck with ___.",
+    "phonetic": "/ˈɡʊd ˈlʌk wɪð/",
+    "translation": "Chúc may mắn với ___.",
+    "exampleSentence": "Good luck with the interview tomorrow.",
+    "exampleTranslation": "Chúc may mắn với buổi phỏng vấn ngày mai.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Let me know how it goes.",
+    "phonetic": "/lɛt mi ˈnoʊ ˈhaʊ ɪt ˈɡoʊz/",
+    "translation": "Cho mình biết kết quả nhé.",
+    "exampleSentence": "Let me know how it goes after the demo.",
+    "exampleTranslation": "Cho mình biết kết quả nhé sau buổi demo.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Keep me posted.",
+    "phonetic": "/ˈkip mi ˈpoʊstɪd/",
+    "translation": "Có tin gì báo mình nhé.",
+    "exampleSentence": "Keep me posted on the test results.",
+    "exampleTranslation": "Có tin gì về kết quả test thì báo mình nhé.",
+    "pos": "sentence"
+  },
+  {
+    "word": "It was nice working with you.",
+    "phonetic": "/ɪt wʌz ˈnaɪs ˈwɝkɪŋ wɪð ju/",
+    "translation": "Mình rất vui khi được làm việc với bạn.",
+    "exampleSentence": "It was nice working with you on this project.",
+    "exampleTranslation": "Mình rất vui khi được làm việc với bạn trong dự án này.",
+    "pos": "sentence"
+  },
+  {
+    "word": "I'll let you go.",
+    "phonetic": "/aɪl ˈlɛt ju ˈɡoʊ/",
+    "translation": "Mình không giữ bạn nữa nhé.",
+    "exampleSentence": "I'll let you go, I know you have a meeting.",
+    "exampleTranslation": "Mình không giữ bạn nữa nhé, mình biết bạn có cuộc họp.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Catch you later.",
+    "phonetic": "/ˈkætʃ ju ˈleɪtɚ/",
+    "translation": "Hẹn gặp lại sau nhé.",
+    "exampleSentence": "Catch you later, I'm heading to lunch.",
+    "exampleTranslation": "Hẹn gặp lại sau nhé, mình đi ăn trưa đây.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Thanks for everything.",
+    "phonetic": "/ˈθæŋks fɔr ˈɛvriˌθɪŋ/",
+    "translation": "Cảm ơn bạn vì tất cả.",
+    "exampleSentence": "Thanks for everything, it was a great quarter.",
+    "exampleTranslation": "Cảm ơn bạn vì tất cả, đó là một quý rất tuyệt.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Looking forward to our next chat.",
+    "phonetic": "/ˈlʊkɪŋ ˈfɔrwɚd tu aʊr ˈnɛkst ˈtʃæt/",
+    "translation": "Mình mong cuộc trò chuyện lần sau.",
+    "exampleSentence": "Looking forward to our next chat, see you next week.",
+    "exampleTranslation": "Mình mong cuộc trò chuyện lần sau, hẹn gặp bạn tuần sau.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Safe travels.",
+    "phonetic": "/ˈseɪf ˈtrævəlz/",
+    "translation": "Chúc bạn đi đường bình an.",
+    "exampleSentence": "Safe travels, and send me a message when you land.",
+    "exampleTranslation": "Chúc bạn đi đường bình an, và nhắn mình khi hạ cánh nhé.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Goodnight, everyone.",
+    "phonetic": "/ɡʊdˈnaɪt ˈɛvriˌwʌn/",
+    "translation": "Chúc mọi người ngủ ngon.",
+    "exampleSentence": "Goodnight, everyone. We'll continue tomorrow morning.",
+    "exampleTranslation": "Chúc mọi người ngủ ngon. Sáng mai bọn mình tiếp tục.",
+    "pos": "sentence"
+  },
+  {
+    "word": "I think ___.",
+    "phonetic": "/aɪ ˈθɪŋk/",
+    "translation": "Mình nghĩ là ___.",
+    "exampleSentence": "I think the deadline is next Friday.",
+    "exampleTranslation": "Mình nghĩ là hạn chót là thứ Sáu tuần sau.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I believe ___.",
+    "phonetic": "/aɪ bɪˈliv/",
+    "translation": "Mình tin là ___.",
+    "exampleSentence": "I believe the issue was fixed in version two.",
+    "exampleTranslation": "Mình tin là lỗi đã được sửa ở phiên bản hai.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It seems that ___.",
+    "phonetic": "/ɪt ˈsimz ðæt/",
+    "translation": "Có vẻ như ___.",
+    "exampleSentence": "It seems that the server restarted at midnight.",
+    "exampleTranslation": "Có vẻ như máy chủ đã khởi động lại lúc nửa đêm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It appears that ___.",
+    "phonetic": "/ɪt əˈpɪrz ðæt/",
+    "translation": "Dường như ___.",
+    "exampleSentence": "It appears that the config was changed by mistake.",
+    "exampleTranslation": "Dường như cấu hình đã bị đổi nhầm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Probably ___.",
+    "phonetic": "/ˈprɑbəbli/",
+    "translation": "Nhiều khả năng ___.",
+    "exampleSentence": "Probably a network problem, not a bug in the code.",
+    "exampleTranslation": "Nhiều khả năng là vấn đề mạng, không phải lỗi trong code.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Maybe ___.",
+    "phonetic": "/ˈmeɪbi/",
+    "translation": "Có thể ___.",
+    "exampleSentence": "Maybe we should ask the customer for more details.",
+    "exampleTranslation": "Có thể mình nên hỏi khách hàng thêm chi tiết.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm not 100 percent sure, but ___.",
+    "phonetic": "/aɪm ˈnɑt ə ˈhʌndrəd pɚˈsɛnt ˈʃʊr bʌt/",
+    "translation": "Mình không chắc hoàn toàn, nhưng ___.",
+    "exampleSentence": "I'm not 100 percent sure, but I think the limit is ten megabytes.",
+    "exampleTranslation": "Mình không chắc hoàn toàn, nhưng mình nghĩ giới hạn là mười megabyte.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "As far as I know, ___.",
+    "phonetic": "/æz ˈfɑr æz aɪ ˈnoʊ/",
+    "translation": "Theo như mình biết, ___.",
+    "exampleSentence": "As far as I know, the migration finished last night.",
+    "exampleTranslation": "Theo như mình biết, đợt di chuyển dữ liệu đã xong tối qua.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If I remember correctly, ___.",
+    "phonetic": "/ɪf aɪ rɪˈmɛmbɚ kəˈrɛktli/",
+    "translation": "Nếu mình nhớ đúng thì ___.",
+    "exampleSentence": "If I remember correctly, we agreed on two reviewers.",
+    "exampleTranslation": "Nếu mình nhớ đúng thì bọn mình đã thống nhất có hai người review.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It might be ___.",
+    "phonetic": "/ɪt ˈmaɪt bi/",
+    "translation": "Có thể là ___.",
+    "exampleSentence": "It might be a good idea to wait until Monday.",
+    "exampleTranslation": "Có thể là ý hay nếu đợi tới thứ Hai.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It could be that ___.",
+    "phonetic": "/ɪt kʊd bi ðæt/",
+    "translation": "Không loại trừ khả năng ___.",
+    "exampleSentence": "It could be that the cache wasn't cleared.",
+    "exampleTranslation": "Có thể là bộ nhớ đệm chưa được xoá.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "To the best of my knowledge, ___.",
+    "phonetic": "/tə ðə ˈbɛst əv maɪ ˈnɑlɪdʒ/",
+    "translation": "Theo hiểu biết tốt nhất của mình, ___.",
+    "exampleSentence": "To the best of my knowledge, the data was never shared externally.",
+    "exampleTranslation": "Theo hiểu biết tốt nhất của mình, dữ liệu chưa bao giờ được chia sẻ ra ngoài.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'd say ___.",
+    "phonetic": "/aɪd ˈseɪ/",
+    "translation": "Mình cho là ___.",
+    "exampleSentence": "I'd say it's about seventy percent done.",
+    "exampleTranslation": "Mình cho là nó xong được khoảng bảy mươi phần trăm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I tend to think ___.",
+    "phonetic": "/aɪ ˈtɛnd tə ˈθɪŋk/",
+    "translation": "Mình có xu hướng nghĩ rằng ___.",
+    "exampleSentence": "I tend to think smaller releases are safer.",
+    "exampleTranslation": "Mình có xu hướng nghĩ rằng các đợt phát hành nhỏ an toàn hơn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In my opinion, ___.",
+    "phonetic": "/ɪn maɪ əˈpɪnjən/",
+    "translation": "Theo ý kiến của mình, ___.",
+    "exampleSentence": "In my opinion, we should wait for more data.",
+    "exampleTranslation": "Theo ý kiến của mình, mình nên chờ thêm số liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "From what I understand, ___.",
+    "phonetic": "/frʌm ˈwʌt aɪ ˌʌndɚˈstænd/",
+    "translation": "Theo những gì mình hiểu, ___.",
+    "exampleSentence": "From what I understand, the client wants the report weekly.",
+    "exampleTranslation": "Theo những gì mình hiểu, khách hàng muốn có báo cáo hằng tuần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm fairly sure that ___.",
+    "phonetic": "/aɪm ˈfɛrli ˈʃʊr ðæt/",
+    "translation": "Mình khá chắc là ___.",
+    "exampleSentence": "I'm fairly sure that the bug was introduced last week.",
+    "exampleTranslation": "Mình khá chắc là lỗi này xuất hiện từ tuần trước.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "There's a good chance that ___.",
+    "phonetic": "/ðɛrz ə ˈɡʊd ˈtʃæns ðæt/",
+    "translation": "Có nhiều khả năng ___.",
+    "exampleSentence": "There's a good chance that we'll finish early.",
+    "exampleTranslation": "Có nhiều khả năng bọn mình sẽ xong sớm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm guessing ___.",
+    "phonetic": "/aɪm ˈɡɛsɪŋ/",
+    "translation": "Mình đoán là ___.",
+    "exampleSentence": "I'm guessing the old script is still running somewhere.",
+    "exampleTranslation": "Mình đoán là script cũ vẫn đang chạy ở đâu đó.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Don't quote me on this, but ___.",
+    "phonetic": "/ˈdoʊnt ˈkwoʊt mi ɑn ðɪs bʌt/",
+    "translation": "Đừng coi đây là chắc chắn nhé, nhưng ___.",
+    "exampleSentence": "Don't quote me on this, but I think the launch is moving to May.",
+    "exampleTranslation": "Đừng coi đây là chắc chắn nhé, nhưng mình nghĩ ngày ra mắt sẽ dời sang tháng Năm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The most important thing is ___.",
+    "phonetic": "/ðə ˈmoʊst ɪmˈpɔrtənt ˈθɪŋ ɪz/",
+    "translation": "Điều quan trọng nhất là ___.",
+    "exampleSentence": "The most important thing is that users never lose their data.",
+    "exampleTranslation": "Điều quan trọng nhất là người dùng không bao giờ mất dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I can't stress this enough: ___.",
+    "phonetic": "/aɪ ˈkænt ˈstrɛs ðɪs ɪˈnʌf/",
+    "translation": "Mình nhấn mạnh bao nhiêu cũng không đủ: ___.",
+    "exampleSentence": "I can't stress this enough: always back up before you migrate.",
+    "exampleTranslation": "Mình nhấn mạnh bao nhiêu cũng không đủ: luôn sao lưu trước khi di chuyển dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Above all, ___.",
+    "phonetic": "/əˈbʌv ˈɔl/",
+    "translation": "Trên hết, ___.",
+    "exampleSentence": "Above all, keep the customer informed.",
+    "exampleTranslation": "Trên hết, hãy luôn báo cho khách hàng biết.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Make no mistake, ___.",
+    "phonetic": "/ˈmeɪk ˈnoʊ mɪˈsteɪk/",
+    "translation": "Đừng nhầm lẫn, ___.",
+    "exampleSentence": "Make no mistake, this deadline is real.",
+    "exampleTranslation": "Đừng nhầm lẫn, hạn chót này là thật.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The key point is ___.",
+    "phonetic": "/ðə ˈki ˈpɔɪnt ɪz/",
+    "translation": "Điểm mấu chốt là ___.",
+    "exampleSentence": "The key point is that the change is easy to undo.",
+    "exampleTranslation": "Điểm mấu chốt là thay đổi này dễ hoàn tác.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's absolutely essential to ___.",
+    "phonetic": "/ɪts ˈæbsəˌlutli ɪˈsɛnʃəl tu/",
+    "translation": "Hoàn toàn cần thiết phải ___.",
+    "exampleSentence": "It's absolutely essential to test on staging first.",
+    "exampleTranslation": "Hoàn toàn cần thiết phải test trên staging trước.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I really want to emphasize ___.",
+    "phonetic": "/aɪ ˈrɪli ˈwɑnt tu ˈɛmfəˌsaɪz/",
+    "translation": "Mình thật sự muốn nhấn mạnh ___.",
+    "exampleSentence": "I really want to emphasize the need for clear ownership.",
+    "exampleTranslation": "Mình thật sự muốn nhấn mạnh sự cần thiết của việc có người phụ trách rõ ràng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "This is crucial.",
+    "phonetic": "/ðɪs ɪz ˈkruʃəl/",
+    "translation": "Điều này rất then chốt.",
+    "exampleSentence": "This is crucial, so please read it carefully.",
+    "exampleTranslation": "Điều này rất then chốt, nên bạn đọc kỹ nhé.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Without a doubt, ___.",
+    "phonetic": "/wɪˈðaʊt ə ˈdaʊt/",
+    "translation": "Không nghi ngờ gì nữa, ___.",
+    "exampleSentence": "Without a doubt, this was our best release so far.",
+    "exampleTranslation": "Không nghi ngờ gì nữa, đây là đợt phát hành tốt nhất của bọn mình tới giờ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Definitely ___.",
+    "phonetic": "/ˈdɛfənətli/",
+    "translation": "Chắc chắn ___.",
+    "exampleSentence": "Definitely worth adding an alert for this case.",
+    "exampleTranslation": "Chắc chắn đáng để thêm một cảnh báo cho trường hợp này.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Under no circumstances should we ___.",
+    "phonetic": "/ˈʌndɚ ˈnoʊ ˈsɝkəmˌstænsəz ʃʊd wi/",
+    "translation": "Dù trong hoàn cảnh nào cũng không được ___.",
+    "exampleSentence": "Under no circumstances should we deploy on a Friday evening.",
+    "exampleTranslation": "Dù trong hoàn cảnh nào cũng không được triển khai vào tối thứ Sáu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I strongly recommend ___.",
+    "phonetic": "/aɪ ˈstrɔŋli ˌrɛkəˈmɛnd/",
+    "translation": "Mình rất khuyến nghị ___.",
+    "exampleSentence": "I strongly recommend upgrading before the old version ends.",
+    "exampleTranslation": "Mình rất khuyến nghị nâng cấp trước khi phiên bản cũ ngừng hỗ trợ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's a top priority.",
+    "phonetic": "/ɪts ə ˈtɑp praɪˈɔrəti/",
+    "translation": "Đây là ưu tiên hàng đầu.",
+    "exampleSentence": "It's a top priority for the whole company this quarter.",
+    "exampleTranslation": "Đây là ưu tiên hàng đầu của cả công ty trong quý này.",
+    "pos": "sentence"
+  },
+  {
+    "word": "This can't wait.",
+    "phonetic": "/ðɪs ˈkænt ˈweɪt/",
+    "translation": "Việc này không thể chờ.",
+    "exampleSentence": "This can't wait, customers are affected right now.",
+    "exampleTranslation": "Việc này không thể chờ, khách hàng đang bị ảnh hưởng ngay lúc này.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Let me be clear: ___.",
+    "phonetic": "/lɛt mi bi ˈklɪr/",
+    "translation": "Để mình nói cho rõ: ___.",
+    "exampleSentence": "Let me be clear: we will not release without testing.",
+    "exampleTranslation": "Để mình nói cho rõ: bọn mình sẽ không phát hành khi chưa test.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The bottom line is ___.",
+    "phonetic": "/ðə ˈbɑtəm ˈlaɪn ɪz/",
+    "translation": "Tóm lại điều cốt lõi là ___.",
+    "exampleSentence": "The bottom line is we need two more engineers.",
+    "exampleTranslation": "Tóm lại điều cốt lõi là bọn mình cần thêm hai kỹ sư.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "What really matters is ___.",
+    "phonetic": "/ˈwʌt ˈrɪli ˈmætɚz ɪz/",
+    "translation": "Điều thật sự quan trọng là ___.",
+    "exampleSentence": "What really matters is whether users can finish the task.",
+    "exampleTranslation": "Điều thật sự quan trọng là người dùng có hoàn thành được việc không.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "This is a must.",
+    "phonetic": "/ðɪs ɪz ə ˈmʌst/",
+    "translation": "Việc này là bắt buộc.",
+    "exampleSentence": "This is a must for anyone who touches production.",
+    "exampleTranslation": "Việc này là bắt buộc với bất kỳ ai đụng tới môi trường thật.",
+    "pos": "sentence"
+  },
+  {
+    "word": "There's no way we can ___.",
+    "phonetic": "/ðɛrz ˈnoʊ ˈweɪ wi kæn/",
+    "translation": "Không đời nào bọn mình có thể ___.",
+    "exampleSentence": "There's no way we can finish this by Monday.",
+    "exampleTranslation": "Không đời nào bọn mình có thể xong việc này trước thứ Hai.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Let me repeat that, because it's important.",
+    "phonetic": "/lɛt mi rɪˈpit ðæt bɪˈkɔz ɪts ɪmˈpɔrtənt/",
+    "translation": "Để mình nhắc lại vì điều này quan trọng.",
+    "exampleSentence": "Let me repeat that, because it's important: the password must never be shared.",
+    "exampleTranslation": "Để mình nhắc lại vì điều này quan trọng: mật khẩu không bao giờ được chia sẻ.",
+    "pos": "sentence"
+  },
+  {
+    "word": "A good example of this is ___.",
+    "phonetic": "/ə ˈɡʊd ɪɡˈzæmpəl əv ðɪs ɪz/",
+    "translation": "Một ví dụ điển hình là ___.",
+    "exampleSentence": "A good example of this is the checkout page, which fails on slow networks.",
+    "exampleTranslation": "Một ví dụ điển hình là trang thanh toán, nó lỗi khi mạng chậm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "For instance, ___.",
+    "phonetic": "/fɔr ˈɪnstəns/",
+    "translation": "Chẳng hạn, ___.",
+    "exampleSentence": "For instance, we could send a reminder two days before.",
+    "exampleTranslation": "Chẳng hạn, bọn mình có thể gửi lời nhắc trước hai ngày.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Take ___, for example.",
+    "phonetic": "/ˈteɪk … fɔr ɪɡˈzæmpəl/",
+    "translation": "Lấy ___ làm ví dụ.",
+    "exampleSentence": "Take our login page, for example, it has no error message.",
+    "exampleTranslation": "Lấy trang đăng nhập của bọn mình làm ví dụ, nó không có thông báo lỗi.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Such as ___.",
+    "phonetic": "/ˈsʌtʃ æz/",
+    "translation": "Như là ___.",
+    "exampleSentence": "We support many formats, such as CSV, JSON and XML.",
+    "exampleTranslation": "Bọn mình hỗ trợ nhiều định dạng, như là CSV, JSON và XML.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Let me give you an example.",
+    "phonetic": "/lɛt mi ˈɡɪv ju ən ɪɡˈzæmpəl/",
+    "translation": "Để mình cho bạn một ví dụ.",
+    "exampleSentence": "Let me give you an example from our last project.",
+    "exampleTranslation": "Để mình cho bạn một ví dụ từ dự án gần nhất.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Here's a real-life example: ___.",
+    "phonetic": "/ˈhɪrz ə ˈril ˈlaɪf ɪɡˈzæmpəl/",
+    "translation": "Đây là một ví dụ thực tế: ___.",
+    "exampleSentence": "Here's a real-life example: a customer typed the wrong date and lost an order.",
+    "exampleTranslation": "Đây là một ví dụ thực tế: một khách hàng gõ sai ngày và mất một đơn hàng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "To illustrate, ___.",
+    "phonetic": "/tu ˈɪləˌstreɪt/",
+    "translation": "Để minh hoạ, ___.",
+    "exampleSentence": "To illustrate, here's what happens when two users edit at once.",
+    "exampleTranslation": "Để minh hoạ, đây là chuyện xảy ra khi hai người cùng sửa một lúc.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Imagine that ___.",
+    "phonetic": "/ɪˈmædʒɪn ðæt/",
+    "translation": "Hãy tưởng tượng rằng ___.",
+    "exampleSentence": "Imagine that a thousand users log in at the same second.",
+    "exampleTranslation": "Hãy tưởng tượng rằng một nghìn người dùng đăng nhập cùng một giây.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Suppose that ___.",
+    "phonetic": "/səˈpoʊz ðæt/",
+    "translation": "Giả sử rằng ___.",
+    "exampleSentence": "Suppose that the payment provider is down for an hour.",
+    "exampleTranslation": "Giả sử rằng nhà cung cấp thanh toán ngừng hoạt động một tiếng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In other words, ___.",
+    "phonetic": "/ɪn ˈʌðɚ ˈwɝdz/",
+    "translation": "Nói cách khác, ___.",
+    "exampleSentence": "In other words, we can't promise that date.",
+    "exampleTranslation": "Nói cách khác, bọn mình không thể hứa ngày đó.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That is to say, ___.",
+    "phonetic": "/ðæt ɪz tə ˈseɪ/",
+    "translation": "Nghĩa là, ___.",
+    "exampleSentence": "That is to say, the feature will be ready in two phases.",
+    "exampleTranslation": "Nghĩa là, tính năng sẽ sẵn sàng theo hai giai đoạn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "What I mean is ___.",
+    "phonetic": "/ˈwʌt aɪ ˈmin ɪz/",
+    "translation": "Ý mình là ___.",
+    "exampleSentence": "What I mean is we need a plan before we write any code.",
+    "exampleTranslation": "Ý mình là bọn mình cần một kế hoạch trước khi viết bất cứ dòng code nào.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Put simply, ___.",
+    "phonetic": "/ˈpʊt ˈsɪmpli/",
+    "translation": "Nói đơn giản, ___.",
+    "exampleSentence": "Put simply, the server can't handle that much traffic.",
+    "exampleTranslation": "Nói đơn giản, máy chủ không chịu nổi lưu lượng lớn như vậy.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Another way to look at it is ___.",
+    "phonetic": "/əˈnʌðɚ ˈweɪ tə ˈlʊk æt ɪt ɪz/",
+    "translation": "Một cách nhìn khác là ___.",
+    "exampleSentence": "Another way to look at it is as an investment, not a cost.",
+    "exampleTranslation": "Một cách nhìn khác là xem nó như một khoản đầu tư, không phải chi phí.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Let me rephrase that.",
+    "phonetic": "/lɛt mi riˈfreɪz ðæt/",
+    "translation": "Để mình nói lại theo cách khác.",
+    "exampleSentence": "Let me rephrase that. I'll make it clearer.",
+    "exampleTranslation": "Để mình nói lại theo cách khác. Mình sẽ nói rõ hơn.",
+    "pos": "sentence"
+  },
+  {
+    "word": "What I'm trying to say is ___.",
+    "phonetic": "/ˈwʌt aɪm ˈtraɪɪŋ tə ˈseɪ ɪz/",
+    "translation": "Điều mình đang cố nói là ___.",
+    "exampleSentence": "What I'm trying to say is the problem starts earlier in the flow.",
+    "exampleTranslation": "Điều mình đang cố nói là vấn đề bắt đầu sớm hơn trong luồng xử lý.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "To clarify, ___.",
+    "phonetic": "/tə ˈklɛrəˌfaɪ/",
+    "translation": "Để làm rõ, ___.",
+    "exampleSentence": "To clarify, I'm not blaming anyone for the delay.",
+    "exampleTranslation": "Để làm rõ, mình không đổ lỗi cho ai về sự chậm trễ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Specifically, ___.",
+    "phonetic": "/spəˈsɪfɪkli/",
+    "translation": "Cụ thể là ___.",
+    "exampleSentence": "Specifically, I'm worried about the data import.",
+    "exampleTranslation": "Cụ thể là mình lo về phần nhập dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Namely, ___.",
+    "phonetic": "/ˈneɪmli/",
+    "translation": "Cụ thể gồm: ___.",
+    "exampleSentence": "We need two things, namely a test plan and a rollback plan.",
+    "exampleTranslation": "Bọn mình cần hai thứ, cụ thể gồm kế hoạch test và kế hoạch quay lại bản cũ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Including ___.",
+    "phonetic": "/ɪnˈkludɪŋ/",
+    "translation": "Bao gồm cả ___.",
+    "exampleSentence": "We support several browsers, including Chrome and Safari.",
+    "exampleTranslation": "Bọn mình hỗ trợ nhiều trình duyệt, bao gồm cả Chrome và Safari.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "By the way, ___.",
+    "phonetic": "/baɪ ðə ˈweɪ/",
+    "translation": "Nhân tiện, ___.",
+    "exampleSentence": "By the way, did you see the new design?",
+    "exampleTranslation": "Nhân tiện, bạn đã xem thiết kế mới chưa?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Speaking of ___, ___.",
+    "phonetic": "/ˈspikɪŋ əv … /",
+    "translation": "Nhắc tới ___, ___.",
+    "exampleSentence": "Speaking of deadlines, when is the next release?",
+    "exampleTranslation": "Nhắc tới hạn chót, khi nào là đợt phát hành tiếp theo?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That reminds me, ___.",
+    "phonetic": "/ðæt rɪˈmaɪndz mi/",
+    "translation": "Điều đó làm mình nhớ ra, ___.",
+    "exampleSentence": "That reminds me, I need to renew the certificate.",
+    "exampleTranslation": "Điều đó làm mình nhớ ra, mình cần gia hạn chứng chỉ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "On a different note, ___.",
+    "phonetic": "/ɑn ə ˈdɪfrənt ˈnoʊt/",
+    "translation": "Chuyện khác một chút, ___.",
+    "exampleSentence": "On a different note, the office will be closed on Monday.",
+    "exampleTranslation": "Chuyện khác một chút, văn phòng sẽ đóng cửa vào thứ Hai.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Before I forget, ___.",
+    "phonetic": "/bɪˈfɔr aɪ fɚˈɡɛt/",
+    "translation": "Trước khi mình quên, ___.",
+    "exampleSentence": "Before I forget, please send me the invoice.",
+    "exampleTranslation": "Trước khi mình quên, bạn gửi mình hoá đơn nhé.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Anyway, ___.",
+    "phonetic": "/ˈɛniˌweɪ/",
+    "translation": "Dù sao thì, ___.",
+    "exampleSentence": "Anyway, let's get back to the plan.",
+    "exampleTranslation": "Dù sao thì, mình quay lại kế hoạch nhé.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Back to what I was saying, ___.",
+    "phonetic": "/ˈbæk tə ˈwʌt aɪ wʌz ˈseɪɪŋ/",
+    "translation": "Quay lại điều mình đang nói, ___.",
+    "exampleSentence": "Back to what I was saying, the cache is the main issue.",
+    "exampleTranslation": "Quay lại điều mình đang nói, bộ nhớ đệm là vấn đề chính.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Going back to ___.",
+    "phonetic": "/ˈɡoʊɪŋ ˈbæk tu/",
+    "translation": "Quay lại chuyện ___.",
+    "exampleSentence": "Going back to your earlier question about costs.",
+    "exampleTranslation": "Quay lại câu hỏi lúc nãy của bạn về chi phí.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Let's get back on track.",
+    "phonetic": "/ˈlɛts ˈɡɛt ˈbæk ɑn ˈtræk/",
+    "translation": "Mình quay lại đúng mạch nhé.",
+    "exampleSentence": "Let's get back on track, we only have ten minutes left.",
+    "exampleTranslation": "Mình quay lại đúng mạch nhé, bọn mình chỉ còn mười phút.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Sorry, I got distracted.",
+    "phonetic": "/ˈsɑri aɪ ˈɡɑt dɪˈstræktɪd/",
+    "translation": "Xin lỗi, mình bị phân tâm.",
+    "exampleSentence": "Sorry, I got distracted by a notification.",
+    "exampleTranslation": "Xin lỗi, mình bị phân tâm bởi một thông báo.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Changing the subject for a moment, ___.",
+    "phonetic": "/ˈtʃeɪndʒɪŋ ðə ˈsʌbdʒɪkt fɔr ə ˈmoʊmənt/",
+    "translation": "Đổi chủ đề một lát, ___.",
+    "exampleSentence": "Changing the subject for a moment, who's organizing the team lunch?",
+    "exampleTranslation": "Đổi chủ đề một lát, ai tổ chức bữa trưa của nhóm vậy?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "One more thing, ___.",
+    "phonetic": "/ˈwʌn ˈmɔr ˈθɪŋ/",
+    "translation": "Thêm một điều nữa, ___.",
+    "exampleSentence": "One more thing, please update your timesheets today.",
+    "exampleTranslation": "Thêm một điều nữa, hôm nay mọi người nhớ cập nhật bảng chấm công.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Oh, and ___.",
+    "phonetic": "/ˈoʊ ən/",
+    "translation": "À, và ___.",
+    "exampleSentence": "Oh, and don't forget the code freeze on Friday.",
+    "exampleTranslation": "À, và đừng quên đợt đóng băng code vào thứ Sáu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "While we're on the subject, ___.",
+    "phonetic": "/waɪl wɪr ɑn ðə ˈsʌbdʒɪkt/",
+    "translation": "Nhân đang nói chuyện này, ___.",
+    "exampleSentence": "While we're on the subject, can we talk about the on-call schedule?",
+    "exampleTranslation": "Nhân đang nói chuyện này, mình bàn về lịch trực được không?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Where were we?",
+    "phonetic": "/ˈwɛr wɝ ˈwi/",
+    "translation": "Mình đang nói tới đâu nhỉ?",
+    "exampleSentence": "Where were we? Oh yes, the budget.",
+    "exampleTranslation": "Mình đang nói tới đâu nhỉ? À đúng rồi, ngân sách.",
+    "pos": "sentence"
+  },
+  {
+    "word": "As I was saying, ___.",
+    "phonetic": "/æz aɪ wʌz ˈseɪɪŋ/",
+    "translation": "Như mình đang nói, ___.",
+    "exampleSentence": "As I was saying, we can't skip the tests.",
+    "exampleTranslation": "Như mình đang nói, bọn mình không thể bỏ qua phần test.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Let's talk about something else.",
+    "phonetic": "/ˈlɛts ˈtɔk əˈbaʊt ˈsʌmθɪŋ ˈɛls/",
+    "translation": "Mình nói chuyện khác nhé.",
+    "exampleSentence": "Let's talk about something else, this isn't getting us anywhere.",
+    "exampleTranslation": "Mình nói chuyện khác nhé, chuyện này chẳng đi tới đâu.",
+    "pos": "sentence"
+  },
+  {
+    "word": "I'd like to raise another point.",
+    "phonetic": "/aɪd ˈlaɪk tə ˈreɪz əˈnʌðɚ ˈpɔɪnt/",
+    "translation": "Mình muốn nêu thêm một vấn đề khác.",
+    "exampleSentence": "I'd like to raise another point about the testing process.",
+    "exampleTranslation": "Mình muốn nêu thêm một vấn đề khác về quy trình kiểm thử.",
+    "pos": "sentence"
+  },
+  {
+    "word": "Moving to a different topic, ___.",
+    "phonetic": "/ˈmuvɪŋ tu ə ˈdɪfrənt ˈtɑpɪk/",
+    "translation": "Chuyển sang chủ đề khác, ___.",
+    "exampleSentence": "Moving to a different topic, how are we doing on hiring?",
+    "exampleTranslation": "Chuyển sang chủ đề khác, việc tuyển người của mình tới đâu rồi?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "To change the subject, ___.",
+    "phonetic": "/tə ˈtʃeɪndʒ ðə ˈsʌbdʒɪkt/",
+    "translation": "Để đổi chủ đề, ___.",
+    "exampleSentence": "To change the subject, I've heard the new office opens in June.",
+    "exampleTranslation": "Để đổi chủ đề, mình nghe nói văn phòng mới mở vào tháng Sáu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "First, ___.",
+    "phonetic": "/ˈfɝst/",
+    "translation": "Đầu tiên, ___.",
+    "exampleSentence": "First, the user submits the form.",
+    "exampleTranslation": "Đầu tiên, người dùng gửi biểu mẫu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Second, ___.",
+    "phonetic": "/ˈsɛkənd/",
+    "translation": "Thứ hai, ___.",
+    "exampleSentence": "Second, the server validates the data.",
+    "exampleTranslation": "Thứ hai, máy chủ kiểm tra dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "After that, ___.",
+    "phonetic": "/ˈæftɚ ðæt/",
+    "translation": "Sau đó, ___.",
+    "exampleSentence": "After that, the request goes to a queue.",
+    "exampleTranslation": "Sau đó, yêu cầu đi vào một hàng đợi.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Then ___.",
+    "phonetic": "/ˈðɛn/",
+    "translation": "Rồi ___.",
+    "exampleSentence": "Then a worker picks it up and processes it.",
+    "exampleTranslation": "Rồi một tiến trình nền nhận nó và xử lý.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Once that's done, ___.",
+    "phonetic": "/wʌns ðæts ˈdʌn/",
+    "translation": "Khi việc đó xong, ___.",
+    "exampleSentence": "Once that's done, we send a confirmation email.",
+    "exampleTranslation": "Khi việc đó xong, bọn mình gửi email xác nhận.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Before ___, we need to ___.",
+    "phonetic": "/bɪˈfɔr … wi ˈnid tu/",
+    "translation": "Trước khi ___, bọn mình cần ___.",
+    "exampleSentence": "Before we deploy, we need to run all the tests.",
+    "exampleTranslation": "Trước khi triển khai, bọn mình cần chạy mọi bài test.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "While that's running, ___.",
+    "phonetic": "/waɪl ðæts ˈrʌnɪŋ/",
+    "translation": "Trong lúc đó đang chạy, ___.",
+    "exampleSentence": "While that's running, you can prepare the release notes.",
+    "exampleTranslation": "Trong lúc đó đang chạy, bạn có thể chuẩn bị ghi chú phát hành.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "At the same time, ___.",
+    "phonetic": "/æt ðə ˈseɪm ˈtaɪm/",
+    "translation": "Đồng thời, ___.",
+    "exampleSentence": "At the same time, the system updates the report.",
+    "exampleTranslation": "Đồng thời, hệ thống cập nhật báo cáo.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In the meantime, ___.",
+    "phonetic": "/ɪn ðə ˈminˌtaɪm/",
+    "translation": "Trong lúc chờ, ___.",
+    "exampleSentence": "In the meantime, please use the old process.",
+    "exampleTranslation": "Trong lúc chờ, bạn cứ dùng quy trình cũ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The following step is ___.",
+    "phonetic": "/ðə ˈfɑloʊɪŋ ˈstɛp ɪz/",
+    "translation": "Bước tiếp theo là ___.",
+    "exampleSentence": "The following step is an approval from the team lead.",
+    "exampleTranslation": "Bước tiếp theo là sự duyệt từ trưởng nhóm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Finally, ___.",
+    "phonetic": "/ˈfaɪnəli/",
+    "translation": "Cuối cùng, ___.",
+    "exampleSentence": "Finally, the result is saved in the database.",
+    "exampleTranslation": "Cuối cùng, kết quả được lưu vào cơ sở dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The last step is ___.",
+    "phonetic": "/ðə ˈlæst ˈstɛp ɪz/",
+    "translation": "Bước cuối cùng là ___.",
+    "exampleSentence": "The last step is to monitor the system for an hour.",
+    "exampleTranslation": "Bước cuối cùng là theo dõi hệ thống trong một tiếng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Afterwards, ___.",
+    "phonetic": "/ˈæftɚwɚdz/",
+    "translation": "Sau đó nữa, ___.",
+    "exampleSentence": "Afterwards, we archive the old files.",
+    "exampleTranslation": "Sau đó nữa, bọn mình lưu trữ các file cũ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "As soon as ___, ___.",
+    "phonetic": "/æz ˈsun æz … /",
+    "translation": "Ngay khi ___, ___.",
+    "exampleSentence": "As soon as the build passes, it's deployed to staging.",
+    "exampleTranslation": "Ngay khi bản build qua, nó được triển khai lên staging.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Right after ___, ___.",
+    "phonetic": "/ˈraɪt ˈæftɚ … /",
+    "translation": "Ngay sau khi ___, ___.",
+    "exampleSentence": "Right after the payment succeeds, the order is created.",
+    "exampleTranslation": "Ngay sau khi thanh toán thành công, đơn hàng được tạo.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The whole process takes ___.",
+    "phonetic": "/ðə ˈhoʊl ˈprɑsɛs ˈteɪks/",
+    "translation": "Toàn bộ quy trình mất ___.",
+    "exampleSentence": "The whole process takes about ten minutes.",
+    "exampleTranslation": "Toàn bộ quy trình mất khoảng mười phút.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It starts with ___.",
+    "phonetic": "/ɪt ˈstɑrts wɪð/",
+    "translation": "Nó bắt đầu bằng ___.",
+    "exampleSentence": "It starts with a request from the customer.",
+    "exampleTranslation": "Nó bắt đầu bằng một yêu cầu từ khách hàng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It ends with ___.",
+    "phonetic": "/ɪt ˈɛndz wɪð/",
+    "translation": "Nó kết thúc bằng ___.",
+    "exampleSentence": "It ends with a report sent to the manager.",
+    "exampleTranslation": "Nó kết thúc bằng một báo cáo gửi tới quản lý.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Each step depends on ___.",
+    "phonetic": "/ˈitʃ ˈstɛp dɪˈpɛndz ɑn/",
+    "translation": "Mỗi bước phụ thuộc vào ___.",
+    "exampleSentence": "Each step depends on the result of the previous one.",
+    "exampleTranslation": "Mỗi bước phụ thuộc vào kết quả của bước trước.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If something fails, ___.",
+    "phonetic": "/ɪf ˈsʌmθɪŋ ˈfeɪlz/",
+    "translation": "Nếu có bước nào lỗi, ___.",
+    "exampleSentence": "If something fails, the system retries three times.",
+    "exampleTranslation": "Nếu có bước nào lỗi, hệ thống thử lại ba lần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If ___, then ___.",
+    "phonetic": "/ɪf … ðɛn/",
+    "translation": "Nếu ___ thì ___.",
+    "exampleSentence": "If the test fails, then the build stops.",
+    "exampleTranslation": "Nếu bài test lỗi thì bản build dừng lại.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Unless ___, ___.",
+    "phonetic": "/ənˈlɛs/",
+    "translation": "Trừ khi ___, ___.",
+    "exampleSentence": "Unless you tell us otherwise, we'll deploy tonight.",
+    "exampleTranslation": "Trừ khi bạn báo khác, bọn mình sẽ triển khai tối nay.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "As long as ___, ___.",
+    "phonetic": "/æz ˈlɔŋ æz/",
+    "translation": "Miễn là ___, ___.",
+    "exampleSentence": "As long as the tests pass, you can merge.",
+    "exampleTranslation": "Miễn là các bài test qua, bạn có thể gộp.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Provided that ___, ___.",
+    "phonetic": "/prəˈvaɪdəd ðæt/",
+    "translation": "Với điều kiện là ___, ___.",
+    "exampleSentence": "Provided that you give notice, you can cancel anytime.",
+    "exampleTranslation": "Với điều kiện là bạn báo trước, bạn có thể huỷ bất cứ lúc nào.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In case ___, ___.",
+    "phonetic": "/ɪn ˈkeɪs/",
+    "translation": "Phòng khi ___, ___.",
+    "exampleSentence": "In case the deployment fails, we keep the old version.",
+    "exampleTranslation": "Phòng khi việc triển khai lỗi, bọn mình giữ phiên bản cũ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Assuming that ___, ___.",
+    "phonetic": "/əˈsumɪŋ ðæt/",
+    "translation": "Giả sử rằng ___, ___.",
+    "exampleSentence": "Assuming that traffic doubles, we'll need three more servers.",
+    "exampleTranslation": "Giả sử rằng lưu lượng tăng gấp đôi, bọn mình cần thêm ba máy chủ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Suppose we ___, what would happen?",
+    "phonetic": "/səˈpoʊz wi … ˈwʌt wʊd ˈhæpən/",
+    "translation": "Giả sử mình ___ thì chuyện gì sẽ xảy ra?",
+    "exampleSentence": "Suppose we remove this check, what would happen?",
+    "exampleTranslation": "Giả sử mình bỏ bước kiểm tra này thì chuyện gì sẽ xảy ra?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "What if ___?",
+    "phonetic": "/ˈwʌt ˈɪf/",
+    "translation": "Nếu ___ thì sao?",
+    "exampleSentence": "What if the user closes the browser during the upload?",
+    "exampleTranslation": "Nếu người dùng đóng trình duyệt giữa lúc tải lên thì sao?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If it weren't for ___, ___.",
+    "phonetic": "/ɪf ɪt ˈwɝnt fɔr/",
+    "translation": "Nếu không có ___ thì ___.",
+    "exampleSentence": "If it weren't for the backup, we would have lost everything.",
+    "exampleTranslation": "Nếu không có bản sao lưu thì bọn mình đã mất hết.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If I were you, I would ___.",
+    "phonetic": "/ɪf aɪ ˈwɝ ju aɪ wʊd/",
+    "translation": "Nếu là bạn, mình sẽ ___.",
+    "exampleSentence": "If I were you, I would ask for a second opinion first.",
+    "exampleTranslation": "Nếu là bạn, mình sẽ xin ý kiến thứ hai trước.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If we had more time, we could ___.",
+    "phonetic": "/ɪf wi ˈhæd ˈmɔr ˈtaɪm wi kʊd/",
+    "translation": "Nếu có thêm thời gian, bọn mình có thể ___.",
+    "exampleSentence": "If we had more time, we could add proper error handling.",
+    "exampleTranslation": "Nếu có thêm thời gian, bọn mình có thể thêm phần xử lý lỗi cho tử tế.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Only if ___.",
+    "phonetic": "/ˈoʊnli ɪf/",
+    "translation": "Chỉ khi ___.",
+    "exampleSentence": "Only if the data is encrypted can we store it there.",
+    "exampleTranslation": "Chỉ khi dữ liệu được mã hoá thì bọn mình mới lưu được ở đó.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Otherwise, ___.",
+    "phonetic": "/ˈʌðɚˌwaɪz/",
+    "translation": "Nếu không thì ___.",
+    "exampleSentence": "Otherwise, the job will keep failing.",
+    "exampleTranslation": "Nếu không thì tác vụ sẽ cứ lỗi mãi.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Depending on ___, ___.",
+    "phonetic": "/dɪˈpɛndɪŋ ɑn/",
+    "translation": "Tuỳ vào ___, ___.",
+    "exampleSentence": "Depending on the size of the file, it may take longer.",
+    "exampleTranslation": "Tuỳ vào dung lượng file, có thể sẽ lâu hơn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "On condition that ___.",
+    "phonetic": "/ɑn kənˈdɪʃən ðæt/",
+    "translation": "Với điều kiện ___.",
+    "exampleSentence": "On condition that you keep it confidential, I'll share the numbers.",
+    "exampleTranslation": "Với điều kiện bạn giữ bí mật, mình sẽ chia sẻ các con số.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If that's the case, ___.",
+    "phonetic": "/ɪf ðæts ðə ˈkeɪs/",
+    "translation": "Nếu đúng như vậy thì ___.",
+    "exampleSentence": "If that's the case, we should roll back immediately.",
+    "exampleTranslation": "Nếu đúng như vậy thì bọn mình nên quay lại bản cũ ngay.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If not, ___.",
+    "phonetic": "/ɪf ˈnɑt/",
+    "translation": "Nếu chưa được thì ___.",
+    "exampleSentence": "Can you finish today? If not, let me know.",
+    "exampleTranslation": "Bạn xong được hôm nay chứ? Nếu không thì báo mình.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If so, ___.",
+    "phonetic": "/ɪf ˈsoʊ/",
+    "translation": "Nếu vậy thì ___.",
+    "exampleSentence": "Is the bug in production? If so, it's urgent.",
+    "exampleTranslation": "Lỗi có ở môi trường thật không? Nếu vậy thì gấp đấy.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Even if ___, ___.",
+    "phonetic": "/ˈivən ɪf/",
+    "translation": "Ngay cả nếu ___, ___.",
+    "exampleSentence": "Even if the tests pass, we should check it manually.",
+    "exampleTranslation": "Ngay cả nếu các bài test qua, bọn mình vẫn nên kiểm tra thủ công.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Should ___ happen, ___.",
+    "phonetic": "/ˈʃʊd … ˈhæpən/",
+    "translation": "Nếu lỡ ___ xảy ra thì ___.",
+    "exampleSentence": "Should the main server fail, the backup takes over automatically.",
+    "exampleTranslation": "Nếu lỡ máy chủ chính hỏng thì máy chủ dự phòng tự động đảm nhận.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Unlike ___, ___.",
+    "phonetic": "/ʌnˈlaɪk/",
+    "translation": "Không giống ___, ___.",
+    "exampleSentence": "Unlike the old system, the new one handles failures gracefully.",
+    "exampleTranslation": "Không giống hệ thống cũ, hệ thống mới xử lý lỗi một cách mềm mại.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Similarly, ___.",
+    "phonetic": "/ˈsɪmələrli/",
+    "translation": "Tương tự, ___.",
+    "exampleSentence": "Similarly, the second service uses the same format.",
+    "exampleTranslation": "Tương tự, dịch vụ thứ hai dùng cùng định dạng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In contrast, ___.",
+    "phonetic": "/ɪn ˈkɑnˌtræst/",
+    "translation": "Ngược lại, ___.",
+    "exampleSentence": "In contrast, the mobile app is slow and heavy.",
+    "exampleTranslation": "Ngược lại, ứng dụng di động lại chậm và nặng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "On the other hand, ___.",
+    "phonetic": "/ɑn ði ˈʌðɚ ˈhænd/",
+    "translation": "Mặt khác, ___.",
+    "exampleSentence": "On the other hand, it costs twice as much.",
+    "exampleTranslation": "Mặt khác, nó đắt gấp đôi.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Whereas ___, ___.",
+    "phonetic": "/ˈwɛræz/",
+    "translation": "Trong khi ___, ___.",
+    "exampleSentence": "Whereas the first option is simple, the second one is flexible.",
+    "exampleTranslation": "Trong khi phương án đầu đơn giản, phương án thứ hai lại linh hoạt.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "___ is better than ___ in terms of ___.",
+    "phonetic": "/… ɪz ˈbɛtɚ ðæn … ɪn ˈtɝmz əv/",
+    "translation": "___ tốt hơn ___ về mặt ___.",
+    "exampleSentence": "PostgreSQL is better than MySQL in terms of advanced features.",
+    "exampleTranslation": "PostgreSQL tốt hơn MySQL về mặt các tính năng nâng cao.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "___ is as good as ___.",
+    "phonetic": "/… ɪz æz ˈɡʊd æz/",
+    "translation": "___ tốt không kém ___.",
+    "exampleSentence": "The new tool is as good as the old one, and it's free.",
+    "exampleTranslation": "Công cụ mới tốt không kém công cụ cũ, mà lại miễn phí.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "___ is not as ___ as ___.",
+    "phonetic": "/… ɪz ˈnɑt æz … æz/",
+    "translation": "___ không ___ bằng ___.",
+    "exampleSentence": "This framework is not as mature as the other one.",
+    "exampleTranslation": "Framework này không trưởng thành bằng cái kia.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The difference between ___ and ___ is ___.",
+    "phonetic": "/ðə ˈdɪfrəns bɪˈtwin … ən … ɪz/",
+    "translation": "Khác biệt giữa ___ và ___ là ___.",
+    "exampleSentence": "The difference between the two plans is the number of users.",
+    "exampleTranslation": "Khác biệt giữa hai gói là số người dùng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Both ___ and ___ ___.",
+    "phonetic": "/ˈboʊθ … ən/",
+    "translation": "Cả ___ lẫn ___ đều ___.",
+    "exampleSentence": "Both the web app and the mobile app share the same API.",
+    "exampleTranslation": "Cả ứng dụng web lẫn ứng dụng di động đều dùng chung một API.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Neither ___ nor ___ ___.",
+    "phonetic": "/ˈniðɚ … nɔr/",
+    "translation": "Cả ___ lẫn ___ đều không ___.",
+    "exampleSentence": "Neither option solves the real problem.",
+    "exampleTranslation": "Cả hai phương án đều không giải quyết vấn đề thật.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Compared with ___, ___.",
+    "phonetic": "/kəmˈpɛrd wɪð/",
+    "translation": "So với ___, ___.",
+    "exampleSentence": "Compared with last quarter, errors dropped by half.",
+    "exampleTranslation": "So với quý trước, số lỗi đã giảm một nửa.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "___ is much faster than ___.",
+    "phonetic": "/… ɪz ˈmʌtʃ ˈfæstɚ ðæn/",
+    "translation": "___ nhanh hơn ___ rất nhiều.",
+    "exampleSentence": "The new query is much faster than the old one.",
+    "exampleTranslation": "Truy vấn mới nhanh hơn truy vấn cũ rất nhiều.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "___ is slightly cheaper.",
+    "phonetic": "/… ɪz ˈslaɪtli ˈtʃipɚ/",
+    "translation": "___ rẻ hơn một chút.",
+    "exampleSentence": "Option B is slightly cheaper, but it's less reliable.",
+    "exampleTranslation": "Phương án B rẻ hơn một chút, nhưng kém ổn định hơn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "___ is far more ___ than ___.",
+    "phonetic": "/… ɪz ˈfɑr ˈmɔr … ðæn/",
+    "translation": "___ ___ hơn ___ nhiều.",
+    "exampleSentence": "This design is far more scalable than the previous one.",
+    "exampleTranslation": "Thiết kế này dễ mở rộng hơn thiết kế trước nhiều.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "They're quite similar, except ___.",
+    "phonetic": "/ðɛr kwaɪt ˈsɪmələr ɪkˈsɛpt/",
+    "translation": "Chúng khá giống nhau, trừ ___.",
+    "exampleSentence": "They're quite similar, except the second one supports offline mode.",
+    "exampleTranslation": "Chúng khá giống nhau, trừ việc cái thứ hai hỗ trợ chế độ ngoại tuyến.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The main similarity is ___.",
+    "phonetic": "/ðə ˈmeɪn ˌsɪməˈlɛrəti ɪz/",
+    "translation": "Điểm giống nhau chính là ___.",
+    "exampleSentence": "The main similarity is that both use the same database.",
+    "exampleTranslation": "Điểm giống nhau chính là cả hai dùng chung một cơ sở dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "By comparison, ___.",
+    "phonetic": "/baɪ kəmˈpɛrəsən/",
+    "translation": "So sánh ra thì ___.",
+    "exampleSentence": "By comparison, our old system looks very slow.",
+    "exampleTranslation": "So sánh ra thì hệ thống cũ của bọn mình trông rất chậm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "While ___ is ___, ___ is ___.",
+    "phonetic": "/waɪl … ɪz … ɪz/",
+    "translation": "Trong khi ___ thì ___, ___ lại ___.",
+    "exampleSentence": "While the backend is stable, the frontend is still changing.",
+    "exampleTranslation": "Trong khi backend ổn định, frontend vẫn đang thay đổi.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's a lot easier than ___.",
+    "phonetic": "/ɪts ə ˈlɑt ˈizi ɚ ðæn/",
+    "translation": "Nó dễ hơn ___ rất nhiều.",
+    "exampleSentence": "It's a lot easier than setting up everything by hand.",
+    "exampleTranslation": "Nó dễ hơn việc cài mọi thứ bằng tay rất nhiều.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Because of ___, ___.",
+    "phonetic": "/bɪˈkɔz əv/",
+    "translation": "Vì ___, nên ___.",
+    "exampleSentence": "Because of the heavy traffic, the site was slow.",
+    "exampleTranslation": "Vì lưu lượng quá lớn, nên trang web chậm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Due to ___, ___.",
+    "phonetic": "/ˈdu tu/",
+    "translation": "Do ___, ___.",
+    "exampleSentence": "Due to a power cut, the servers shut down.",
+    "exampleTranslation": "Do mất điện, các máy chủ đã tắt.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "This is caused by ___.",
+    "phonetic": "/ðɪs ɪz ˈkɔzd baɪ/",
+    "translation": "Việc này do ___ gây ra.",
+    "exampleSentence": "This is caused by a missing configuration value.",
+    "exampleTranslation": "Việc này do thiếu một giá trị cấu hình gây ra.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "As a result of ___, ___.",
+    "phonetic": "/æz ə rɪˈzʌlt əv/",
+    "translation": "Kết quả của ___ là ___.",
+    "exampleSentence": "As a result of the change, load time dropped by half.",
+    "exampleTranslation": "Kết quả của thay đổi này là thời gian tải giảm một nửa.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That's why ___.",
+    "phonetic": "/ðæts ˈwaɪ/",
+    "translation": "Đó là lý do ___.",
+    "exampleSentence": "That's why we recommend using a strong password.",
+    "exampleTranslation": "Đó là lý do bọn mình khuyên dùng mật khẩu mạnh.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "This leads to ___.",
+    "phonetic": "/ðɪs ˈlidz tu/",
+    "translation": "Việc này dẫn tới ___.",
+    "exampleSentence": "This leads to slower response times for all users.",
+    "exampleTranslation": "Việc này dẫn tới thời gian phản hồi chậm hơn với mọi người dùng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It results in ___.",
+    "phonetic": "/ɪt rɪˈzʌlts ɪn/",
+    "translation": "Nó gây ra kết quả là ___.",
+    "exampleSentence": "It results in duplicate records in the database.",
+    "exampleTranslation": "Nó gây ra kết quả là các bản ghi trùng trong cơ sở dữ liệu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Therefore, ___.",
+    "phonetic": "/ˈðɛrˌfɔr/",
+    "translation": "Do đó, ___.",
+    "exampleSentence": "Therefore, we need to change the design.",
+    "exampleTranslation": "Do đó, bọn mình cần thay đổi thiết kế.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "So ___.",
+    "phonetic": "/ˈsoʊ/",
+    "translation": "Nên ___.",
+    "exampleSentence": "So we decided to delay the launch.",
+    "exampleTranslation": "Nên bọn mình quyết định hoãn ngày ra mắt.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Consequently, ___.",
+    "phonetic": "/ˈkɑnsəˌkwɛntli/",
+    "translation": "Vì vậy, ___.",
+    "exampleSentence": "Consequently, several customers cancelled their plans.",
+    "exampleTranslation": "Vì vậy, một số khách hàng đã huỷ gói của họ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The reason for this is ___.",
+    "phonetic": "/ðə ˈrizən fɔr ðɪs ɪz/",
+    "translation": "Lý do của việc này là ___.",
+    "exampleSentence": "The reason for this is that the database was never optimized.",
+    "exampleTranslation": "Lý do của việc này là cơ sở dữ liệu chưa bao giờ được tối ưu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Thanks to ___, ___.",
+    "phonetic": "/ˈθæŋks tu/",
+    "translation": "Nhờ có ___, ___.",
+    "exampleSentence": "Thanks to the new cache, pages load much faster.",
+    "exampleTranslation": "Nhờ có bộ nhớ đệm mới, các trang tải nhanh hơn nhiều.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "This has a big impact on ___.",
+    "phonetic": "/ðɪs ˈhæz ə ˈbɪɡ ˈɪmpækt ɑn/",
+    "translation": "Việc này tác động lớn tới ___.",
+    "exampleSentence": "This has a big impact on the cost of running the system.",
+    "exampleTranslation": "Việc này tác động lớn tới chi phí vận hành hệ thống.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's the main reason why ___.",
+    "phonetic": "/ɪts ðə ˈmeɪn ˈrizən ˈwaɪ/",
+    "translation": "Đó là lý do chính vì sao ___.",
+    "exampleSentence": "It's the main reason why the team prefers working remotely.",
+    "exampleTranslation": "Đó là lý do chính vì sao cả nhóm thích làm việc từ xa.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "This is the cause of ___.",
+    "phonetic": "/ðɪs ɪz ðə ˈkɔz əv/",
+    "translation": "Đây là nguyên nhân của ___.",
+    "exampleSentence": "This is the cause of most of our night-time alerts.",
+    "exampleTranslation": "Đây là nguyên nhân của phần lớn cảnh báo ban đêm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The side effect is ___.",
+    "phonetic": "/ðə ˈsaɪd ɪˈfɛkt ɪz/",
+    "translation": "Tác dụng phụ là ___.",
+    "exampleSentence": "The side effect is a slightly slower start-up time.",
+    "exampleTranslation": "Tác dụng phụ là thời gian khởi động chậm hơn một chút.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The knock-on effect is ___.",
+    "phonetic": "/ðə ˈnɑk ɑn ɪˈfɛkt ɪz/",
+    "translation": "Hệ quả dây chuyền là ___.",
+    "exampleSentence": "The knock-on effect is that every team has to retest.",
+    "exampleTranslation": "Hệ quả dây chuyền là mọi nhóm đều phải test lại.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "As a consequence, ___.",
+    "phonetic": "/æz ə ˈkɑnsəˌkwɛns/",
+    "translation": "Hệ quả là ___.",
+    "exampleSentence": "As a consequence, support tickets doubled in a week.",
+    "exampleTranslation": "Hệ quả là số ticket hỗ trợ tăng gấp đôi trong một tuần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It resulted from ___.",
+    "phonetic": "/ɪt rɪˈzʌltɪd frʌm/",
+    "translation": "Nó bắt nguồn từ ___.",
+    "exampleSentence": "It resulted from a rushed release with little testing.",
+    "exampleTranslation": "Nó bắt nguồn từ một đợt phát hành vội vàng và ít test.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That explains why ___.",
+    "phonetic": "/ðæt ɪkˈspleɪnz ˈwaɪ/",
+    "translation": "Điều đó giải thích vì sao ___.",
+    "exampleSentence": "That explains why only mobile users were affected.",
+    "exampleTranslation": "Điều đó giải thích vì sao chỉ người dùng di động bị ảnh hưởng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I think it'll ___.",
+    "phonetic": "/aɪ ˈθɪŋk ˈɪtl̩/",
+    "translation": "Mình nghĩ nó sẽ ___.",
+    "exampleSentence": "I think it'll take about two weeks to finish.",
+    "exampleTranslation": "Mình nghĩ nó sẽ mất khoảng hai tuần để xong.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I expect ___.",
+    "phonetic": "/aɪ ɪkˈspɛkt/",
+    "translation": "Mình dự kiến ___.",
+    "exampleSentence": "I expect traffic to double after the campaign.",
+    "exampleTranslation": "Mình dự kiến lưu lượng tăng gấp đôi sau chiến dịch.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's likely that ___.",
+    "phonetic": "/ɪts ˈlaɪkli ðæt/",
+    "translation": "Nhiều khả năng là ___.",
+    "exampleSentence": "It's likely that we'll need more storage next year.",
+    "exampleTranslation": "Nhiều khả năng là sang năm bọn mình cần thêm dung lượng lưu trữ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's unlikely that ___.",
+    "phonetic": "/ɪts ʌnˈlaɪkli ðæt/",
+    "translation": "Khó có khả năng ___.",
+    "exampleSentence": "It's unlikely that the vendor will fix it this month.",
+    "exampleTranslation": "Khó có khả năng nhà cung cấp sẽ sửa nó trong tháng này.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm going to ___.",
+    "phonetic": "/aɪm ˈɡoʊɪŋ tu/",
+    "translation": "Mình sắp ___.",
+    "exampleSentence": "I'm going to talk to the client about the delay.",
+    "exampleTranslation": "Mình sắp nói chuyện với khách hàng về sự chậm trễ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "We're going to ___ next ___.",
+    "phonetic": "/wɪr ˈɡoʊɪŋ tu … ˈnɛkst/",
+    "translation": "Bọn mình sẽ ___ vào ___ tới.",
+    "exampleSentence": "We're going to launch the new app next month.",
+    "exampleTranslation": "Bọn mình sẽ ra mắt ứng dụng mới vào tháng tới.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "We plan to ___.",
+    "phonetic": "/wi ˈplæn tu/",
+    "translation": "Bọn mình có kế hoạch ___.",
+    "exampleSentence": "We plan to move everything to the cloud by June.",
+    "exampleTranslation": "Bọn mình có kế hoạch chuyển mọi thứ lên đám mây trước tháng Sáu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm planning on ___.",
+    "phonetic": "/aɪm ˈplænɪŋ ɑn/",
+    "translation": "Mình đang dự tính ___.",
+    "exampleSentence": "I'm planning on taking two weeks off in August.",
+    "exampleTranslation": "Mình đang dự tính nghỉ hai tuần vào tháng Tám.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "By the end of the year, ___.",
+    "phonetic": "/baɪ ði ˈɛnd əv ðə ˈjɪr/",
+    "translation": "Đến cuối năm, ___.",
+    "exampleSentence": "By the end of the year, we want to have a hundred thousand users.",
+    "exampleTranslation": "Đến cuối năm, bọn mình muốn có một trăm nghìn người dùng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In the next few weeks, ___.",
+    "phonetic": "/ɪn ðə ˈnɛkst ə ˈfju ˈwiks/",
+    "translation": "Trong vài tuần tới, ___.",
+    "exampleSentence": "In the next few weeks, we'll publish the new documentation.",
+    "exampleTranslation": "Trong vài tuần tới, bọn mình sẽ công bố tài liệu mới.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In the long run, ___.",
+    "phonetic": "/ɪn ðə ˈlɔŋ ˈrʌn/",
+    "translation": "Về lâu dài, ___.",
+    "exampleSentence": "In the long run, automation will save us a lot of time.",
+    "exampleTranslation": "Về lâu dài, tự động hoá sẽ giúp bọn mình tiết kiệm rất nhiều thời gian.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Sooner or later, ___.",
+    "phonetic": "/ˈsunɚ ɔr ˈleɪtɚ/",
+    "translation": "Sớm hay muộn, ___.",
+    "exampleSentence": "Sooner or later, we'll have to replace this old module.",
+    "exampleTranslation": "Sớm hay muộn, bọn mình cũng phải thay module cũ này.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I doubt that ___.",
+    "phonetic": "/aɪ ˈdaʊt ðæt/",
+    "translation": "Mình nghi ngờ rằng ___.",
+    "exampleSentence": "I doubt that we can finish this before the holidays.",
+    "exampleTranslation": "Mình nghi ngờ rằng bọn mình có thể xong việc này trước kỳ nghỉ lễ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "There's a good possibility that ___.",
+    "phonetic": "/ðɛrz ə ˈɡʊd ˌpɑsəˈbɪləti ðæt/",
+    "translation": "Có khả năng khá cao là ___.",
+    "exampleSentence": "There's a good possibility that the release will slip by a week.",
+    "exampleTranslation": "Có khả năng khá cao là đợt phát hành sẽ trễ một tuần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It will probably take ___.",
+    "phonetic": "/ɪt wɪl ˈprɑbəbli ˈteɪk/",
+    "translation": "Nó có lẽ sẽ mất ___.",
+    "exampleSentence": "It will probably take three months to build properly.",
+    "exampleTranslation": "Nó có lẽ sẽ mất ba tháng để xây cho đàng hoàng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm hoping to ___.",
+    "phonetic": "/aɪm ˈhoʊpɪŋ tu/",
+    "translation": "Mình đang hy vọng ___.",
+    "exampleSentence": "I'm hoping to finish the migration before the weekend.",
+    "exampleTranslation": "Mình đang hy vọng xong việc di chuyển dữ liệu trước cuối tuần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I intend to ___.",
+    "phonetic": "/aɪ ɪnˈtɛnd tu/",
+    "translation": "Mình có ý định ___.",
+    "exampleSentence": "I intend to apply for the lead position next year.",
+    "exampleTranslation": "Mình có ý định ứng tuyển vị trí trưởng nhóm vào năm sau.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "We aim to ___.",
+    "phonetic": "/wi ˈeɪm tu/",
+    "translation": "Bọn mình đặt mục tiêu ___.",
+    "exampleSentence": "We aim to reply to every ticket within four hours.",
+    "exampleTranslation": "Bọn mình đặt mục tiêu trả lời mọi ticket trong vòng bốn tiếng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The forecast shows ___.",
+    "phonetic": "/ðə ˈfɔrˌkæst ˈʃoʊz/",
+    "translation": "Dự báo cho thấy ___.",
+    "exampleSentence": "The forecast shows steady growth over the next year.",
+    "exampleTranslation": "Dự báo cho thấy sự tăng trưởng đều trong năm tới.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "We should know more by ___.",
+    "phonetic": "/wi ʃʊd ˈnoʊ ˈmɔr baɪ/",
+    "translation": "Bọn mình sẽ biết rõ hơn trước ___.",
+    "exampleSentence": "We should know more by Friday after the investigation.",
+    "exampleTranslation": "Bọn mình sẽ biết rõ hơn trước thứ Sáu sau khi điều tra.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In my view, ___.",
+    "phonetic": "/ɪn maɪ ˈvju/",
+    "translation": "Theo quan điểm của mình, ___.",
+    "exampleSentence": "In my view, simple solutions work best.",
+    "exampleTranslation": "Theo quan điểm của mình, giải pháp đơn giản là hiệu quả nhất.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "The way I see it, ___.",
+    "phonetic": "/ðə ˈweɪ aɪ ˈsi ɪt/",
+    "translation": "Theo cách mình nhìn, ___.",
+    "exampleSentence": "The way I see it, we have two realistic options.",
+    "exampleTranslation": "Theo cách mình nhìn, bọn mình có hai phương án thực tế.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I feel strongly that ___.",
+    "phonetic": "/aɪ ˈfil ˈstrɔŋli ðæt/",
+    "translation": "Mình rất tin rằng ___.",
+    "exampleSentence": "I feel strongly that we should write tests for every new feature.",
+    "exampleTranslation": "Mình rất tin rằng bọn mình nên viết test cho mỗi tính năng mới.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "My main reason is ___.",
+    "phonetic": "/maɪ ˈmeɪn ˈrizən ɪz/",
+    "translation": "Lý do chính của mình là ___.",
+    "exampleSentence": "My main reason is that it reduces the risk.",
+    "exampleTranslation": "Lý do chính của mình là nó giảm rủi ro.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "One reason is ___.",
+    "phonetic": "/ˈwʌn ˈrizən ɪz/",
+    "translation": "Một lý do là ___.",
+    "exampleSentence": "One reason is that the library is no longer maintained.",
+    "exampleTranslation": "Một lý do là thư viện này không còn được bảo trì.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Another reason is ___.",
+    "phonetic": "/əˈnʌðɚ ˈrizən ɪz/",
+    "translation": "Một lý do khác là ___.",
+    "exampleSentence": "Another reason is the cost of switching later.",
+    "exampleTranslation": "Một lý do khác là chi phí chuyển đổi về sau.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That's because ___.",
+    "phonetic": "/ðæts bɪˈkɔz/",
+    "translation": "Đó là vì ___.",
+    "exampleSentence": "That's because the users asked for it many times.",
+    "exampleTranslation": "Đó là vì người dùng đã yêu cầu nó nhiều lần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm in favor of ___.",
+    "phonetic": "/aɪm ɪn ˈfeɪvɚ əv/",
+    "translation": "Mình ủng hộ ___.",
+    "exampleSentence": "I'm in favor of releasing small changes more often.",
+    "exampleTranslation": "Mình ủng hộ việc phát hành các thay đổi nhỏ thường xuyên hơn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm against ___.",
+    "phonetic": "/aɪm əˈɡɛnst/",
+    "translation": "Mình phản đối ___.",
+    "exampleSentence": "I'm against adding more meetings to the week.",
+    "exampleTranslation": "Mình phản đối việc thêm họp trong tuần.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm convinced that ___.",
+    "phonetic": "/aɪm kənˈvɪnst ðæt/",
+    "translation": "Mình tin chắc rằng ___.",
+    "exampleSentence": "I'm convinced that the new design will increase sales.",
+    "exampleTranslation": "Mình tin chắc rằng thiết kế mới sẽ tăng doanh số.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I honestly think ___.",
+    "phonetic": "/aɪ ˈɑnəstli ˈθɪŋk/",
+    "translation": "Thật lòng mình nghĩ ___.",
+    "exampleSentence": "I honestly think we're moving too fast.",
+    "exampleTranslation": "Thật lòng mình nghĩ bọn mình đang đi quá nhanh.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "From my experience, ___.",
+    "phonetic": "/frʌm maɪ ɪkˈspɪriəns/",
+    "translation": "Từ kinh nghiệm của mình, ___.",
+    "exampleSentence": "From my experience, rewrites take twice as long as planned.",
+    "exampleTranslation": "Từ kinh nghiệm của mình, việc viết lại luôn tốn gấp đôi thời gian dự kiến.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "If you ask me, ___.",
+    "phonetic": "/ɪf ju ˈæsk mi/",
+    "translation": "Nếu hỏi mình thì ___.",
+    "exampleSentence": "If you ask me, we should fix the basics first.",
+    "exampleTranslation": "Nếu hỏi mình thì bọn mình nên sửa phần cơ bản trước.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "What I like about ___ is ___.",
+    "phonetic": "/ˈwʌt aɪ ˈlaɪk əˈbaʊt … ɪz/",
+    "translation": "Điều mình thích ở ___ là ___.",
+    "exampleSentence": "What I like about this framework is how simple it is.",
+    "exampleTranslation": "Điều mình thích ở framework này là nó rất đơn giản.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "What I don't like about ___ is ___.",
+    "phonetic": "/ˈwʌt aɪ ˈdoʊnt ˈlaɪk əˈbaʊt … ɪz/",
+    "translation": "Điều mình không thích ở ___ là ___.",
+    "exampleSentence": "What I don't like about this tool is the slow search.",
+    "exampleTranslation": "Điều mình không thích ở công cụ này là tìm kiếm chậm.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'd argue that ___.",
+    "phonetic": "/aɪd ˈɑrɡju ðæt/",
+    "translation": "Mình cho rằng ___.",
+    "exampleSentence": "I'd argue that quality matters more than speed here.",
+    "exampleTranslation": "Mình cho rằng ở đây chất lượng quan trọng hơn tốc độ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm a big fan of ___.",
+    "phonetic": "/aɪm ə ˈbɪɡ ˈfæn əv/",
+    "translation": "Mình rất thích ___.",
+    "exampleSentence": "I'm a big fan of writing short design documents.",
+    "exampleTranslation": "Mình rất thích viết các tài liệu thiết kế ngắn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I'm not a big fan of ___.",
+    "phonetic": "/aɪm ˈnɑt ə ˈbɪɡ ˈfæn əv/",
+    "translation": "Mình không thích lắm ___.",
+    "exampleSentence": "I'm not a big fan of deploying late on Fridays.",
+    "exampleTranslation": "Mình không thích lắm việc triển khai muộn vào chiều thứ Sáu.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Personally, I'd ___.",
+    "phonetic": "/ˈpɝsənəli aɪd/",
+    "translation": "Cá nhân mình thì sẽ ___.",
+    "exampleSentence": "Personally, I'd keep the old version a bit longer.",
+    "exampleTranslation": "Cá nhân mình thì sẽ giữ phiên bản cũ thêm một thời gian.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "To me, ___.",
+    "phonetic": "/tə ˈmi/",
+    "translation": "Với mình, ___.",
+    "exampleSentence": "To me, clear communication is more important than clever code.",
+    "exampleTranslation": "Với mình, giao tiếp rõ ràng quan trọng hơn code thông minh.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Although ___, ___.",
+    "phonetic": "/ɔlˈðoʊ/",
+    "translation": "Mặc dù ___, ___.",
+    "exampleSentence": "Although the design is simple, it works very well.",
+    "exampleTranslation": "Mặc dù thiết kế đơn giản, nó chạy rất tốt.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Even though ___, ___.",
+    "phonetic": "/ˈivən ðoʊ/",
+    "translation": "Dù cho ___, ___.",
+    "exampleSentence": "Even though we tested it, a bug still got through.",
+    "exampleTranslation": "Dù bọn mình đã test, một lỗi vẫn lọt qua.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Despite ___, ___.",
+    "phonetic": "/dɪˈspaɪt/",
+    "translation": "Bất chấp ___, ___.",
+    "exampleSentence": "Despite the short deadline, the team delivered on time.",
+    "exampleTranslation": "Bất chấp hạn chót ngắn, cả nhóm vẫn giao đúng hạn.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "In spite of ___, ___.",
+    "phonetic": "/ɪn ˈspaɪt əv/",
+    "translation": "Mặc cho ___, ___.",
+    "exampleSentence": "In spite of the problems, the launch was a success.",
+    "exampleTranslation": "Mặc cho các vấn đề, đợt ra mắt đã thành công.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "However, ___.",
+    "phonetic": "/haʊˈɛvɚ/",
+    "translation": "Tuy nhiên, ___.",
+    "exampleSentence": "However, we still need to check the security side.",
+    "exampleTranslation": "Tuy nhiên, bọn mình vẫn cần kiểm tra phần bảo mật.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Nevertheless, ___.",
+    "phonetic": "/ˌnɛvɚðəˈlɛs/",
+    "translation": "Tuy vậy, ___.",
+    "exampleSentence": "Nevertheless, I think we should try it.",
+    "exampleTranslation": "Tuy vậy, mình nghĩ bọn mình nên thử.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That said, ___.",
+    "phonetic": "/ðæt ˈsɛd/",
+    "translation": "Dù vậy, ___.",
+    "exampleSentence": "That said, I understand why they chose this option.",
+    "exampleTranslation": "Dù vậy, mình hiểu vì sao họ chọn phương án này.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Having said that, ___.",
+    "phonetic": "/ˈhævɪŋ ˈsɛd ðæt/",
+    "translation": "Nói vậy rồi, ___.",
+    "exampleSentence": "Having said that, I'm still not fully convinced.",
+    "exampleTranslation": "Nói vậy rồi, mình vẫn chưa hoàn toàn bị thuyết phục.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "It's true that ___, but ___.",
+    "phonetic": "/ɪts ˈtru ðæt … bʌt/",
+    "translation": "Đúng là ___, nhưng ___.",
+    "exampleSentence": "It's true that it's cheaper, but it's also much slower.",
+    "exampleTranslation": "Đúng là nó rẻ hơn, nhưng nó cũng chậm hơn nhiều.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I admit that ___, but ___.",
+    "phonetic": "/aɪ ædˈmɪt ðæt … bʌt/",
+    "translation": "Mình thừa nhận ___, nhưng ___.",
+    "exampleSentence": "I admit that I made a mistake, but we can fix it quickly.",
+    "exampleTranslation": "Mình thừa nhận mình đã sai, nhưng bọn mình có thể sửa nhanh.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "You have a point, but ___.",
+    "phonetic": "/ju ˈhæv ə ˈpɔɪnt bʌt/",
+    "translation": "Bạn nói có lý, nhưng ___.",
+    "exampleSentence": "You have a point, but we don't have enough time.",
+    "exampleTranslation": "Bạn nói có lý, nhưng bọn mình không đủ thời gian.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Fair enough, but ___.",
+    "phonetic": "/ˈfɛr ɪˈnʌf bʌt/",
+    "translation": "Cũng được, nhưng ___.",
+    "exampleSentence": "Fair enough, but we should still write it down.",
+    "exampleTranslation": "Cũng được, nhưng bọn mình vẫn nên ghi lại.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "I agree to some extent, but ___.",
+    "phonetic": "/aɪ əˈɡri tə sʌm ɪkˈstɛnt bʌt/",
+    "translation": "Mình đồng ý ở mức nào đó, nhưng ___.",
+    "exampleSentence": "I agree to some extent, but the risks are still high.",
+    "exampleTranslation": "Mình đồng ý ở mức nào đó, nhưng rủi ro vẫn cao.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Still, ___.",
+    "phonetic": "/ˈstɪl/",
+    "translation": "Dù sao đi nữa, ___.",
+    "exampleSentence": "Still, it's better than doing nothing.",
+    "exampleTranslation": "Dù sao đi nữa, vẫn tốt hơn là không làm gì.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Even so, ___.",
+    "phonetic": "/ˈivən ˈsoʊ/",
+    "translation": "Dù vậy đi nữa, ___.",
+    "exampleSentence": "Even so, we should prepare a backup plan.",
+    "exampleTranslation": "Dù vậy đi nữa, bọn mình vẫn nên chuẩn bị một phương án dự phòng.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "On the plus side, ___.",
+    "phonetic": "/ɑn ðə ˈplʌs ˈsaɪd/",
+    "translation": "Về mặt tích cực, ___.",
+    "exampleSentence": "On the plus side, the new tool is much easier to learn.",
+    "exampleTranslation": "Về mặt tích cực, công cụ mới dễ học hơn nhiều.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "On the downside, ___.",
+    "phonetic": "/ɑn ðə ˈdaʊnˌsaɪd/",
+    "translation": "Về mặt tiêu cực, ___.",
+    "exampleSentence": "On the downside, it needs a lot of memory.",
+    "exampleTranslation": "Về mặt tiêu cực, nó cần rất nhiều bộ nhớ.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "Admittedly, ___.",
+    "phonetic": "/ædˈmɪtɪdli/",
+    "translation": "Phải thừa nhận rằng, ___.",
+    "exampleSentence": "Admittedly, the first version was far from perfect.",
+    "exampleTranslation": "Phải thừa nhận rằng, phiên bản đầu còn xa mới hoàn hảo.",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "That's all well and good, but ___.",
+    "phonetic": "/ðæts ˈɔl ˈwɛl ən ˈɡʊd bʌt/",
+    "translation": "Nghe thì tốt đấy, nhưng ___.",
+    "exampleSentence": "That's all well and good, but who will pay for it?",
+    "exampleTranslation": "Nghe thì tốt đấy, nhưng ai sẽ trả tiền cho nó?",
+    "pos": "sentence frame"
+  },
+  {
+    "word": "To be fair, ___.",
+    "phonetic": "/tə bi ˈfɛr/",
+    "translation": "Công bằng mà nói, ___.",
+    "exampleSentence": "To be fair, they had very little time to prepare.",
+    "exampleTranslation": "Công bằng mà nói, họ có rất ít thời gian để chuẩn bị.",
+    "pos": "sentence frame"
+  }
+]

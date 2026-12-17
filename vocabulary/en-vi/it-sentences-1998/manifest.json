@@ -1,0 +1,68 @@
+{
+  "id": "it-sentences-1998",
+  "type": "vocabulary",
+  "title": "1998 IT workplace sentence frames",
+  "description": "1998 sentences and sentence frames for software work, with Vietnamese meanings and examples: stand-ups, meetings, code review, incidents, Slack and email, demos, clients, careers and phone calls.",
+  "category": "it-sentences",
+  "level": "mixed",
+  "order": 15,
+  "sourceLang": "en",
+  "targetLang": "vi",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "source": "Written by the Alavo team. Sentences and frames chosen by hand for software work; translations and examples are original. A blank (___) marks the part you fill in.",
+  "relatedPacks": [
+    {
+      "type": "vocabulary",
+      "id": "it-vocabulary-1980"
+    }
+  ],
+  "wordCount": 1998,
+  "files": [
+    {
+      "path": "words-001.json",
+      "count": 240,
+      "sha256": "7cfd06c096765aa490ac808b56b52969662d1b29918e487a6d7db111c35e4e53"
+    },
+    {
+      "path": "words-002.json",
+      "count": 240,
+      "sha256": "a3a00c3038f5157ae8e597845c5bf7b00fdff15ebcffd6bfdd03e48f2dd13917"
+    },
+    {
+      "path": "words-003.json",
+      "count": 240,
+      "sha256": "b1cf1f54fac92d905bce54977eb16a194fc5ec8120474d23e54ec7a122de9ed9"
+    },
+    {
+      "path": "words-004.json",
+      "count": 160,
+      "sha256": "39e32e2a191557721dc4f9a7323cf145423ac5157b5ef34bddb34d8151d8896f"
+    },
+    {
+      "path": "words-005.json",
+      "count": 240,
+      "sha256": "2afef82922182d12e72db98605df27ef92942bb94eba3beed1e04c9d0713d9d3"
+    },
+    {
+      "path": "words-006.json",
+      "count": 239,
+      "sha256": "44df1660aa0a2cd52b1e76458f0619b44255276a3785cf6064d218aaffe1f808"
+    },
+    {
+      "path": "words-007.json",
+      "count": 240,
+      "sha256": "88558f30f95f48b7b03250bbfae8096d380a970ce330d31bd8b503626ae1b9a6"
+    },
+    {
+      "path": "words-008.json",
+      "count": 160,
+      "sha256": "40551145200b5aab14a3e0ca8b86bb5ab7618ecb5b7d2cd650486869d38f9a56"
+    },
+    {
+      "path": "words-009.json",
+      "count": 239,
+      "sha256": "be92bcf8b06b7ff017153564cef47664600b949e6b1efc7e011343e87ead328a"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "frequent-words-10001",
+  "type": "vocabulary",
+  "title": "10001 frequent English words",
+  "description": "10001 English words in order of frequency, from the most common to the 10th thousand, with IPA, Vietnamese meanings and one example each. Common extra senses are listed under the main entry.",
+  "category": "frequent-words",
+  "level": "mixed",
+  "order": 16,
+  "sourceLang": "en",
+  "targetLang": "vi",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "source": "Headwords selected by frequency from Paul Nation's BNC/COCA 1st to 10th 1000 lists (selection only). IPA generated from CMUdict. Vietnamese meanings and examples are original.",
+  "wordCount": 10001,
+  "files": [
+    {
+      "path": "words-001.json",
+      "count": 1000,
+      "sha256": "28f68c87f96414a788c064caedbceb35807c4c5ae4ee58eafc63ef74fe2d1129"
+    },
+    {
+      "path": "words-002.json",
+      "count": 1000,
+      "sha256": "8e9c6292ed19f37f7c6c7bfbd62cb22542139ac5eb722f156b324a307e732dda"
+    },
+    {
+      "path": "words-003.json",
+      "count": 1000,
+      "sha256": "1120375e9423bdf9aed1172293f329d307eeb48d5924b00b2bb47f94d009d940"
+    },
+    {
+      "path": "words-004.json",
+      "count": 1000,
+      "sha256": "a4dbd5619c7f73d88c9c62783a208fe20a2846cfb67e84684396d72b54be2d93"
+    },
+    {
+      "path": "words-005.json",
+      "count": 1000,
+      "sha256": "f4ee99b2deac03e2a2fcfadc65d132df44f870a302e71b54e0d4fccab46e9e1f"
+    },
+    {
+      "path": "words-006.json",
+      "count": 1001,
+      "sha256": "8c852725e74e1ae5f99a97de82efa3b74aa9eecf9316228645585adfd9b4851c"
+    },
+    {
+      "path": "words-007.json",
+      "count": 1000,
+      "sha256": "cc9e5bf284dca300fe1786a188178ea9d5b1867a104333f3f2a79a999333e7a6"
+    },
+    {
+      "path": "words-008.json",
+      "count": 1000,
+      "sha256": "6d12f020a134ec4f8948694dfc30d10856e76fed2f0d4cbbf1b2f5475420367d"
+    },
+    {
+      "path": "words-009.json",
+      "count": 1000,
+      "sha256": "91f43e9dd367e815da038507a014c8045f0bb23c726939a2c7f87c390546f362"
+    },
+    {
+      "path": "words-010.json",
+      "count": 1000,
+      "sha256": "f2514c88494b5f38f48f559bef43003fa279946825a9cac1cbeef42e1d24bca0"
+    }
+  ]
+}

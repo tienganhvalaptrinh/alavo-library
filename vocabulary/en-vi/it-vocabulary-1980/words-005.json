@@ -1,0 +1,1442 @@
+[
+  {
+    "word": "rollback",
+    "phonetic": "/ˈroʊlˌbæk/",
+    "translation": "việc quay lại phiên bản trước",
+    "exampleSentence": "We triggered a rollback within two minutes of the alert.",
+    "exampleTranslation": "Bọn mình kích hoạt việc quay lại phiên bản trước trong hai phút sau cảnh báo.",
+    "pos": "noun"
+  },
+  {
+    "word": "rollout",
+    "phonetic": "/ˈroʊlˌaʊt/",
+    "translation": "đợt triển khai dần ra người dùng",
+    "exampleSentence": "The rollout to all regions will finish by Friday evening.",
+    "exampleTranslation": "Đợt triển khai ra tất cả các vùng sẽ xong trước tối thứ Sáu.",
+    "pos": "noun"
+  },
+  {
+    "word": "cutover",
+    "phonetic": "/ˈkʌtˌoʊvɚ/",
+    "translation": "thời điểm chuyển hẳn sang hệ thống mới",
+    "exampleSentence": "During the cutover, the database will be read-only for ten minutes.",
+    "exampleTranslation": "Trong lúc chuyển hẳn sang hệ thống mới, database chỉ đọc được trong mười phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "go-live",
+    "phonetic": "/ˈɡoʊˌlaɪv/",
+    "translation": "ngày chính thức chạy thật",
+    "exampleSentence": "Our go-live is scheduled for the first Monday of March.",
+    "exampleTranslation": "Ngày chính thức chạy thật của bọn mình được lên lịch vào thứ Hai đầu tiên của tháng Ba.",
+    "pos": "noun"
+  },
+  {
+    "word": "switchover",
+    "phonetic": "/ˈswɪtʃˌoʊvɚ/",
+    "translation": "việc chuyển sang máy chủ dự phòng",
+    "exampleSentence": "The switchover to the standby cluster took under thirty seconds.",
+    "exampleTranslation": "Việc chuyển sang cụm dự phòng chỉ mất chưa đến ba mươi giây.",
+    "pos": "noun"
+  },
+  {
+    "word": "backout",
+    "phonetic": "/ˈbækˌaʊt/",
+    "translation": "việc hủy thay đổi đang triển khai",
+    "exampleSentence": "Our backout was a one-line revert, so recovery was fast.",
+    "exampleTranslation": "Việc hủy thay đổi của bọn mình chỉ là một dòng revert nên khôi phục rất nhanh.",
+    "pos": "noun"
+  },
+  {
+    "word": "shutdown",
+    "phonetic": "/ˈʃʌtˌdaʊn/",
+    "translation": "việc tắt hệ thống hoàn toàn",
+    "exampleSentence": "A planned shutdown of the old servers starts at midnight.",
+    "exampleTranslation": "Việc tắt hoàn toàn các máy chủ cũ theo kế hoạch bắt đầu lúc nửa đêm.",
+    "pos": "noun"
+  },
+  {
+    "word": "startup",
+    "phonetic": "/ˈstɑrtˌʌp/",
+    "translation": "quá trình khởi động của dịch vụ",
+    "exampleSentence": "The startup of the service now takes almost a minute.",
+    "exampleTranslation": "Quá trình khởi động của dịch vụ giờ mất gần một phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "takedown",
+    "phonetic": "/ˈteɪkˌdaʊn/",
+    "translation": "việc gỡ nội dung hoặc dịch vụ xuống",
+    "exampleSentence": "We received a takedown request for the leaked file this morning.",
+    "exampleTranslation": "Sáng nay bọn mình nhận được yêu cầu gỡ tệp bị rò rỉ xuống.",
+    "pos": "noun"
+  },
+  {
+    "word": "teardown",
+    "phonetic": "/ˈtɛrˌdaʊn/",
+    "translation": "việc gỡ môi trường sau khi chạy xong",
+    "exampleSentence": "The teardown of each test environment is fully automated.",
+    "exampleTranslation": "Việc gỡ từng môi trường test hoàn toàn được tự động hóa.",
+    "pos": "noun"
+  },
+  {
+    "word": "spin-up",
+    "phonetic": "/ˈspɪnˌʌp/",
+    "translation": "việc khởi tạo nhanh môi trường mới",
+    "exampleSentence": "The spin-up of a fresh staging environment takes about five minutes.",
+    "exampleTranslation": "Việc khởi tạo một môi trường staging mới mất khoảng năm phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "ramp-up",
+    "phonetic": "/ˈræmpˌʌp/",
+    "translation": "giai đoạn tăng dần tải",
+    "exampleSentence": "The slow ramp-up let us catch the memory leak early.",
+    "exampleTranslation": "Giai đoạn tăng dần tải chậm giúp bọn mình phát hiện sớm lỗi rò rỉ bộ nhớ.",
+    "pos": "noun"
+  },
+  {
+    "word": "phase-out",
+    "phonetic": "/ˈfeɪzˌaʊt/",
+    "translation": "việc ngừng dùng dần một tính năng",
+    "exampleSentence": "The phase-out of the v1 API will take six months.",
+    "exampleTranslation": "Việc ngừng dùng dần API v1 sẽ kéo dài sáu tháng.",
+    "pos": "noun"
+  },
+  {
+    "word": "wind-down",
+    "phonetic": "/ˈwaɪnˌdaʊn/",
+    "translation": "việc thu hẹp dần một dự án",
+    "exampleSentence": "The team planned a three-month wind-down of the legacy product.",
+    "exampleTranslation": "Nhóm lên kế hoạch ba tháng thu hẹp dần sản phẩm cũ.",
+    "pos": "noun"
+  },
+  {
+    "word": "buildout",
+    "phonetic": "/ˈbɪldˌaʊt/",
+    "translation": "việc xây dựng mở rộng hạ tầng",
+    "exampleSentence": "The data center buildout finished two weeks ahead of schedule.",
+    "exampleTranslation": "Việc xây dựng mở rộng trung tâm dữ liệu xong sớm hai tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "lockdown",
+    "phonetic": "/ˈlɑkˌdaʊn/",
+    "translation": "giai đoạn cấm thay đổi trước phát hành",
+    "exampleSentence": "We're entering lockdown on Thursday, so merge your fixes today.",
+    "exampleTranslation": "Thứ Năm bọn mình bước vào giai đoạn khóa thay đổi, nên hôm nay hãy merge phần sửa của bạn.",
+    "pos": "noun"
+  },
+  {
+    "word": "cleanup",
+    "phonetic": "/ˈklinˌʌp/",
+    "translation": "việc dọn dẹp code hoặc dữ liệu cũ",
+    "exampleSentence": "This PR is mostly cleanup, so the review should be quick.",
+    "exampleTranslation": "PR này chủ yếu là việc dọn dẹp, nên review sẽ nhanh thôi.",
+    "pos": "noun"
+  },
+  {
+    "word": "rollup",
+    "phonetic": "/ˈroʊlˌʌp/",
+    "translation": "bản tổng hợp gộp nhiều thay đổi",
+    "exampleSentence": "I sent a weekly rollup of all merged changes to the team.",
+    "exampleTranslation": "Mình gửi cho nhóm bản gộp hằng tuần của mọi thay đổi đã merge.",
+    "pos": "noun"
+  },
+  {
+    "word": "rollover",
+    "phonetic": "/ˈroʊlˌoʊvɚ/",
+    "translation": "việc xoay sang tệp log mới",
+    "exampleSentence": "The log rollover happens every night at 2 a.m.",
+    "exampleTranslation": "Việc xoay tệp log diễn ra mỗi đêm lúc 2 giờ sáng.",
+    "pos": "noun"
+  },
+  {
+    "word": "run-up",
+    "phonetic": "/ˈrʌnˌʌp/",
+    "translation": "giai đoạn chuẩn bị ngay trước phát hành",
+    "exampleSentence": "In the run-up to launch, we froze all risky changes.",
+    "exampleTranslation": "Trong giai đoạn chuẩn bị ngay trước khi ra mắt, bọn mình đóng băng mọi thay đổi rủi ro.",
+    "pos": "noun"
+  },
+  {
+    "word": "setup",
+    "phonetic": "/ˈsɛtˌʌp/",
+    "translation": "việc cài đặt và cấu hình ban đầu",
+    "exampleSentence": "The local setup takes about ten minutes with the install script.",
+    "exampleTranslation": "Việc cài đặt môi trường local mất khoảng mười phút nhờ script cài đặt.",
+    "pos": "noun"
+  },
+  {
+    "word": "login",
+    "phonetic": "/ˈlɔɡˌɪn/",
+    "translation": "lần đăng nhập vào tài khoản",
+    "exampleSentence": "There were three failed logins from the same IP address.",
+    "exampleTranslation": "Có ba lần đăng nhập thất bại từ cùng một địa chỉ IP.",
+    "pos": "noun"
+  },
+  {
+    "word": "logout",
+    "phonetic": "/ˈlɔɡˌaʊt/",
+    "translation": "việc đăng xuất khỏi hệ thống",
+    "exampleSentence": "Users get an automatic logout after fifteen minutes of inactivity.",
+    "exampleTranslation": "Người dùng bị đăng xuất tự động sau mười lăm phút không hoạt động.",
+    "pos": "noun"
+  },
+  {
+    "word": "sign-in",
+    "phonetic": "/ˈsaɪnˌɪn/",
+    "translation": "màn hình đăng nhập",
+    "exampleSentence": "We added a passkey option to the sign-in last sprint.",
+    "exampleTranslation": "Sprint trước bọn mình đã thêm tùy chọn passkey vào màn hình đăng nhập.",
+    "pos": "noun"
+  },
+  {
+    "word": "sign-up",
+    "phonetic": "/ˈsaɪnˌʌp/",
+    "translation": "việc đăng ký tài khoản mới",
+    "exampleSentence": "The sign-up has too many fields, so people drop off.",
+    "exampleTranslation": "Form đăng ký có quá nhiều trường nên người dùng bỏ giữa chừng.",
+    "pos": "noun"
+  },
+  {
+    "word": "opt-in",
+    "phonetic": "/ˈɑptˌɪn/",
+    "translation": "việc chủ động đồng ý tham gia",
+    "exampleSentence": "Analytics must be an opt-in, not enabled by default.",
+    "exampleTranslation": "Analytics phải là tùy chọn chủ động đồng ý, không được bật sẵn.",
+    "pos": "noun"
+  },
+  {
+    "word": "opt-out",
+    "phonetic": "/ˈɑptˌaʊt/",
+    "translation": "việc chủ động từ chối tham gia",
+    "exampleSentence": "Users can request an opt-out from tracking in the privacy settings.",
+    "exampleTranslation": "Người dùng có thể yêu cầu từ chối theo dõi trong phần cài đặt quyền riêng tư.",
+    "pos": "noun"
+  },
+  {
+    "word": "plug-in",
+    "phonetic": "/ˈplʌɡˌɪn/",
+    "translation": "phần mở rộng gắn vào ứng dụng",
+    "exampleSentence": "I installed a plug-in that formats SQL files on save.",
+    "exampleTranslation": "Mình đã cài một phần mở rộng tự định dạng file SQL khi lưu.",
+    "pos": "noun"
+  },
+  {
+    "word": "add-on",
+    "phonetic": "/ˈædˌɑn/",
+    "translation": "tiện ích cài thêm vào trình duyệt",
+    "exampleSentence": "Please disable that add-on because it blocks our test requests.",
+    "exampleTranslation": "Hãy tắt tiện ích cài thêm đó vì nó chặn các request test của bọn mình.",
+    "pos": "noun"
+  },
+  {
+    "word": "add-in",
+    "phonetic": "/ˈædˌɪn/",
+    "translation": "phần bổ trợ cho phần mềm văn phòng",
+    "exampleSentence": "She wrote an add-in that pulls live metrics into Excel.",
+    "exampleTranslation": "Cô ấy viết một phần bổ trợ kéo số liệu trực tiếp vào Excel.",
+    "pos": "noun"
+  },
+  {
+    "word": "backup",
+    "phonetic": "/ˈbækˌʌp/",
+    "translation": "bản sao lưu dữ liệu",
+    "exampleSentence": "The nightly backup failed because the disk was full.",
+    "exampleTranslation": "Bản sao lưu hằng đêm thất bại vì ổ đĩa đã đầy.",
+    "pos": "noun"
+  },
+  {
+    "word": "download",
+    "phonetic": "/ˈdaʊnˌloʊd/",
+    "translation": "lượt tải tệp về máy",
+    "exampleSentence": "The download stalls at ninety percent on slow connections.",
+    "exampleTranslation": "Lượt tải về bị đứng ở 90 phần trăm khi mạng chậm.",
+    "pos": "noun"
+  },
+  {
+    "word": "upload",
+    "phonetic": "/ˈʌpˌloʊd/",
+    "translation": "lượt tải tệp lên máy chủ",
+    "exampleSentence": "An upload over fifty megabytes is rejected by the gateway.",
+    "exampleTranslation": "Một lượt tải lên trên 50 megabyte sẽ bị gateway từ chối.",
+    "pos": "noun"
+  },
+  {
+    "word": "pop-up",
+    "phonetic": "/ˈpɑpˌʌp/",
+    "translation": "cửa sổ nhỏ tự bật lên",
+    "exampleSentence": "A pop-up asks users to accept cookies on every page.",
+    "exampleTranslation": "Một cửa sổ bật lên yêu cầu người dùng chấp nhận cookie ở mỗi trang.",
+    "pos": "noun"
+  },
+  {
+    "word": "dropdown",
+    "phonetic": "/ˈdrɑpˌdaʊn/",
+    "translation": "menu xổ xuống để chọn giá trị",
+    "exampleSentence": "The dropdown shows only the first fifty countries.",
+    "exampleTranslation": "Menu xổ xuống chỉ hiện năm mươi quốc gia đầu tiên.",
+    "pos": "noun"
+  },
+  {
+    "word": "check-in",
+    "phonetic": "/ˈtʃɛkˌɪn/",
+    "translation": "lần nộp code vào kho mã nguồn",
+    "exampleSentence": "Each check-in triggers a build on the shared server.",
+    "exampleTranslation": "Mỗi lần nộp code đều kích hoạt một bản build trên server dùng chung.",
+    "pos": "noun"
+  },
+  {
+    "word": "checkout",
+    "phonetic": "/ˈtʃɛkˌaʊt/",
+    "translation": "bước thanh toán khi mua hàng",
+    "exampleSentence": "The checkout crashes when the cart contains a coupon.",
+    "exampleTranslation": "Bước thanh toán bị crash khi giỏ hàng có mã giảm giá.",
+    "pos": "noun"
+  },
+  {
+    "word": "bootup",
+    "phonetic": "/ˈbutˌʌp/",
+    "translation": "quá trình bật máy",
+    "exampleSentence": "After the update, the laptop's bootup takes over three minutes.",
+    "exampleTranslation": "Sau bản cập nhật, quá trình bật laptop mất hơn ba phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "lockout",
+    "phonetic": "/ˈlɑkˌaʊt/",
+    "translation": "việc khóa tài khoản sau nhiều lần sai",
+    "exampleSentence": "A lockout happens after five wrong password attempts.",
+    "exampleTranslation": "Tài khoản sẽ bị khóa sau năm lần nhập sai mật khẩu.",
+    "pos": "noun"
+  },
+  {
+    "word": "logon",
+    "phonetic": "/ˈlɔɡˌɑn/",
+    "translation": "việc đăng nhập vào miền Windows",
+    "exampleSentence": "The logon to the corporate domain fails from home without VPN.",
+    "exampleTranslation": "Việc đăng nhập vào miền công ty thất bại khi ở nhà mà không bật VPN.",
+    "pos": "noun"
+  },
+  {
+    "word": "workaround",
+    "phonetic": "/ˈwɜrkəˌraʊnd/",
+    "translation": "cách xử lý tạm thời",
+    "exampleSentence": "Until we ship the fix, there's a simple workaround.",
+    "exampleTranslation": "Cho đến khi phát hành bản sửa, có một cách xử lý tạm thời đơn giản.",
+    "pos": "noun"
+  },
+  {
+    "word": "fallback",
+    "phonetic": "/ˈfɔlˌbæk/",
+    "translation": "phương án dự phòng khi cái chính hỏng",
+    "exampleSentence": "The app uses a local cache as a fallback when the API is down.",
+    "exampleTranslation": "Ứng dụng dùng cache cục bộ làm phương án dự phòng khi API ngừng hoạt động.",
+    "pos": "noun"
+  },
+  {
+    "word": "failover",
+    "phonetic": "/ˈfeɪlˌoʊvɚ/",
+    "translation": "việc tự chuyển sang bản dự phòng",
+    "exampleSentence": "The automatic failover kicked in after the primary node crashed.",
+    "exampleTranslation": "Cơ chế tự chuyển sang bản dự phòng đã chạy sau khi node chính sập.",
+    "pos": "noun"
+  },
+  {
+    "word": "breakdown",
+    "phonetic": "/ˈbreɪkˌdaʊn/",
+    "translation": "sự hỏng hoàn toàn của hệ thống",
+    "exampleSentence": "We had a complete breakdown of the deployment pipeline last night.",
+    "exampleTranslation": "Đêm qua toàn bộ pipeline triển khai của bọn mình bị hỏng hoàn toàn.",
+    "pos": "noun"
+  },
+  {
+    "word": "setback",
+    "phonetic": "/ˈsɛtˌbæk/",
+    "translation": "trở ngại làm chậm tiến độ",
+    "exampleSentence": "The failed migration was a big setback for the project.",
+    "exampleTranslation": "Lần migrate thất bại là một trở ngại lớn đối với dự án.",
+    "pos": "noun"
+  },
+  {
+    "word": "fallout",
+    "phonetic": "/ˈfɔlˌaʊt/",
+    "translation": "hậu quả kéo theo sau sự cố",
+    "exampleSentence": "The fallout from the data leak lasted for months.",
+    "exampleTranslation": "Hậu quả kéo theo từ vụ rò rỉ dữ liệu kéo dài nhiều tháng.",
+    "pos": "noun"
+  },
+  {
+    "word": "mix-up",
+    "phonetic": "/ˈmɪksˌʌp/",
+    "translation": "sự nhầm lẫn giữa hai thứ",
+    "exampleSentence": "There was a mix-up between the staging and production keys.",
+    "exampleTranslation": "Đã có sự nhầm lẫn giữa khóa staging và khóa production.",
+    "pos": "noun"
+  },
+  {
+    "word": "slip-up",
+    "phonetic": "/ˈslɪpˌʌp/",
+    "translation": "lỗi nhỏ do sơ suất",
+    "exampleSentence": "One small slip-up in the config took the site down.",
+    "exampleTranslation": "Một sơ suất nhỏ trong file config đã làm trang web sập.",
+    "pos": "noun"
+  },
+  {
+    "word": "screw-up",
+    "phonetic": "/ˈskruˌʌp/",
+    "translation": "sai lầm tệ hại gây hậu quả lớn",
+    "exampleSentence": "Deleting the wrong table was my screw-up, and I'm sorry.",
+    "exampleTranslation": "Xóa nhầm bảng là sai lầm tệ hại của mình, mình xin lỗi.",
+    "pos": "noun"
+  },
+  {
+    "word": "blowup",
+    "phonetic": "/ˈbloʊˌʌp/",
+    "translation": "sự cố bùng lên đột ngột",
+    "exampleSentence": "A sudden blowup in the queue took down three services.",
+    "exampleTranslation": "Một sự cố bùng lên đột ngột ở hàng đợi đã làm sập ba dịch vụ.",
+    "pos": "noun"
+  },
+  {
+    "word": "meltdown",
+    "phonetic": "/ˈmɛltˌdaʊn/",
+    "translation": "sự sụp đổ toàn hệ thống",
+    "exampleSentence": "The retry storm caused a full meltdown of the payment service.",
+    "exampleTranslation": "Cơn bão retry gây ra sự sụp đổ hoàn toàn của dịch vụ thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "blackout",
+    "phonetic": "/ˈblækˌaʊt/",
+    "translation": "khoảng mất hẳn tín hiệu hay dịch vụ",
+    "exampleSentence": "We had a ten-minute blackout in our monitoring data.",
+    "exampleTranslation": "Dữ liệu giám sát của bọn mình bị mất tín hiệu hoàn toàn trong mười phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "dropout",
+    "phonetic": "/ˈdrɑpˌaʊt/",
+    "translation": "sự rớt tín hiệu hay ngắt quãng",
+    "exampleSentence": "Video calls suffer from frequent dropouts on the office Wi-Fi.",
+    "exampleTranslation": "Cuộc gọi video hay bị rớt tín hiệu trên Wi-Fi văn phòng.",
+    "pos": "noun"
+  },
+  {
+    "word": "pile-up",
+    "phonetic": "/ˈpaɪlˌʌp/",
+    "translation": "sự dồn ứ nhiều thứ cùng lúc",
+    "exampleSentence": "A pile-up of retries overloaded the message queue.",
+    "exampleTranslation": "Việc retry dồn ứ đã làm quá tải hàng đợi tin nhắn.",
+    "pos": "noun"
+  },
+  {
+    "word": "flare-up",
+    "phonetic": "/ˈflɛrˌʌp/",
+    "translation": "đợt lỗi bùng lại sau khi yên",
+    "exampleSentence": "Another flare-up of the memory bug happened this morning.",
+    "exampleTranslation": "Sáng nay lỗi bộ nhớ lại bùng lên thêm một đợt nữa.",
+    "pos": "noun"
+  },
+  {
+    "word": "lockup",
+    "phonetic": "/ˈlɑkˌʌp/",
+    "translation": "tình trạng hệ thống treo đứng hẳn",
+    "exampleSentence": "We saw a total lockup whenever two jobs wrote simultaneously.",
+    "exampleTranslation": "Hệ thống treo đứng hẳn mỗi khi hai job ghi cùng lúc.",
+    "pos": "noun"
+  },
+  {
+    "word": "blowback",
+    "phonetic": "/ˈbloʊˌbæk/",
+    "translation": "phản ứng ngược ngoài dự kiến",
+    "exampleSentence": "Expect some blowback from users when we remove the free tier.",
+    "exampleTranslation": "Hãy chuẩn bị tinh thần nhận phản ứng dữ dội từ người dùng khi bỏ gói miễn phí.",
+    "pos": "noun"
+  },
+  {
+    "word": "wipeout",
+    "phonetic": "/ˈwaɪpˌaʊt/",
+    "translation": "sự xóa sạch toàn bộ dữ liệu",
+    "exampleSentence": "A bad script caused a wipeout of the staging database.",
+    "exampleTranslation": "Một script lỗi đã gây ra việc xóa sạch database staging.",
+    "pos": "noun"
+  },
+  {
+    "word": "buildup",
+    "phonetic": "/ˈbɪldˌʌp/",
+    "translation": "sự tích tụ dần theo thời gian",
+    "exampleSentence": "The buildup of tech debt slowed us down badly.",
+    "exampleTranslation": "Sự tích tụ nợ kỹ thuật đã làm bọn mình chậm đi nhiều.",
+    "pos": "noun"
+  },
+  {
+    "word": "holdup",
+    "phonetic": "/ˈhoʊldˌʌp/",
+    "translation": "sự chậm trễ làm kẹt công việc",
+    "exampleSentence": "What's the holdup on the security review this time?",
+    "exampleTranslation": "Lần này việc review bảo mật đang bị kẹt ở đâu vậy?",
+    "pos": "noun"
+  },
+  {
+    "word": "follow-up",
+    "phonetic": "/ˈfɑloʊˌʌp/",
+    "translation": "việc theo dõi tiếp",
+    "exampleSentence": "I'll send a follow-up to everyone after the call ends.",
+    "exampleTranslation": "Mình sẽ gửi một email theo dõi cho mọi người sau khi cuộc gọi kết thúc.",
+    "pos": "noun"
+  },
+  {
+    "word": "kickoff",
+    "phonetic": "/ˈkɪkˌɔf/",
+    "translation": "buổi họp khởi động dự án",
+    "exampleSentence": "The kickoff is at ten, and everyone should read the spec first.",
+    "exampleTranslation": "Buổi họp khởi động lúc mười giờ, và mọi người nên đọc spec trước.",
+    "pos": "noun"
+  },
+  {
+    "word": "walkthrough",
+    "phonetic": "/ˈwɔkˌθru/",
+    "translation": "buổi đi qua từng bước để giải thích",
+    "exampleSentence": "Could you do a quick walkthrough of the new login flow?",
+    "exampleTranslation": "Bạn có thể giải thích nhanh từng bước luồng đăng nhập mới được không?",
+    "pos": "noun"
+  },
+  {
+    "word": "run-through",
+    "phonetic": "/ˈrʌnˌθru/",
+    "translation": "lần tập dượt trước buổi chính thức",
+    "exampleSentence": "Let's do a run-through of the demo before the client joins.",
+    "exampleTranslation": "Mình chạy thử một lượt bản demo trước khi khách hàng vào nhé.",
+    "pos": "noun"
+  },
+  {
+    "word": "rundown",
+    "phonetic": "/ˈrʌnˌdaʊn/",
+    "translation": "bản tóm tắt nhanh các điểm chính",
+    "exampleSentence": "Can you give me a quick rundown of yesterday's incident?",
+    "exampleTranslation": "Bạn tóm tắt nhanh cho mình các điểm chính của sự cố hôm qua được không?",
+    "pos": "noun"
+  },
+  {
+    "word": "sync-up",
+    "phonetic": "/ˈsɪŋkˌʌp/",
+    "translation": "buổi họp đồng bộ công việc định kỳ",
+    "exampleSentence": "We have a weekly sync-up with the backend team on Tuesdays.",
+    "exampleTranslation": "Bọn mình có một buổi họp cập nhật hằng tuần với nhóm backend vào thứ Ba.",
+    "pos": "noun"
+  },
+  {
+    "word": "takeaway",
+    "phonetic": "/ˈteɪkəˌweɪ/",
+    "translation": "ý chính rút ra sau buổi họp",
+    "exampleSentence": "My main takeaway from the workshop is to write smaller PRs.",
+    "exampleTranslation": "Điều rút ra chính của mình từ buổi workshop là nên viết PR nhỏ hơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "catch-up",
+    "phonetic": "/ˈkætʃˌʌp/",
+    "translation": "buổi gặp thân mật hỏi thăm tình hình",
+    "exampleSentence": "Let's schedule a catch-up next week once the release is done.",
+    "exampleTranslation": "Tuần sau, khi phát hành xong, mình đặt một buổi nắm lại tình hình nhé.",
+    "pos": "noun"
+  },
+  {
+    "word": "wrap-up",
+    "phonetic": "/ˈræpˌʌp/",
+    "translation": "phần tổng kết cuối buổi họp",
+    "exampleSentence": "In the wrap-up, she listed all the action items.",
+    "exampleTranslation": "Trong phần tổng kết, cô ấy liệt kê tất cả các đầu việc cần làm.",
+    "pos": "noun"
+  },
+  {
+    "word": "breakout",
+    "phonetic": "/ˈbreɪkˌaʊt/",
+    "translation": "phiên nhỏ tách riêng khỏi buổi họp chung",
+    "exampleSentence": "Each breakout focused on a single part of the migration plan.",
+    "exampleTranslation": "Mỗi phiên nhỏ tập trung vào một phần của kế hoạch migrate.",
+    "pos": "noun"
+  },
+  {
+    "word": "dial-in",
+    "phonetic": "/ˈdaɪəlˌɪn/",
+    "translation": "thông tin để gọi vào cuộc họp",
+    "exampleSentence": "The dial-in is in the calendar invite for tomorrow's call.",
+    "exampleTranslation": "Thông tin gọi vào họp nằm trong lời mời lịch của cuộc gọi ngày mai.",
+    "pos": "noun"
+  },
+  {
+    "word": "heads-up",
+    "phonetic": "/ˈhɛdzˌʌp/",
+    "translation": "lời báo trước để chuẩn bị",
+    "exampleSentence": "Thanks for the heads-up about tonight's maintenance window.",
+    "exampleTranslation": "Cảm ơn bạn đã báo trước về khung giờ bảo trì tối nay.",
+    "pos": "noun"
+  },
+  {
+    "word": "sit-down",
+    "phonetic": "/ˈsɪtˌdaʊn/",
+    "translation": "buổi ngồi lại trực tiếp để bàn việc",
+    "exampleSentence": "I'd like a sit-down with you to discuss the roadmap.",
+    "exampleTranslation": "Mình muốn có một buổi ngồi lại trực tiếp với bạn để bàn về roadmap.",
+    "pos": "noun"
+  },
+  {
+    "word": "get-together",
+    "phonetic": "/ˈɡɛtəˌɡɛðɚ/",
+    "translation": "buổi tụ họp thân mật của nhóm",
+    "exampleSentence": "We planned a get-together for the whole team after the launch.",
+    "exampleTranslation": "Bọn mình lên kế hoạch một buổi tụ họp cho cả nhóm sau khi ra mắt.",
+    "pos": "noun"
+  },
+  {
+    "word": "meetup",
+    "phonetic": "/ˈmitˌʌp/",
+    "translation": "buổi gặp mặt của cộng đồng developer",
+    "exampleSentence": "She is speaking at the Python meetup in Hanoi next month.",
+    "exampleTranslation": "Cô ấy sẽ nói tại buổi gặp mặt cộng đồng Python ở Hà Nội tháng sau.",
+    "pos": "noun"
+  },
+  {
+    "word": "handout",
+    "phonetic": "/ˈhændˌaʊt/",
+    "translation": "tài liệu phát cho người tham dự",
+    "exampleSentence": "Please print the handout before the training session starts.",
+    "exampleTranslation": "Hãy in tài liệu phát tay trước khi buổi đào tạo bắt đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "stand-up",
+    "phonetic": "/ˈstændˌʌp/",
+    "translation": "buổi họp đứng ngắn mỗi ngày",
+    "exampleSentence": "Our daily stand-up starts at nine thirty and lasts fifteen minutes.",
+    "exampleTranslation": "Buổi stand-up hằng ngày của bọn mình bắt đầu lúc chín giờ rưỡi và kéo dài mười lăm phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "roundup",
+    "phonetic": "/ˈraʊndˌʌp/",
+    "translation": "bản tổng hợp tin trong tuần",
+    "exampleSentence": "Check the weekly roundup for links to every design doc.",
+    "exampleTranslation": "Xem bản tổng hợp hằng tuần để có đường dẫn đến mọi design doc.",
+    "pos": "noun"
+  },
+  {
+    "word": "drop-in",
+    "phonetic": "/ˈdrɑpˌɪn/",
+    "translation": "buổi mở cho ai cũng ghé vào được",
+    "exampleSentence": "We hold a drop-in every Friday for questions about the API.",
+    "exampleTranslation": "Mỗi thứ Sáu bọn mình mở một buổi ghé vào hỏi đáp về API.",
+    "pos": "noun"
+  },
+  {
+    "word": "playback",
+    "phonetic": "/ˈpleɪˌbæk/",
+    "translation": "bản ghi cuộc họp để xem lại",
+    "exampleSentence": "The playback is available for anyone who missed the meeting.",
+    "exampleTranslation": "Bản xem lại có sẵn cho ai bỏ lỡ cuộc họp.",
+    "pos": "noun"
+  },
+  {
+    "word": "sign-off",
+    "phonetic": "/ˈsaɪnˌɔf/",
+    "translation": "sự phê duyệt chính thức",
+    "exampleSentence": "We can't release without sign-off from the security team.",
+    "exampleTranslation": "Bọn mình không thể phát hành nếu thiếu sự phê duyệt của nhóm bảo mật.",
+    "pos": "noun"
+  },
+  {
+    "word": "buy-in",
+    "phonetic": "/ˈbaɪˌɪn/",
+    "translation": "sự ủng hộ của các bên liên quan",
+    "exampleSentence": "Getting buy-in from management took three separate meetings.",
+    "exampleTranslation": "Để có sự ủng hộ từ ban quản lý, bọn mình mất ba buổi họp riêng.",
+    "pos": "noun"
+  },
+  {
+    "word": "go-ahead",
+    "phonetic": "/ˈɡoʊəˌhɛd/",
+    "translation": "sự cho phép bắt đầu làm",
+    "exampleSentence": "She gave us the go-ahead to start the migration.",
+    "exampleTranslation": "Cô ấy cho bọn mình phép bắt đầu migrate.",
+    "pos": "noun"
+  },
+  {
+    "word": "thumbs-up",
+    "phonetic": "/ˈθʌmzˌʌp/",
+    "translation": "dấu đồng ý bằng ngón tay cái",
+    "exampleSentence": "I'm waiting for a thumbs-up from the reviewer before merging.",
+    "exampleTranslation": "Mình đang chờ một dấu đồng ý từ người review trước khi merge.",
+    "pos": "noun"
+  },
+  {
+    "word": "pushback",
+    "phonetic": "/ˈpʊʃˌbæk/",
+    "translation": "sự phản đối khi được đề xuất",
+    "exampleSentence": "We expect some pushback on the proposed deadline.",
+    "exampleTranslation": "Bọn mình dự đoán sẽ có chút phản đối về hạn chót được đề xuất.",
+    "pos": "noun"
+  },
+  {
+    "word": "trade-off",
+    "phonetic": "/ˈtreɪdˌɔf/",
+    "translation": "sự đánh đổi giữa hai lựa chọn",
+    "exampleSentence": "There's a trade-off between speed and memory usage here.",
+    "exampleTranslation": "Ở đây có sự đánh đổi giữa tốc độ và mức dùng bộ nhớ.",
+    "pos": "noun"
+  },
+  {
+    "word": "cop-out",
+    "phonetic": "/ˈkɑpˌaʊt/",
+    "translation": "cách né tránh trách nhiệm",
+    "exampleSentence": "Saying \"it works on my machine\" is a cop-out.",
+    "exampleTranslation": "Nói \"máy mình chạy được\" chỉ là cách né tránh trách nhiệm.",
+    "pos": "noun"
+  },
+  {
+    "word": "walk-back",
+    "phonetic": "/ˈwɔkˌbæk/",
+    "translation": "việc rút lại phát ngôn hoặc quyết định",
+    "exampleSentence": "The walk-back of the earlier decision surprised the whole team.",
+    "exampleTranslation": "Việc rút lại quyết định trước đó làm cả nhóm bất ngờ.",
+    "pos": "noun"
+  },
+  {
+    "word": "carve-out",
+    "phonetic": "/ˈkɑrvˌaʊt/",
+    "translation": "ngoại lệ được tách riêng khỏi quy định",
+    "exampleSentence": "The policy has a carve-out for emergency hotfixes.",
+    "exampleTranslation": "Chính sách có một ngoại lệ riêng cho các hotfix khẩn cấp.",
+    "pos": "noun"
+  },
+  {
+    "word": "standoff",
+    "phonetic": "/ˈstændˌɔf/",
+    "translation": "thế bế tắc giữa hai bên",
+    "exampleSentence": "The standoff between design and engineering lasted two weeks.",
+    "exampleTranslation": "Thế bế tắc giữa nhóm thiết kế và kỹ thuật kéo dài hai tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "takeover",
+    "phonetic": "/ˈteɪkˌoʊvɚ/",
+    "translation": "việc tiếp quản quyền sở hữu",
+    "exampleSentence": "The takeover of the billing module by our team starts next sprint.",
+    "exampleTranslation": "Việc nhóm mình tiếp quản module thanh toán bắt đầu từ sprint sau.",
+    "pos": "noun"
+  },
+  {
+    "word": "follow-through",
+    "phonetic": "/ˈfɑloʊˌθru/",
+    "translation": "việc làm đến cùng điều đã cam kết",
+    "exampleSentence": "Good follow-through on action items builds trust in the team.",
+    "exampleTranslation": "Việc làm đến cùng các đầu việc đã nhận xây dựng được lòng tin trong nhóm.",
+    "pos": "noun"
+  },
+  {
+    "word": "payoff",
+    "phonetic": "/ˈpeɪˌɔf/",
+    "translation": "thành quả xứng đáng với công sức",
+    "exampleSentence": "The long refactor has a big payoff in faster builds.",
+    "exampleTranslation": "Đợt refactor dài này có thành quả lớn là build nhanh hơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "write-off",
+    "phonetic": "/ˈraɪtˌɔf/",
+    "translation": "thứ bị coi như bỏ đi hoàn toàn",
+    "exampleSentence": "Management called the old platform a complete write-off.",
+    "exampleTranslation": "Ban quản lý coi nền tảng cũ là một khoản bỏ đi hoàn toàn.",
+    "pos": "noun"
+  },
+  {
+    "word": "say-so",
+    "phonetic": "/ˈseɪˌsoʊ/",
+    "translation": "lời chấp thuận hoặc quyền quyết định",
+    "exampleSentence": "Nothing goes to production without the tech lead's say-so.",
+    "exampleTranslation": "Không gì được lên production nếu thiếu lời chấp thuận của tech lead.",
+    "pos": "noun"
+  },
+  {
+    "word": "holdout",
+    "phonetic": "/ˈhoʊldˌaʊt/",
+    "translation": "người không chịu đồng ý với số đông",
+    "exampleSentence": "Only one holdout is left, and he wants more tests.",
+    "exampleTranslation": "Chỉ còn một người chưa chịu đồng ý, và anh ấy muốn thêm test.",
+    "pos": "noun"
+  },
+  {
+    "word": "cutback",
+    "phonetic": "/ˈkʌtˌbæk/",
+    "translation": "sự cắt giảm ngân sách hoặc phạm vi",
+    "exampleSentence": "Budget cutbacks forced us to drop two planned features.",
+    "exampleTranslation": "Việc cắt giảm ngân sách buộc bọn mình bỏ hai tính năng dự kiến.",
+    "pos": "noun"
+  },
+  {
+    "word": "lock-in",
+    "phonetic": "/ˈlɑkˌɪn/",
+    "translation": "việc bị phụ thuộc một nhà cung cấp",
+    "exampleSentence": "Our biggest worry is lock-in to a single cloud provider.",
+    "exampleTranslation": "Mối lo lớn nhất của bọn mình là bị ràng buộc vào một nhà cung cấp cloud.",
+    "pos": "noun"
+  },
+  {
+    "word": "take-up",
+    "phonetic": "/ˈteɪkˌʌp/",
+    "translation": "mức độ chấp nhận dùng thứ mới",
+    "exampleSentence": "Take-up of the new tool has been slower than expected.",
+    "exampleTranslation": "Mức độ chấp nhận công cụ mới chậm hơn dự kiến.",
+    "pos": "noun"
+  },
+  {
+    "word": "pullback",
+    "phonetic": "/ˈpʊlˌbæk/",
+    "translation": "việc lùi lại một kế hoạch",
+    "exampleSentence": "The pullback on the migration plan gave us time to prepare.",
+    "exampleTranslation": "Việc lùi lại kế hoạch migrate cho bọn mình thêm thời gian chuẩn bị.",
+    "pos": "noun"
+  },
+  {
+    "word": "input",
+    "phonetic": "/ˈɪnˌpʊt/",
+    "translation": "dữ liệu hoặc ý kiến đưa vào",
+    "exampleSentence": "The function rejects any input longer than 255 characters.",
+    "exampleTranslation": "Hàm này từ chối mọi dữ liệu đầu vào dài hơn 255 ký tự.",
+    "pos": "noun"
+  },
+  {
+    "word": "output",
+    "phonetic": "/ˈaʊtˌpʊt/",
+    "translation": "kết quả mà chương trình in ra",
+    "exampleSentence": "The output of the script is saved to a log file.",
+    "exampleTranslation": "Kết quả đầu ra của script được lưu vào file log.",
+    "pos": "noun"
+  },
+  {
+    "word": "printout",
+    "phonetic": "/ˈprɪntˌaʊt/",
+    "translation": "bản in ra giấy",
+    "exampleSentence": "He brought a printout of the error log to the meeting.",
+    "exampleTranslation": "Anh ấy mang một bản in ra giấy của log lỗi đến buổi họp.",
+    "pos": "noun"
+  },
+  {
+    "word": "readout",
+    "phonetic": "/ˈridˌaʊt/",
+    "translation": "chỉ số hiện ra trên màn hình đo",
+    "exampleSentence": "The readout on the dashboard shows CPU usage at 92 percent.",
+    "exampleTranslation": "Số hiển thị trên dashboard cho thấy CPU đang dùng 92 phần trăm.",
+    "pos": "noun"
+  },
+  {
+    "word": "lookup",
+    "phonetic": "/ˈlʊkˌʌp/",
+    "translation": "lần tra cứu giá trị trong bảng",
+    "exampleSentence": "Each lookup hits the cache before querying the database.",
+    "exampleTranslation": "Mỗi lần tra cứu đều hỏi cache trước khi truy vấn database.",
+    "pos": "noun"
+  },
+  {
+    "word": "markup",
+    "phonetic": "/ˈmɑrkˌʌp/",
+    "translation": "mã đánh dấu như HTML",
+    "exampleSentence": "The markup looks fine, but the styles don't load.",
+    "exampleTranslation": "Mã đánh dấu trông ổn, nhưng các style không được tải.",
+    "pos": "noun"
+  },
+  {
+    "word": "markdown",
+    "phonetic": "/ˈmɑrkˌdaʊn/",
+    "translation": "ngôn ngữ định dạng văn bản đơn giản",
+    "exampleSentence": "Write the README in markdown so GitHub renders it nicely.",
+    "exampleTranslation": "Hãy viết README bằng markdown để GitHub hiển thị đẹp.",
+    "pos": "noun"
+  },
+  {
+    "word": "layout",
+    "phonetic": "/ˈleɪˌaʊt/",
+    "translation": "cách bố trí các phần tử trên trang",
+    "exampleSentence": "The mobile layout needs more spacing between the buttons.",
+    "exampleTranslation": "Bố cục trên điện thoại cần thêm khoảng cách giữa các nút.",
+    "pos": "noun"
+  },
+  {
+    "word": "mockup",
+    "phonetic": "/ˈmɑkˌʌp/",
+    "translation": "bản mô phỏng giao diện chưa chạy thật",
+    "exampleSentence": "Design sent a mockup of the new settings page.",
+    "exampleTranslation": "Bên thiết kế gửi một bản mô phỏng của trang cài đặt mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "write-up",
+    "phonetic": "/ˈraɪtˌʌp/",
+    "translation": "bài tường thuật hoặc báo cáo ngắn",
+    "exampleSentence": "I'll finish the write-up of the incident by tomorrow afternoon.",
+    "exampleTranslation": "Mình sẽ hoàn thành bài tường thuật sự cố trước chiều mai.",
+    "pos": "noun"
+  },
+  {
+    "word": "callback",
+    "phonetic": "/ˈkɔlˌbæk/",
+    "translation": "hàm được gọi lại khi tác vụ xong",
+    "exampleSentence": "The callback runs once the file finishes uploading.",
+    "exampleTranslation": "Hàm gọi lại chạy ngay khi file tải lên xong.",
+    "pos": "noun"
+  },
+  {
+    "word": "feedback",
+    "phonetic": "/ˈfidˌbæk/",
+    "translation": "nhận xét phản hồi về công việc",
+    "exampleSentence": "Thanks for the detailed feedback on my pull request.",
+    "exampleTranslation": "Cảm ơn bạn vì những nhận xét chi tiết về pull request của mình.",
+    "pos": "noun"
+  },
+  {
+    "word": "drill-down",
+    "phonetic": "/ˈdrɪlˌdaʊn/",
+    "translation": "thao tác xem sâu vào chi tiết",
+    "exampleSentence": "A drill-down by region revealed the slow database replica.",
+    "exampleTranslation": "Việc xem sâu theo vùng đã lộ ra bản replica database chậm.",
+    "pos": "noun"
+  },
+  {
+    "word": "lookback",
+    "phonetic": "/ˈlʊkˌbæk/",
+    "translation": "khoảng thời gian nhìn ngược về trước",
+    "exampleSentence": "We set the lookback to thirty days for the report.",
+    "exampleTranslation": "Bọn mình đặt khoảng nhìn ngược lại là ba mươi ngày cho báo cáo.",
+    "pos": "noun"
+  },
+  {
+    "word": "pass-through",
+    "phonetic": "/ˈpæsˌθru/",
+    "translation": "lớp chỉ chuyển tiếp, không xử lý",
+    "exampleSentence": "This service is only a pass-through to the payment gateway.",
+    "exampleTranslation": "Dịch vụ này chỉ là lớp chuyển tiếp đến cổng thanh toán.",
+    "pos": "noun"
+  },
+  {
+    "word": "writeback",
+    "phonetic": "/ˈraɪtˌbæk/",
+    "translation": "việc ghi ngược dữ liệu về nơi gốc",
+    "exampleSentence": "A delayed writeback left stale data in the main database.",
+    "exampleTranslation": "Một lần ghi ngược bị chậm đã để dữ liệu cũ trong database chính.",
+    "pos": "noun"
+  },
+  {
+    "word": "popover",
+    "phonetic": "/ˈpɑpˌoʊvɚ/",
+    "translation": "hộp nhỏ nổi lên khi bấm",
+    "exampleSentence": "The popover appears when you click the info icon.",
+    "exampleTranslation": "Hộp nổi hiện ra khi bạn bấm vào biểu tượng thông tin.",
+    "pos": "noun"
+  },
+  {
+    "word": "flyout",
+    "phonetic": "/ˈflaɪˌaʊt/",
+    "translation": "menu trượt ra từ cạnh giao diện",
+    "exampleSentence": "A flyout slides in from the right with more options.",
+    "exampleTranslation": "Một menu trượt ra từ bên phải với thêm nhiều tùy chọn.",
+    "pos": "noun"
+  },
+  {
+    "word": "callout",
+    "phonetic": "/ˈkɔlˌaʊt/",
+    "translation": "khung nhấn mạnh trong tài liệu",
+    "exampleSentence": "Add a callout for the breaking change in the docs.",
+    "exampleTranslation": "Hãy thêm một khung nhấn mạnh cho thay đổi gây lỗi trong tài liệu.",
+    "pos": "noun"
+  },
+  {
+    "word": "overlay",
+    "phonetic": "/ˈoʊvɚˌleɪ/",
+    "translation": "lớp phủ hiện đè lên giao diện",
+    "exampleSentence": "A dark overlay covers the page while the form loads.",
+    "exampleTranslation": "Một lớp phủ tối che trang trong khi form đang tải.",
+    "pos": "noun"
+  },
+  {
+    "word": "slowdown",
+    "phonetic": "/ˈsloʊˌdaʊn/",
+    "translation": "sự chậm đi của hệ thống",
+    "exampleSentence": "Users reported a noticeable slowdown right after the deploy.",
+    "exampleTranslation": "Người dùng báo hệ thống chậm đi rõ rệt ngay sau lần deploy.",
+    "pos": "noun"
+  },
+  {
+    "word": "speed-up",
+    "phonetic": "/ˈspidˌʌp/",
+    "translation": "mức tăng tốc đạt được",
+    "exampleSentence": "The new index gave us a tenfold speed-up on search queries.",
+    "exampleTranslation": "Index mới giúp tăng tốc gấp mười lần cho các truy vấn tìm kiếm.",
+    "pos": "noun"
+  },
+  {
+    "word": "throughput",
+    "phonetic": "/ˈθruˌpʊt/",
+    "translation": "lượng xử lý mỗi giây",
+    "exampleSentence": "Higher throughput matters more to us than lower latency.",
+    "exampleTranslation": "Lượng xử lý cao hơn quan trọng với bọn mình hơn độ trễ thấp hơn.",
+    "pos": "noun"
+  },
+  {
+    "word": "turnaround",
+    "phonetic": "/ˈtɜrnəˌraʊnd/",
+    "translation": "thời gian xử lý từ nhận đến xong",
+    "exampleSentence": "Our average turnaround for bug fixes is two days.",
+    "exampleTranslation": "Thời gian xử lý trung bình cho mỗi lỗi của bọn mình là hai ngày.",
+    "pos": "noun"
+  },
+  {
+    "word": "cutoff",
+    "phonetic": "/ˈkʌtˌɔf/",
+    "translation": "mốc giờ hoặc ngưỡng chốt cuối cùng",
+    "exampleSentence": "The cutoff for submitting changes is five o'clock on Thursday.",
+    "exampleTranslation": "Hạn chót để nộp thay đổi là năm giờ chiều thứ Năm.",
+    "pos": "noun"
+  },
+  {
+    "word": "drop-off",
+    "phonetic": "/ˈdrɑpˌɔf/",
+    "translation": "sự giảm mạnh đột ngột",
+    "exampleSentence": "We saw a sharp drop-off in traffic after midnight.",
+    "exampleTranslation": "Lưu lượng giảm mạnh sau nửa đêm.",
+    "pos": "noun"
+  },
+  {
+    "word": "timeout",
+    "phonetic": "/ˈtaɪmˌaʊt/",
+    "translation": "thời gian chờ tối đa rồi báo lỗi",
+    "exampleSentence": "The request failed with a timeout after thirty seconds.",
+    "exampleTranslation": "Request thất bại vì hết thời gian chờ sau ba mươi giây.",
+    "pos": "noun"
+  },
+  {
+    "word": "tune-up",
+    "phonetic": "/ˈtunˌʌp/",
+    "translation": "đợt tinh chỉnh để chạy tốt hơn",
+    "exampleSentence": "The database needs a tune-up before the holiday traffic.",
+    "exampleTranslation": "Database cần một đợt tinh chỉnh trước đợt lưu lượng dịp lễ.",
+    "pos": "noun"
+  },
+  {
+    "word": "warm-up",
+    "phonetic": "/ˈwɔrmˌʌp/",
+    "translation": "bước chạy làm nóng trước khi tải thật",
+    "exampleSentence": "A short warm-up avoids slow first requests after each deploy.",
+    "exampleTranslation": "Một bước làm nóng ngắn giúp tránh request đầu tiên chậm sau mỗi lần deploy.",
+    "pos": "noun"
+  },
+  {
+    "word": "cooldown",
+    "phonetic": "/ˈkulˌdaʊn/",
+    "translation": "khoảng chờ giữa hai lần thực hiện",
+    "exampleSentence": "There is a five-minute cooldown between two scaling actions.",
+    "exampleTranslation": "Có một khoảng nghỉ năm phút giữa hai lần mở rộng hệ thống.",
+    "pos": "noun"
+  },
+  {
+    "word": "scale-up",
+    "phonetic": "/ˈskeɪlˌʌp/",
+    "translation": "việc tăng cấu hình cho một máy",
+    "exampleSentence": "A scale-up of the main instance fixed the memory issue.",
+    "exampleTranslation": "Việc tăng cấu hình cho instance chính đã giải quyết vấn đề bộ nhớ.",
+    "pos": "noun"
+  },
+  {
+    "word": "scale-out",
+    "phonetic": "/ˈskeɪlˌaʊt/",
+    "translation": "việc thêm nhiều máy chạy song song",
+    "exampleSentence": "The scale-out added four more nodes within minutes.",
+    "exampleTranslation": "Việc thêm máy chạy song song đã bổ sung thêm bốn node trong vài phút.",
+    "pos": "noun"
+  },
+  {
+    "word": "scale-down",
+    "phonetic": "/ˈskeɪlˌdaʊn/",
+    "translation": "việc giảm tài nguyên khi tải thấp",
+    "exampleSentence": "The nightly scale-down saves us a lot of money.",
+    "exampleTranslation": "Việc giảm tài nguyên mỗi đêm giúp bọn mình tiết kiệm rất nhiều tiền.",
+    "pos": "noun"
+  },
+  {
+    "word": "uptick",
+    "phonetic": "/ˈʌpˌtɪk/",
+    "translation": "mức tăng nhẹ gần đây",
+    "exampleSentence": "We noticed a small uptick in error rates this week.",
+    "exampleTranslation": "Tuần này bọn mình thấy tỷ lệ lỗi tăng nhẹ.",
+    "pos": "noun"
+  },
+  {
+    "word": "backoff",
+    "phonetic": "/ˈbækˌɔf/",
+    "translation": "thời gian chờ tăng dần khi thử lại",
+    "exampleSentence": "Exponential backoff prevents clients from flooding the server with retries.",
+    "exampleTranslation": "Cơ chế chờ lâu dần theo cấp số nhân ngăn client dồn dập retry vào server.",
+    "pos": "noun"
+  },
+  {
+    "word": "downturn",
+    "phonetic": "/ˈdaʊnˌtɜrn/",
+    "translation": "đợt đi xuống của số liệu",
+    "exampleSentence": "A sudden downturn in signups worried the product team.",
+    "exampleTranslation": "Số đăng ký giảm đột ngột làm nhóm sản phẩm lo lắng.",
+    "pos": "noun"
+  },
+  {
+    "word": "shortfall",
+    "phonetic": "/ˈʃɔrtˌfɔl/",
+    "translation": "phần thiếu hụt so với mục tiêu",
+    "exampleSentence": "There's a shortfall of two engineers for this quarter.",
+    "exampleTranslation": "Quý này đang thiếu hụt hai kỹ sư.",
+    "pos": "noun"
+  },
+  {
+    "word": "pickup",
+    "phonetic": "/ˈpɪkˌʌp/",
+    "translation": "sự tăng trở lại của hoạt động",
+    "exampleSentence": "We expect a pickup in traffic after the campaign starts.",
+    "exampleTranslation": "Bọn mình kỳ vọng lưu lượng tăng trở lại sau khi chiến dịch bắt đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "standby",
+    "phonetic": "/ˈstændˌbaɪ/",
+    "translation": "trạng thái sẵn sàng dự phòng",
+    "exampleSentence": "Keep one replica on standby in case the primary fails.",
+    "exampleTranslation": "Hãy để một replica ở trạng thái dự phòng phòng khi bản chính hỏng.",
+    "pos": "noun"
+  },
+  {
+    "word": "overrun",
+    "phonetic": "/ˈoʊvɚˌrʌn/",
+    "translation": "mức vượt quá thời gian hay ngân sách",
+    "exampleSentence": "The project ended with an overrun of three weeks.",
+    "exampleTranslation": "Dự án kết thúc với mức vượt thời gian ba tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "handoff",
+    "phonetic": "/ˈhændˌɔf/",
+    "translation": "việc bàn giao giữa hai bước hoặc nhóm",
+    "exampleSentence": "Each handoff between design and engineering loses some context.",
+    "exampleTranslation": "Mỗi lần bàn giao giữa thiết kế và kỹ thuật đều mất bớt ngữ cảnh.",
+    "pos": "noun"
+  },
+  {
+    "word": "handover",
+    "phonetic": "/ˈhændˌoʊvɚ/",
+    "translation": "việc bàn giao khi người phụ trách đổi",
+    "exampleSentence": "Her handover before the leave was clear and well documented.",
+    "exampleTranslation": "Việc bàn giao của cô ấy trước kỳ nghỉ rất rõ ràng và có tài liệu đầy đủ.",
+    "pos": "noun"
+  },
+  {
+    "word": "burndown",
+    "phonetic": "/ˈbɜrnˌdaʊn/",
+    "translation": "biểu đồ khối lượng việc còn lại",
+    "exampleSentence": "Our burndown is flat, which means we're blocked.",
+    "exampleTranslation": "Biểu đồ burndown của bọn mình đi ngang, nghĩa là đang bị kẹt.",
+    "pos": "noun"
+  },
+  {
+    "word": "carryover",
+    "phonetic": "/ˈkæriˌoʊvɚ/",
+    "translation": "việc chưa xong chuyển sang sprint sau",
+    "exampleSentence": "Last sprint's carryover was five tickets, mostly testing.",
+    "exampleTranslation": "Việc chuyển sang từ sprint trước là năm ticket, chủ yếu là test.",
+    "pos": "noun"
+  },
+  {
+    "word": "spin-off",
+    "phonetic": "/ˈspɪnˌɔf/",
+    "translation": "dự án phụ tách khỏi dự án chính",
+    "exampleSentence": "The internal tool became a spin-off with its own roadmap.",
+    "exampleTranslation": "Công cụ nội bộ trở thành một dự án phụ tách riêng với roadmap riêng.",
+    "pos": "noun"
+  },
+  {
+    "word": "shake-up",
+    "phonetic": "/ˈʃeɪkˌʌp/",
+    "translation": "đợt xáo trộn nhân sự và cơ cấu",
+    "exampleSentence": "A big shake-up of the team structure starts in January.",
+    "exampleTranslation": "Một đợt cải tổ lớn cơ cấu nhóm bắt đầu từ tháng Một.",
+    "pos": "noun"
+  },
+  {
+    "word": "lineup",
+    "phonetic": "/ˈlaɪnˌʌp/",
+    "translation": "danh sách mục dự kiến cho đợt này",
+    "exampleSentence": "The lineup for the next release is almost final.",
+    "exampleTranslation": "Danh sách các mục cho bản phát hành tiếp theo gần như chốt xong.",
+    "pos": "noun"
+  },
+  {
+    "word": "layoff",
+    "phonetic": "/ˈleɪˌɔf/",
+    "translation": "đợt cắt giảm nhân sự",
+    "exampleSentence": "Rumors of a layoff spread quickly across the engineering channel.",
+    "exampleTranslation": "Tin đồn về một đợt cắt giảm nhân sự lan nhanh trong kênh kỹ thuật.",
+    "pos": "noun"
+  },
+  {
+    "word": "follow-on",
+    "phonetic": "/ˈfɑloʊˌɑn/",
+    "translation": "phần việc tiếp nối dự án chính",
+    "exampleSentence": "We'll handle that in a follow-on once the first phase ships.",
+    "exampleTranslation": "Bọn mình sẽ xử lý chuyện đó ở phần tiếp nối khi giai đoạn một xong.",
+    "pos": "noun"
+  },
+  {
+    "word": "push-out",
+    "phonetic": "/ˈpʊʃˌaʊt/",
+    "translation": "việc dời mốc kế hoạch ra sau",
+    "exampleSentence": "A two-week push-out of the deadline gave us breathing room.",
+    "exampleTranslation": "Việc dời hạn chót ra sau hai tuần cho bọn mình thêm chỗ thở.",
+    "pos": "noun"
+  },
+  {
+    "word": "backfill",
+    "phonetic": "/ˈbækˌfɪl/",
+    "translation": "người được tuyển thế chỗ trống",
+    "exampleSentence": "We're hiring a backfill for the engineer who left.",
+    "exampleTranslation": "Bọn mình đang tuyển người thay cho kỹ sư đã nghỉ.",
+    "pos": "noun"
+  },
+  {
+    "word": "turnover",
+    "phonetic": "/ˈtɜrnˌoʊvɚ/",
+    "translation": "tỷ lệ nhân viên nghỉ việc",
+    "exampleSentence": "High turnover on the platform team made long-term planning very hard.",
+    "exampleTranslation": "Tỷ lệ nghỉ việc cao ở nhóm nền tảng khiến việc lập kế hoạch dài hạn rất khó.",
+    "pos": "noun"
+  },
+  {
+    "word": "overhaul",
+    "phonetic": "/ˈoʊvɚˌhɔl/",
+    "translation": "đợt cải tạo toàn diện một quy trình",
+    "exampleSentence": "The old release process badly needs a complete overhaul.",
+    "exampleTranslation": "Quy trình phát hành cũ rất cần một đợt cải tổ hoàn toàn.",
+    "pos": "noun"
+  },
+  {
+    "word": "check-up",
+    "phonetic": "/ˈtʃɛkˌʌp/",
+    "translation": "lần kiểm tra định kỳ tình trạng",
+    "exampleSentence": "We do a quarterly check-up of our on-call process.",
+    "exampleTranslation": "Mỗi quý bọn mình kiểm tra định kỳ quy trình on-call một lần.",
+    "pos": "noun"
+  },
+  {
+    "word": "do-over",
+    "phonetic": "/ˈduˌoʊvɚ/",
+    "translation": "cơ hội làm lại từ đầu",
+    "exampleSentence": "After the failed estimate, we asked for a do-over.",
+    "exampleTranslation": "Sau lần ước lượng thất bại, bọn mình xin được làm lại từ đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "lookahead",
+    "phonetic": "/ˈlʊkəˌhɛd/",
+    "translation": "bản nhìn trước các việc sắp tới",
+    "exampleSentence": "The two-week lookahead shows several overlapping releases ahead.",
+    "exampleTranslation": "Bản nhìn trước hai tuần cho thấy nhiều đợt phát hành chồng lên nhau phía trước.",
+    "pos": "noun"
+  },
+  {
+    "word": "stand-in",
+    "phonetic": "/ˈstændˌɪn/",
+    "translation": "người thay thế tạm thời",
+    "exampleSentence": "She will be my stand-in while I'm on leave.",
+    "exampleTranslation": "Cô ấy sẽ là người thay thế tạm thời của mình khi mình nghỉ phép.",
+    "pos": "noun"
+  },
+  {
+    "word": "pullout",
+    "phonetic": "/ˈpʊlˌaʊt/",
+    "translation": "việc rút hẳn khỏi dự án",
+    "exampleSentence": "The sudden pullout of one partner delayed the integration.",
+    "exampleTranslation": "Việc một đối tác đột ngột rút khỏi đã làm chậm việc tích hợp.",
+    "pos": "noun"
+  },
+  {
+    "word": "phase-in",
+    "phonetic": "/ˈfeɪzˌɪn/",
+    "translation": "việc đưa vào dần theo từng giai đoạn",
+    "exampleSentence": "A gradual phase-in reduces the risk of surprising our users.",
+    "exampleTranslation": "Việc đưa vào dần theo từng giai đoạn giảm rủi ro làm người dùng bất ngờ.",
+    "pos": "noun"
+  },
+  {
+    "word": "countdown",
+    "phonetic": "/ˈkaʊntˌdaʊn/",
+    "translation": "việc đếm ngược đến một mốc quan trọng",
+    "exampleSentence": "The countdown to launch day has officially started.",
+    "exampleTranslation": "Việc đếm ngược đến ngày ra mắt đã chính thức bắt đầu.",
+    "pos": "noun"
+  },
+  {
+    "word": "know-how",
+    "phonetic": "/ˈnoʊˌhaʊ/",
+    "translation": "kiến thức và kinh nghiệm thực hành",
+    "exampleSentence": "We need someone with real know-how in Kubernetes.",
+    "exampleTranslation": "Bọn mình cần người có kinh nghiệm thực tế về Kubernetes.",
+    "pos": "noun"
+  },
+  {
+    "word": "burnout",
+    "phonetic": "/ˈbɜrnˌaʊt/",
+    "translation": "tình trạng kiệt sức vì làm quá nhiều",
+    "exampleSentence": "Constant on-call shifts are a fast track to burnout.",
+    "exampleTranslation": "Trực on-call liên tục là con đường nhanh dẫn đến kiệt sức.",
+    "pos": "noun"
+  },
+  {
+    "word": "breakthrough",
+    "phonetic": "/ˈbreɪkˌθru/",
+    "translation": "bước tiến lớn sau thời gian bế tắc",
+    "exampleSentence": "After days of debugging, she finally had a breakthrough.",
+    "exampleTranslation": "Sau nhiều ngày debug, cuối cùng cô ấy đã có bước đột phá.",
+    "pos": "noun"
+  },
+  {
+    "word": "shout-out",
+    "phonetic": "/ˈʃaʊtˌaʊt/",
+    "translation": "lời khen công khai trên kênh chung",
+    "exampleSentence": "Big shout-out to the QA team for working over the weekend.",
+    "exampleTranslation": "Lời khen lớn gửi đến đội QA vì đã làm việc cả cuối tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "hangout",
+    "phonetic": "/ˈhæŋˌaʊt/",
+    "translation": "buổi tụ tập thoải mái",
+    "exampleSentence": "We usually have a casual hangout on Friday afternoons.",
+    "exampleTranslation": "Bọn mình thường có một buổi tụ tập thoải mái vào chiều thứ Sáu.",
+    "pos": "noun"
+  },
+  {
+    "word": "to-do",
+    "phonetic": "/təˈdu/",
+    "translation": "danh sách việc cần làm",
+    "exampleSentence": "My to-do has twelve items, and none of them are urgent.",
+    "exampleTranslation": "Danh sách việc cần làm của mình có mười hai mục, và không mục nào gấp.",
+    "pos": "noun"
+  },
+  {
+    "word": "once-over",
+    "phonetic": "/ˈwʌnsˌoʊvɚ/",
+    "translation": "lần xem lướt nhanh để kiểm tra",
+    "exampleSentence": "Please give the PR a quick once-over before you merge it.",
+    "exampleTranslation": "Hãy xem lướt nhanh PR một lượt trước khi merge nhé.",
+    "pos": "noun"
+  },
+  {
+    "word": "comeback",
+    "phonetic": "/ˈkʌmˌbæk/",
+    "translation": "sự trở lại sau thời gian vắng bóng",
+    "exampleSentence": "The old framework made a surprising comeback in our stack.",
+    "exampleTranslation": "Framework cũ bất ngờ quay trở lại trong stack của bọn mình.",
+    "pos": "noun"
+  },
+  {
+    "word": "payback",
+    "phonetic": "/ˈpeɪˌbæk/",
+    "translation": "thời gian hoàn vốn công sức bỏ ra",
+    "exampleSentence": "The payback on automating this task was only two weeks.",
+    "exampleTranslation": "Việc hoàn vốn cho công sức tự động hóa tác vụ này chỉ mất hai tuần.",
+    "pos": "noun"
+  },
+  {
+    "word": "brush-up",
+    "phonetic": "/ˈbrʌʃˌʌp/",
+    "translation": "lần ôn lại kiến thức đã quên",
+    "exampleSentence": "I need a brush-up on SQL joins before the interview.",
+    "exampleTranslation": "Mình cần ôn lại SQL join trước buổi phỏng vấn.",
+    "pos": "noun"
+  },
+  {
+    "word": "back-and-forth",
+    "phonetic": "/ˌbæk ən ˈfɔrθ/",
+    "translation": "sự trao đổi qua lại nhiều lần",
+    "exampleSentence": "There was a lot of back-and-forth in the ticket comments.",
+    "exampleTranslation": "Có rất nhiều trao đổi qua lại trong phần bình luận của ticket.",
+    "pos": "noun"
+  },
+  {
+    "word": "crackdown",
+    "phonetic": "/ˈkrækˌdaʊn/",
+    "translation": "việc siết chặt quy định nghiêm khắc",
+    "exampleSentence": "The security team announced a crackdown on shared passwords.",
+    "exampleTranslation": "Nhóm bảo mật thông báo việc siết chặt xử lý mật khẩu dùng chung.",
+    "pos": "noun"
+  },
+  {
+    "word": "outreach",
+    "phonetic": "/ˈaʊtˌritʃ/",
+    "translation": "hoạt động chủ động tiếp cận cộng đồng",
+    "exampleSentence": "Community outreach helped us find beta testers quickly.",
+    "exampleTranslation": "Hoạt động tiếp cận cộng đồng giúp bọn mình nhanh chóng tìm được người test beta.",
+    "pos": "noun"
+  },
+  {
+    "word": "send-off",
+    "phonetic": "/ˈsɛndˌɔf/",
+    "translation": "buổi chia tay tiễn đồng nghiệp",
+    "exampleSentence": "We organized a small send-off for our departing teammate.",
+    "exampleTranslation": "Bọn mình tổ chức một buổi chia tay nhỏ cho đồng nghiệp sắp nghỉ.",
+    "pos": "noun"
+  },
+  {
+    "word": "runaround",
+    "phonetic": "/ˈrʌnəˌraʊnd/",
+    "translation": "việc bị đẩy qua lại không ai lo",
+    "exampleSentence": "I got the runaround from three teams about the access request.",
+    "exampleTranslation": "Mình bị đẩy qua lại giữa ba nhóm về yêu cầu cấp quyền truy cập.",
+    "pos": "noun"
+  },
+  {
+    "word": "letdown",
+    "phonetic": "/ˈlɛtˌdaʊn/",
+    "translation": "chuyện gây thất vọng",
+    "exampleSentence": "The demo was a real letdown because nothing worked.",
+    "exampleTranslation": "Buổi demo thực sự gây thất vọng vì không gì chạy được.",
+    "pos": "noun"
+  },
+  {
+    "word": "copy-paste",
+    "phonetic": "/ˈkɑpiˌpeɪst/",
+    "translation": "việc sao chép rồi dán lại y nguyên",
+    "exampleSentence": "That's just a copy-paste from the other service.",
+    "exampleTranslation": "Đó chỉ là bản sao chép nguyên văn từ dịch vụ kia.",
+    "pos": "noun"
+  },
+  {
+    "word": "turnout",
+    "phonetic": "/ˈtɜrnˌaʊt/",
+    "translation": "số người tham dự thực tế",
+    "exampleSentence": "The turnout for the lunch talk was higher than expected.",
+    "exampleTranslation": "Số người tham dự buổi nói chuyện giờ ăn trưa cao hơn dự kiến.",
+    "pos": "noun"
+  },
+  {
+    "word": "tryout",
+    "phonetic": "/ˈtraɪˌaʊt/",
+    "translation": "lần dùng thử để đánh giá",
+    "exampleSentence": "We scheduled a two-week tryout of the new chat tool.",
+    "exampleTranslation": "Bọn mình lên lịch hai tuần dùng thử công cụ chat mới.",
+    "pos": "noun"
+  },
+  {
+    "word": "go-to",
+    "phonetic": "/ˈɡoʊˌtu/",
+    "translation": "người hay thứ được tìm đến đầu tiên",
+    "exampleSentence": "She's our go-to for anything related to networking.",
+    "exampleTranslation": "Cô ấy là người bọn mình tìm đến đầu tiên cho mọi thứ về mạng.",
+    "pos": "noun"
+  }
+]

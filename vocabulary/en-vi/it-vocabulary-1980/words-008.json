@@ -1,0 +1,442 @@
+[
+  {
+    "word": "ship it",
+    "phonetic": "/ˈʃɪp ɪt/",
+    "translation": "phát hành luôn đi, đừng chần chừ",
+    "exampleSentence": "The tests are green and the demo works, so let's ship it.",
+    "exampleTranslation": "Test đã xanh và bản demo chạy tốt, nên cứ phát hành luôn đi.",
+    "pos": "jargon"
+  },
+  {
+    "word": "dogfooding",
+    "phonetic": "/ˈdɔɡˌfudɪŋ/",
+    "translation": "tự dùng sản phẩm của chính mình",
+    "exampleSentence": "We are dogfooding the new app inside the company this week.",
+    "exampleTranslation": "Tuần này chúng tôi tự dùng ứng dụng mới ngay trong công ty.",
+    "pos": "jargon"
+  },
+  {
+    "word": "bikeshedding",
+    "phonetic": "/ˈbaɪkˌʃɛdɪŋ/",
+    "translation": "cãi mãi về chuyện vặt",
+    "exampleSentence": "We spent an hour bikeshedding about variable names instead of design.",
+    "exampleTranslation": "Chúng ta mất một giờ cãi về tên biến thay vì bàn về thiết kế.",
+    "pos": "jargon"
+  },
+  {
+    "word": "yak shaving",
+    "phonetic": "/ˈjæk ˌʃeɪvɪŋ/",
+    "translation": "làm chuỗi việc phụ chẳng liên quan",
+    "exampleSentence": "I wanted to fix one bug, but it turned into yak shaving.",
+    "exampleTranslation": "Tôi chỉ định sửa một lỗi, nhưng nó thành một chuỗi việc phụ.",
+    "pos": "jargon"
+  },
+  {
+    "word": "boilerplate",
+    "phonetic": "/ˈbɔɪlərˌpleɪt/",
+    "translation": "đoạn code lặp đi lặp lại, viết sẵn",
+    "exampleSentence": "This framework removes a lot of boilerplate from our controllers.",
+    "exampleTranslation": "Framework này loại bỏ rất nhiều code lặp khỏi các controller của chúng tôi.",
+    "pos": "jargon"
+  },
+  {
+    "word": "cargo cult",
+    "phonetic": "/ˈkɑrɡoʊ ˌkʌlt/",
+    "translation": "bắt chước máy móc mà không hiểu",
+    "exampleSentence": "Copying that config without knowing why is pure cargo cult.",
+    "exampleTranslation": "Chép cấu hình đó mà không hiểu lý do đúng là bắt chước máy móc.",
+    "pos": "jargon"
+  },
+  {
+    "word": "rubber duck debugging",
+    "phonetic": "/ˈrʌbər dʌk ˈdiˌbʌɡɪŋ/",
+    "translation": "nói to vấn đề để tự tìm lỗi",
+    "exampleSentence": "I solved it through rubber duck debugging while explaining it to you.",
+    "exampleTranslation": "Tôi tìm ra lỗi khi vừa giải thích với bạn, đúng kiểu nói to ra để tự tìm lỗi.",
+    "pos": "jargon"
+  },
+  {
+    "word": "gold plating",
+    "phonetic": "/ˈɡoʊld ˌpleɪtɪŋ/",
+    "translation": "làm thừa tính năng ngoài yêu cầu",
+    "exampleSentence": "Adding five extra filters is gold plating for this small report.",
+    "exampleTranslation": "Thêm năm bộ lọc phụ cho báo cáo nhỏ này là làm thừa ngoài yêu cầu.",
+    "pos": "jargon"
+  },
+  {
+    "word": "drive-by comment",
+    "phonetic": "/ˈdraɪv baɪ ˈkɑmɛnt/",
+    "translation": "góp ý qua loa rồi bỏ đi",
+    "exampleSentence": "Sorry for the drive-by comment, but I think this loop is slow.",
+    "exampleTranslation": "Xin lỗi vì góp ý qua loa, nhưng tôi thấy vòng lặp này chậm.",
+    "pos": "jargon"
+  },
+  {
+    "word": "cowboy coding",
+    "phonetic": "/ˈkaʊbɔɪ ˌkoʊdɪŋ/",
+    "translation": "code tuỳ tiện, không theo quy trình",
+    "exampleSentence": "Pushing straight to production without review is just cowboy coding.",
+    "exampleTranslation": "Đẩy thẳng lên production mà không review chỉ là code tuỳ tiện.",
+    "pos": "jargon"
+  },
+  {
+    "word": "analysis paralysis",
+    "phonetic": "/əˈnæləsɪs pəˈræləsɪs/",
+    "translation": "phân tích mãi mà không dám quyết",
+    "exampleSentence": "We kept comparing frameworks and fell into analysis paralysis.",
+    "exampleTranslation": "Chúng tôi cứ so sánh framework mãi và rơi vào phân tích mà không dám quyết.",
+    "pos": "jargon"
+  },
+  {
+    "word": "death march",
+    "phonetic": "/ˈdɛθ ˌmɑrtʃ/",
+    "translation": "dự án kiệt sức vì hạn vô lý",
+    "exampleSentence": "Nobody wants another six-month death march with weekend overtime.",
+    "exampleTranslation": "Không ai muốn thêm một dự án kiệt sức sáu tháng với tăng ca cuối tuần.",
+    "pos": "jargon"
+  },
+  {
+    "word": "rabbit hole",
+    "phonetic": "/ˈræbɪt ˌhoʊl/",
+    "translation": "sa đà vào việc phụ không dứt",
+    "exampleSentence": "I went down a rabbit hole reading about memory allocators.",
+    "exampleTranslation": "Tôi sa đà vào việc đọc về bộ cấp phát bộ nhớ mà không dứt ra được.",
+    "pos": "jargon"
+  },
+  {
+    "word": "greenfield",
+    "phonetic": "/ˈɡrinˌfild/",
+    "translation": "dự án làm mới từ đầu",
+    "exampleSentence": "It is a greenfield project, so we can pick any stack.",
+    "exampleTranslation": "Đây là dự án làm mới từ đầu, nên ta chọn stack nào cũng được.",
+    "pos": "jargon"
+  },
+  {
+    "word": "brownfield",
+    "phonetic": "/ˈbraʊnˌfild/",
+    "translation": "dự án trên hệ thống cũ có sẵn",
+    "exampleSentence": "Most of our work is brownfield, so we must respect legacy code.",
+    "exampleTranslation": "Phần lớn việc của chúng tôi chạy trên hệ thống cũ, nên phải tôn trọng code legacy.",
+    "pos": "jargon"
+  },
+  {
+    "word": "vaporware",
+    "phonetic": "/ˈveɪpərˌwɛr/",
+    "translation": "sản phẩm hứa hẹn mãi mà không ra",
+    "exampleSentence": "Their promised AI feature is still vaporware after two years.",
+    "exampleTranslation": "Tính năng AI họ hứa vẫn chỉ là lời hứa suông sau hai năm.",
+    "pos": "jargon"
+  },
+  {
+    "word": "bleeding edge",
+    "phonetic": "/ˈblidɪŋ ˈɛdʒ/",
+    "translation": "công nghệ quá mới, nhiều rủi ro",
+    "exampleSentence": "I would avoid the bleeding edge for a banking system.",
+    "exampleTranslation": "Tôi sẽ tránh công nghệ quá mới cho một hệ thống ngân hàng.",
+    "pos": "jargon"
+  },
+  {
+    "word": "reinvent the wheel",
+    "phonetic": "/ˌriɪnˈvɛnt ðə ˈwil/",
+    "translation": "tự làm lại thứ đã có sẵn",
+    "exampleSentence": "Let's not reinvent the wheel when a solid library already exists.",
+    "exampleTranslation": "Đừng tự làm lại thứ đã có khi đã có thư viện tốt.",
+    "pos": "jargon"
+  },
+  {
+    "word": "not invented here",
+    "phonetic": "/nɑt ɪnˈvɛntɪd ˈhɪr/",
+    "translation": "chê đồ ngoài, chỉ tin đồ tự làm",
+    "exampleSentence": "Their not invented here attitude made us build our own logging tool.",
+    "exampleTranslation": "Thái độ chỉ tin đồ tự làm khiến chúng tôi tự viết công cụ ghi log.",
+    "pos": "jargon"
+  },
+  {
+    "word": "crunch time",
+    "phonetic": "/ˈkrʌntʃ ˌtaɪm/",
+    "translation": "giai đoạn dồn sức gấp rút trước hạn",
+    "exampleSentence": "We are in crunch time, so please keep meetings short this week.",
+    "exampleTranslation": "Chúng ta đang trong giai đoạn dồn sức gấp rút, nên tuần này họp ngắn thôi.",
+    "pos": "jargon"
+  },
+  {
+    "word": "happy path",
+    "phonetic": "/ˈhæpi ˌpæθ/",
+    "translation": "luồng chạy suôn sẻ, không gặp lỗi",
+    "exampleSentence": "The demo works on the happy path, but errors are not handled yet.",
+    "exampleTranslation": "Bản demo chạy được ở luồng suôn sẻ, nhưng lỗi thì chưa được xử lý.",
+    "pos": "jargon"
+  },
+  {
+    "word": "spaghetti code",
+    "phonetic": "/spəˈɡɛti ˌkoʊd/",
+    "translation": "code rối, khó lần theo",
+    "exampleSentence": "Nobody dares to touch that spaghetti code in the order module.",
+    "exampleTranslation": "Không ai dám đụng vào đống code rối trong module đơn hàng.",
+    "pos": "jargon"
+  },
+  {
+    "word": "foot gun",
+    "phonetic": "/ˈfʊt ˌɡʌn/",
+    "translation": "tính năng dễ khiến bạn tự gây lỗi",
+    "exampleSentence": "Mutable default arguments are a classic foot gun in Python.",
+    "exampleTranslation": "Tham số mặc định có thể thay đổi là cái bẫy tự gây lỗi kinh điển trong Python.",
+    "pos": "jargon"
+  },
+  {
+    "word": "dark launch",
+    "phonetic": "/ˈdɑrk ˌlɔntʃ/",
+    "translation": "phát hành ngầm, người dùng chưa thấy",
+    "exampleSentence": "We did a dark launch to test the new service with real traffic.",
+    "exampleTranslation": "Chúng tôi phát hành ngầm để thử dịch vụ mới với lưu lượng thật.",
+    "pos": "jargon"
+  },
+  {
+    "word": "thundering herd",
+    "phonetic": "/ˈθʌndərɪŋ ˈhɜrd/",
+    "translation": "hàng loạt yêu cầu ập vào cùng lúc",
+    "exampleSentence": "When the cache expired, a thundering herd hit the database.",
+    "exampleTranslation": "Khi cache hết hạn, hàng loạt yêu cầu cùng lúc ập vào database.",
+    "pos": "jargon"
+  },
+  {
+    "word": "silver bullet",
+    "phonetic": "/ˈsɪlvər ˌbʊlɪt/",
+    "translation": "giải pháp thần kỳ giải quyết mọi thứ",
+    "exampleSentence": "There is no silver bullet for slow queries, only careful tuning.",
+    "exampleTranslation": "Không có giải pháp thần kỳ nào cho truy vấn chậm, chỉ có tinh chỉnh cẩn thận.",
+    "pos": "jargon"
+  },
+  {
+    "word": "bit rot",
+    "phonetic": "/ˈbɪt ˌrɑt/",
+    "translation": "code cũ dần hỏng vì bị bỏ mặc",
+    "exampleSentence": "Without regular updates, the scripts suffer from bit rot.",
+    "exampleTranslation": "Nếu không cập nhật đều đặn, các script sẽ dần hỏng vì không ai bảo trì.",
+    "pos": "jargon"
+  },
+  {
+    "word": "magic number",
+    "phonetic": "/ˈmædʒɪk ˌnʌmbər/",
+    "translation": "con số khó hiểu nằm trong code",
+    "exampleSentence": "Please replace this magic number with a named constant.",
+    "exampleTranslation": "Hãy thay con số khó hiểu này bằng một hằng số có tên.",
+    "pos": "jargon"
+  },
+  {
+    "word": "monkey patch",
+    "phonetic": "/ˈmʌŋki ˌpætʃ/",
+    "translation": "vá đè lên code đang chạy",
+    "exampleSentence": "Someone added a monkey patch that overrides the library's behavior.",
+    "exampleTranslation": "Có người thêm một đoạn sửa đè khiến hành vi của thư viện bị ghi đè.",
+    "pos": "jargon"
+  },
+  {
+    "word": "glue code",
+    "phonetic": "/ˈɡlu ˌkoʊd/",
+    "translation": "code nối các hệ thống với nhau",
+    "exampleSentence": "Most of this service is glue code between two vendor APIs.",
+    "exampleTranslation": "Phần lớn dịch vụ này là code nối giữa hai API của nhà cung cấp.",
+    "pos": "jargon"
+  },
+  {
+    "word": "God object",
+    "phonetic": "/ˈɡɑd ˌɑbdʒɛkt/",
+    "translation": "đối tượng ôm quá nhiều trách nhiệm",
+    "exampleSentence": "The User class became a God object with two thousand lines.",
+    "exampleTranslation": "Lớp User đã thành một đối tượng ôm quá nhiều trách nhiệm với hai nghìn dòng.",
+    "pos": "jargon"
+  },
+  {
+    "word": "Heisenbug",
+    "phonetic": "/ˈhaɪzənˌbʌɡ/",
+    "translation": "lỗi biến mất khi bạn cố gỡ nó",
+    "exampleSentence": "It is a Heisenbug: the crash disappears whenever I add logging.",
+    "exampleTranslation": "Đó là một Heisenbug: cứ thêm log là sự cố biến mất.",
+    "pos": "jargon"
+  },
+  {
+    "word": "golden path",
+    "phonetic": "/ˈɡoʊldən ˌpæθ/",
+    "translation": "cách làm chuẩn được nhóm khuyến khích",
+    "exampleSentence": "Use the golden path template and your service will deploy automatically.",
+    "exampleTranslation": "Hãy dùng mẫu cách làm chuẩn và dịch vụ của bạn sẽ tự triển khai.",
+    "pos": "jargon"
+  },
+  {
+    "word": "black box",
+    "phonetic": "/ˈblæk ˌbɑks/",
+    "translation": "hệ thống không nhìn thấy bên trong",
+    "exampleSentence": "To us, the vendor's scoring engine is a black box.",
+    "exampleTranslation": "Với chúng tôi, bộ chấm điểm của nhà cung cấp là một hộp đen.",
+    "pos": "jargon"
+  },
+  {
+    "word": "fan-out",
+    "phonetic": "/ˈfæn ˈaʊt/",
+    "translation": "một yêu cầu toả thành nhiều yêu cầu con",
+    "exampleSentence": "The fan-out from one API call to ten services hurts latency.",
+    "exampleTranslation": "Việc một lệnh gọi API toả ra mười dịch vụ làm tăng độ trễ.",
+    "pos": "jargon"
+  },
+  {
+    "word": "tight coupling",
+    "phonetic": "/ˈtaɪt ˈkʌplɪŋ/",
+    "translation": "sự gắn chặt giữa các module",
+    "exampleSentence": "Tight coupling makes this module hard to test.",
+    "exampleTranslation": "Sự gắn chặt giữa các module làm cái này khó test.",
+    "pos": "jargon"
+  },
+  {
+    "word": "off-by-one error",
+    "phonetic": "/ˈɔf baɪ ˈwʌn ˈɛrɚ/",
+    "translation": "lỗi lệch đúng một đơn vị",
+    "exampleSentence": "The loop had an off-by-one error and skipped the last item.",
+    "exampleTranslation": "Vòng lặp có lỗi lệch một đơn vị nên bỏ qua phần tử cuối.",
+    "pos": "jargon"
+  },
+  {
+    "word": "leaky abstraction",
+    "phonetic": "/ˈliki æbˈstrækʃən/",
+    "translation": "lớp trừu tượng làm lộ chi tiết bên dưới",
+    "exampleSentence": "The ORM is a leaky abstraction once queries get complex.",
+    "exampleTranslation": "ORM là một lớp trừu tượng làm lộ chi tiết bên dưới khi truy vấn phức tạp.",
+    "pos": "jargon"
+  },
+  {
+    "word": "premature optimization",
+    "phonetic": "/ˈprimətʃʊr ˌɑptəməˈzeɪʃən/",
+    "translation": "tối ưu quá sớm khi chưa cần",
+    "exampleSentence": "Rewriting it in assembly now is premature optimization.",
+    "exampleTranslation": "Viết lại bằng assembly lúc này là tối ưu quá sớm.",
+    "pos": "jargon"
+  },
+  {
+    "word": "feature creep",
+    "phonetic": "/ˈfitʃɚ ˌkrip/",
+    "translation": "tính năng phình dần ngoài kế hoạch",
+    "exampleSentence": "Unchecked feature creep delayed the release by a month.",
+    "exampleTranslation": "Việc tính năng phình dần không kiểm soát làm trễ bản phát hành một tháng.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a nit",
+    "phonetic": "/ə ˈnɪt/",
+    "translation": "một góp ý nhỏ, chi tiết vặt",
+    "exampleSentence": "I only have a nit about the variable name, otherwise it looks great.",
+    "exampleTranslation": "Tôi chỉ có một góp ý nhỏ về tên biến, còn lại trông rất tốt.",
+    "pos": "jargon"
+  },
+  {
+    "word": "an ask",
+    "phonetic": "/ən ˈæsk/",
+    "translation": "một yêu cầu, điều nhờ vả",
+    "exampleSentence": "I have an ask for your team: can you share the logs?",
+    "exampleTranslation": "Tôi có một điều nhờ nhóm bạn: bạn chia sẻ log giúp được không?",
+    "pos": "jargon"
+  },
+  {
+    "word": "a repro",
+    "phonetic": "/ə ˈriproʊ/",
+    "translation": "các bước để tái hiện lỗi",
+    "exampleSentence": "Can you attach a repro so I can see the bug myself?",
+    "exampleTranslation": "Bạn đính kèm các bước tái hiện lỗi để tôi tự xem được không?",
+    "pos": "jargon"
+  },
+  {
+    "word": "a gotcha",
+    "phonetic": "/ə ˈɡɑtʃə/",
+    "translation": "cái bẫy bất ngờ cần lưu ý",
+    "exampleSentence": "Here is a gotcha: the timestamp is in local time, not UTC.",
+    "exampleTranslation": "Có một cái bẫy đây: dấu thời gian theo giờ địa phương, không phải UTC.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a hack",
+    "phonetic": "/ə ˈhæk/",
+    "translation": "mẹo chữa cháy, miễn chạy được",
+    "exampleSentence": "It is a hack, but it keeps the demo working for now.",
+    "exampleTranslation": "Đó là một mẹo chữa cháy, nhưng nó giữ cho bản demo chạy tạm thời.",
+    "pos": "jargon"
+  },
+  {
+    "word": "low-hanging fruit",
+    "phonetic": "/ˌloʊ ˈhæŋɪŋ ˈfrut/",
+    "translation": "việc dễ làm mà hiệu quả cao",
+    "exampleSentence": "Let's fix the low-hanging fruit first and leave the hard parts for later.",
+    "exampleTranslation": "Hãy sửa các việc dễ làm trước và để phần khó lại sau.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a sanity check",
+    "phonetic": "/ə ˈsænəti ˌtʃɛk/",
+    "translation": "lần kiểm tra xem có hợp lý không",
+    "exampleSentence": "Please do a sanity check on these numbers before the meeting.",
+    "exampleTranslation": "Hãy kiểm tra xem các con số này có hợp lý không trước buổi họp.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a red flag",
+    "phonetic": "/ə ˈrɛd ˌflæɡ/",
+    "translation": "dấu hiệu cảnh báo có vấn đề",
+    "exampleSentence": "Queries without a timeout are a red flag in code review.",
+    "exampleTranslation": "Truy vấn không có timeout là dấu hiệu cảnh báo khi review code.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a ballpark",
+    "phonetic": "/ə ˈbɔlˌpɑrk/",
+    "translation": "con số ước chừng sơ bộ",
+    "exampleSentence": "Can you give me a ballpark for the migration effort?",
+    "exampleTranslation": "Bạn cho tôi con số ước chừng cho công sức migrate được không?",
+    "pos": "jargon"
+  },
+  {
+    "word": "a deep dive",
+    "phonetic": "/ə ˈdip ˌdaɪv/",
+    "translation": "buổi đi sâu tìm hiểu kỹ",
+    "exampleSentence": "Let's schedule a deep dive into the performance issues tomorrow.",
+    "exampleTranslation": "Hãy lên lịch một buổi đi sâu tìm hiểu các vấn đề hiệu năng vào ngày mai.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a nudge",
+    "phonetic": "/ə ˈnʌdʒ/",
+    "translation": "lời nhắc nhẹ nhàng",
+    "exampleSentence": "This is just a nudge: the review is still waiting for you.",
+    "exampleTranslation": "Đây chỉ là lời nhắc nhẹ: bản review vẫn đang chờ bạn.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a no-brainer",
+    "phonetic": "/ə ˈnoʊ ˈbreɪnər/",
+    "translation": "quyết định hiển nhiên, khỏi nghĩ",
+    "exampleSentence": "Upgrading to the patched version is a no-brainer.",
+    "exampleTranslation": "Nâng cấp lên bản đã vá là quyết định hiển nhiên.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a stopgap",
+    "phonetic": "/ə ˈstɑpˌɡæp/",
+    "translation": "giải pháp lấp chỗ trống tạm thời",
+    "exampleSentence": "This script is only a stopgap until the real fix ships.",
+    "exampleTranslation": "Script này chỉ là giải pháp lấp chỗ trống đến khi bản sửa thật ra mắt.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a showstopper",
+    "phonetic": "/ə ˈʃoʊˌstɑpər/",
+    "translation": "vấn đề nghiêm trọng chặn phát hành",
+    "exampleSentence": "Data loss on save is a showstopper for this release.",
+    "exampleTranslation": "Mất dữ liệu khi lưu là vấn đề chặn phát hành lần này.",
+    "pos": "jargon"
+  },
+  {
+    "word": "a dealbreaker",
+    "phonetic": "/ə ˈdilˌbreɪkɚ/",
+    "translation": "điều khiến phải từ bỏ thoả thuận",
+    "exampleSentence": "Missing single sign-on is a dealbreaker for our customer.",
+    "exampleTranslation": "Thiếu đăng nhập một lần là điều khiến khách hàng của bọn mình từ bỏ.",
+    "pos": "jargon"
+  }
+]
