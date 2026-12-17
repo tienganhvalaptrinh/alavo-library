@@ -282,5 +282,21 @@
     "source": "Headwords selected by frequency from Paul Nation's BNC/COCA 1st to 10th 1000 lists (selection only). IPA generated from CMUdict. Vietnamese meanings and examples are original.",
     "manifest": "vocabulary/en-vi/frequent-words-10001/manifest.json",
     "wordCount": 10001
+  },
+  {
+    "id": "everyday-conversation-sentences-3030",
+    "type": "vocabulary",
+    "title": "3030 everyday conversation sentences",
+    "description": "3030 sentences for everyday talk, A1 to B2, with Vietnamese meanings and a natural reply for each: greetings, thanks, requests, invitations, opinions, feelings, phone calls, shopping, health and travel.",
+    "category": "daily-conversation",
+    "level": "mixed",
+    "order": 17,
+    "sourceLang": "en",
+    "targetLang": "vi",
+    "version": "1.0.0",
+    "license": "CC0-1.0",
+    "source": "Written by the Alavo team. Grouped by communicative function, using the Council of Europe Waystage and Threshold function lists as a guide only. Sentences, translations and replies are original.",
+    "manifest": "vocabulary/en-vi/everyday-conversation-sentences-3030/manifest.json",
+    "wordCount": 3030
   }
 ]

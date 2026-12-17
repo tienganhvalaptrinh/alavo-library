@@ -1,0 +1,32 @@
+{
+  "id": "everyday-conversation-sentences-3030",
+  "type": "vocabulary",
+  "title": "3030 everyday conversation sentences",
+  "description": "3030 sentences for everyday talk, A1 to B2, with Vietnamese meanings and a natural reply for each: greetings, thanks, requests, invitations, opinions, feelings, phone calls, shopping, health and travel.",
+  "category": "daily-conversation",
+  "level": "mixed",
+  "order": 17,
+  "sourceLang": "en",
+  "targetLang": "vi",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "source": "Written by the Alavo team. Grouped by communicative function, using the Council of Europe Waystage and Threshold function lists as a guide only. Sentences, translations and replies are original.",
+  "wordCount": 3030,
+  "files": [
+    {
+      "path": "words-001.json",
+      "count": 1010,
+      "sha256": "cf4e587390ac4a71c2da8cee0f818ac18de4321a0e75427463961e825482dd9a"
+    },
+    {
+      "path": "words-002.json",
+      "count": 1010,
+      "sha256": "a7655a1237d57d04b21043db202fafe18f9b2b526172aa64f605b8de1876f23e"
+    },
+    {
+      "path": "words-003.json",
+      "count": 1010,
+      "sha256": "87afbd7bc4a40415f8dab6f77be370dcd0e6b002d3ecc5e86ced69d918ddf10b"
+    }
+  ]
+}
